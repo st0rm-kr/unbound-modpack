@@ -1,0 +1,124 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "02_storage_base"
+	group: "1010000000000000"
+	icon: {
+		id: "toms_storage:crafting_terminal"
+	}
+	id: "2020000000000000"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "3020010000000000"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4020010100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: -2d
+		}
+		{
+			icon: {
+				id: "prefab:item_house"
+			}
+			id: "3020020000000000"
+			tasks: [{
+				id: "4020020100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "buildinggadgets2:gadget_building"
+			}
+			id: "3020030000000000"
+			tasks: [{
+				id: "4020030100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "toms_storage:crafting_terminal"
+			}
+			id: "3020040000000000"
+			tasks: [{
+				id: "4020040100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "3020050000000000"
+			tasks: [{
+				id: "4020050100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "functionalstorage:oak_1"
+			}
+			id: "3020060000000000"
+			tasks: [{
+				id: "4020060100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "waystones:waystone"
+			}
+			id: "3020070000000000"
+			tasks: [{
+				id: "4020070100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "securitycraft:security_camera"
+			}
+			id: "3020080000000000"
+			tasks: [{
+				id: "4020080100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "refurbished_furniture:workbench"
+			}
+			id: "3020090000000000"
+			tasks: [{
+				id: "4020090100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 2d
+		}
+	]
+}

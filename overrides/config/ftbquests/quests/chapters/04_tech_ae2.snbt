@@ -1,0 +1,124 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "04_tech_ae2"
+	group: "1020000000000000"
+	icon: {
+		id: "ae2:controller"
+	}
+	id: "2040000000000000"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ae2:controller"
+			}
+			id: "3040010000000000"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4040010100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: -2d
+		}
+		{
+			icon: {
+				id: "powah:furnator_starter"
+			}
+			id: "3040020000000000"
+			tasks: [{
+				id: "4040020100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "fluxnetworks:flux_plug"
+			}
+			id: "3040030000000000"
+			tasks: [{
+				id: "4040030100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "ae2:drive"
+			}
+			id: "3040040000000000"
+			tasks: [{
+				id: "4040040100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "ae2:interface"
+			}
+			id: "3040050000000000"
+			tasks: [{
+				id: "4040050100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "ae2wtlib:wireless_universal_terminal"
+			}
+			id: "3040060000000000"
+			tasks: [{
+				id: "4040060100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "pipez:universal_pipe"
+			}
+			id: "3040070000000000"
+			tasks: [{
+				id: "4040070100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "cobblegengalore:block_gen_iron"
+			}
+			id: "3040080000000000"
+			tasks: [{
+				id: "4040080100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "hostilenetworks:sim_chamber"
+			}
+			id: "3040090000000000"
+			tasks: [{
+				id: "4040090100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 2d
+		}
+	]
+}

@@ -1,0 +1,112 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "08_bosses_explore"
+	group: "1030000000000000"
+	icon: {
+		id: "gateways:gate_pearl"
+	}
+	id: "2080000000000000"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "3080010000000000"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4080010100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: -2d
+		}
+		{
+			icon: {
+				id: "gateways:gate_pearl"
+			}
+			id: "3080020000000000"
+			tasks: [{
+				id: "4080020100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "3080030000000000"
+			tasks: [{
+				id: "4080030100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:wrought_axe"
+			}
+			id: "3080040000000000"
+			tasks: [{
+				id: "4080040100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "bosses_of_mass_destruction:soul_star"
+			}
+			id: "3080050000000000"
+			tasks: [{
+				id: "4080050100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "3080060000000000"
+			tasks: [{
+				id: "4080060100000000"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "3080070000000000"
+			tasks: [{
+				id: "4080070100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "lootr:lootr_chest"
+			}
+			id: "3080080000000000"
+			tasks: [{
+				id: "4080080100000000"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 2d
+		}
+	]
+}

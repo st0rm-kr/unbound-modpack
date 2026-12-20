@@ -1,0 +1,124 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "05_unbound_space"
+	group: "1020000000000000"
+	icon: {
+		id: "unbound:lunar_rocket"
+	}
+	id: "2050000000000000"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "unbound:star_journal"
+			}
+			id: "3050010000000000"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4050010100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: -2d
+		}
+		{
+			icon: {
+				id: "unbound:refractor_telescope"
+			}
+			id: "3050020000000000"
+			tasks: [{
+				id: "4050020100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "unbound:lunar_rocket"
+			}
+			id: "3050030000000000"
+			tasks: [{
+				id: "4050030100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "unbound:shipyard_console"
+			}
+			id: "3050040000000000"
+			tasks: [{
+				id: "4050040100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "dysoncubeproject:em_railejector_controller"
+			}
+			id: "3050050000000000"
+			tasks: [{
+				id: "4050050100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "unbound_mega:command_holotable"
+			}
+			id: "3050060000000000"
+			tasks: [{
+				id: "4050060100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "unbound_mega:space_elevator_base"
+			}
+			id: "3050070000000000"
+			tasks: [{
+				id: "4050070100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "unbound_mega:quantum_elevator"
+			}
+			id: "3050080000000000"
+			tasks: [{
+				id: "4050080100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "unbound_equipment:unbound_chestplate"
+			}
+			id: "3050090000000000"
+			tasks: [{
+				id: "4050090100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 2d
+		}
+	]
+}

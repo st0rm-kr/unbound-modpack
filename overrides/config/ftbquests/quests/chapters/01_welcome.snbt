@@ -1,0 +1,100 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "01_welcome"
+	group: "1010000000000000"
+	icon: {
+		id: "unbound_integration:unbound_journal"
+	}
+	id: "2010000000000000"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "unbound_integration:unbound_journal"
+			}
+			id: "3010010000000000"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4010010100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: -2d
+		}
+		{
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "3010020000000000"
+			tasks: [{
+				id: "4010020100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "3010030000000000"
+			tasks: [{
+				id: "4010030100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "3010040000000000"
+			tasks: [{
+				id: "4010040100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "3010050000000000"
+			tasks: [{
+				id: "4010050100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "3010060000000000"
+			tasks: [{
+				id: "4010060100000000"
+				type: "checkmark"
+			}]
+			x: -2d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "artifacts:night_vision_goggles"
+			}
+			id: "3010070000000000"
+			tasks: [{
+				id: "4010070100000000"
+				type: "checkmark"
+			}]
+			x: 2d
+			y: 2d
+		}
+	]
+}

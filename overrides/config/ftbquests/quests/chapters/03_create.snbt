@@ -1,0 +1,124 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "03_create"
+	group: "1020000000000000"
+	icon: {
+		id: "create:wrench"
+	}
+	id: "2030000000000000"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:wrench"
+			}
+			id: "3030010000000000"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4030010100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: -2d
+		}
+		{
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "3030020000000000"
+			tasks: [{
+				id: "4030020100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "create_biotech:butter_cat_engine"
+			}
+			id: "3030030000000000"
+			tasks: [{
+				id: "4030030100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "railways:conductor_whistle"
+			}
+			id: "3030040000000000"
+			tasks: [{
+				id: "4030040100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			id: "3030050000000000"
+			tasks: [{
+				id: "4030050100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "create_connected:brass_gearbox"
+			}
+			id: "3030060000000000"
+			tasks: [{
+				id: "4030060100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "createaddition:alternator"
+			}
+			id: "3030070000000000"
+			tasks: [{
+				id: "4030070100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "apokinetics:apokinetic_table"
+			}
+			id: "3030080000000000"
+			tasks: [{
+				id: "4030080100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "createbigcannons:cannon_mount"
+			}
+			id: "3030090000000000"
+			tasks: [{
+				id: "4030090100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 2d
+		}
+	]
+}

@@ -1,0 +1,112 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "07_firearms"
+	group: "1030000000000000"
+	icon: {
+		id: "tacz:gun_smith_table"
+	}
+	id: "2070000000000000"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "3070010000000000"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4070010100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: -2d
+		}
+		{
+			icon: {
+				id: "tacz:modern_kinetic_gun"
+			}
+			id: "3070020000000000"
+			tasks: [{
+				id: "4070020100000000"
+				type: "checkmark"
+			}]
+			x: -3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "tacz:workbench_b"
+			}
+			id: "3070030000000000"
+			tasks: [{
+				id: "4070030100000000"
+				type: "checkmark"
+			}]
+			x: -1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "tacz:workbench_c"
+			}
+			id: "3070040000000000"
+			tasks: [{
+				id: "4070040100000000"
+				type: "checkmark"
+			}]
+			x: 1d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "tacz:target"
+			}
+			id: "3070050000000000"
+			tasks: [{
+				id: "4070050100000000"
+				type: "checkmark"
+			}]
+			x: 3d
+			y: 0d
+		}
+		{
+			icon: {
+				id: "tacz:ammo_box"
+			}
+			id: "3070060000000000"
+			tasks: [{
+				id: "4070060100000000"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "bulletarmorenchant:kavler_vest"
+			}
+			id: "3070070000000000"
+			tasks: [{
+				id: "4070070100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: 2d
+		}
+		{
+			icon: {
+				id: "superbwarfare:vehicle_assembling_table"
+			}
+			id: "3070080000000000"
+			tasks: [{
+				id: "4070080100000000"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 2d
+		}
+	]
+}
