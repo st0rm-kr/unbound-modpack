@@ -1,0 +1,8 @@
+{
+  "message.solcarrot.hearts.singular": "1 Max HP (0.5 Heart)",
+  "message.solcarrot.hearts.plural": "%s Max HP",
+  "message.solcarrot.milestone_achieved": "New flavor! +%s (Uncapped)!",
+  "gui.solcarrot.food_book.stats.hearts_gained": "Max HP Gained",
+  "gui.solcarrot.food_book.stats.tooltip.hearts_per_milestone.singular": "+1 Max HP (0.5 Heart) per unique food (Uncapped)",
+  "gui.solcarrot.food_book.stats.tooltip.hearts_per_milestone.plural": "+%s Max HP per milestone (Uncapped)"
+}

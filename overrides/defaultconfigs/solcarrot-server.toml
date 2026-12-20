@@ -1,0 +1,23 @@
+[milestones]
+	#Number of hearts you start out with.
+	# Default: 10
+	# Range: 0 ~ 1000
+	baseHearts = 10
+	#Number of HP (with Unbound Integration half-heart patch: 1 = +1 HP / 0.5 heart) gained per new unique food.
+	# Default: 2
+	# Range: 0 ~ 1000
+	heartsPerMilestone = 1
+	#Every unique food immediately grants +1 HP with no upper cap (enforced dynamically by Unbound Integration).
+	milestones = [1, 2, 3, 4, 5]
+
+[filtering]
+	blacklist = []
+	whitelist = []
+	#Allow all foods including light snacks/drinks to count.
+	# Default: 1
+	# Range: 0 ~ 1000
+	minimumFoodValue = 0
+
+[miscellaneous]
+	resetOnDeath = false
+	limitProgressionToSurvival = false

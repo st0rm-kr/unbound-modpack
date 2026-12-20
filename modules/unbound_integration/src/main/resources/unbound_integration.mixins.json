@@ -5,7 +5,12 @@
   "package": "dev.modmind.unbound_integration.mixin",
   "plugin": "dev.modmind.unbound_integration.PrefabMixinPlugin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["VoxyWorldGenCleanupMixin"],
+  "mixins": [
+    "VoxyWorldGenCleanupMixin",
+    "SolCarrotConfigMixin",
+    "SolCarrotProgressInfoMixin",
+    "SolCarrotMaxHealthMixin"
+  ],
   "client": ["JournalBox", "JournalChapterMixin", "JournalFrameMixin",
     "JournalSearchMixin", "JournalResultMixin", "JournalScreenMixin", "JournalMemoryMixin",
     "SecuritySeaBoatRendererMixin", "LrtacticalIdleAnimationMixin", "MetalUpscalerStencilCompatMixin",
