@@ -4,6 +4,13 @@
 
 ---
 
+## [0.1.1] - 2026-12-21
+
+### 🛠️ 修复与体验优化
+- **Hands-On 全系 3D 配方书接入拼音搜索**：在 `unbound_integration` 中新增 `PinyinSearchHelper` 与 3 个轻量 Mixin（`DiegesisBookSearchMixin`、`HandsOnVanillaBookSearchMixin`、`HandsOnDelightBookSearchMixin`），桥接 `Just Enough Characters` 拼音引擎，工作台/切石机/织布机/农夫乐事厨锅/家具台左侧 3D 书本搜索栏现已原生支持拼音首字母（如 `tzbb`）、全拼与多词空格搜索。
+
+---
+
 ## [0.1.0] - 2026-12-21
 
 首个基线版本（`0.1.0`）里程碑，完成全包 246 个模组整合、四大自研模组核心功能、顶级画质适配与「无垠日志 + FTB 模组百科」双轨任务指引闭环。
