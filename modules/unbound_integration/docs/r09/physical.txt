@@ -1,0 +1,12 @@
+NeoForge GameTest / 1.21.1 / isolated world / two embedded mock server players / synthetic bridges, no Mega
+PASS M10 no Mega, missing refinery dispatch + navigation denied without replacing public session
+PASS M10 status/inspect filtered, TRACK/CLAIM and command locked, inventory/wallet/history intact
+PASS terminal + center action commits=2, actor checked, repeat/foreign player/distance/side/reload/logout blocked
+PASS recipe registry and self drops x2, useBlock terminal, immediate break, incomplete rejection, formed 3x3
+PASS concurrent sessions, 8 / 8.01 distance isolation, missing side, repair, server.reloadResources, reopen
+PASS separate anchors, core break affects only its viewer, player list logout invalidates remaining session
+PASS exact public static UUID physicalSession(ServerPlayer) reflected inside list=9 commit=2
+PASS distinct v4 identities per physical opening=8, stable across refresh, tickets and actions
+PASS no implicit open/send, null, command, same UUID copy, listener swap, off-thread, world, close, reopen, idle 5999/6000
+PASS stale row blocked before provider, center refresh and fresh grant before distance check
+PASS read-only pre-sweep rejection for 8.01 and missing part, core removal, reload and logout

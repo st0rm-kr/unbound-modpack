@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "mixinextras": {"minVersion": "0.5.0"},
+  "package": "dev.modmind.unbound_integration.mixin",
+  "plugin": "dev.modmind.unbound_integration.PrefabMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["VoxyWorldGenCleanupMixin"],
+  "client": ["JournalBox", "JournalChapterMixin", "JournalFrameMixin",
+    "JournalSearchMixin", "JournalResultMixin", "JournalScreenMixin", "JournalMemoryMixin",
+    "SecuritySeaBoatRendererMixin", "LrtacticalIdleAnimationMixin", "MetalUpscalerStencilCompatMixin",
+    "IrisPipelineVoxyCompatMixin"],
+  "injectors": {"defaultRequire": 1}
+}

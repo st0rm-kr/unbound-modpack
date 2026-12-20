@@ -1,0 +1,14 @@
+PASS both physical blocks -> synthetic open(ServerPlayer,BlockPos), false and throw consumed
+native bodies=71 moon=View[world=World[id=moon, dimension=ResourceKey[minecraft:dimension / unbound:moon], progress=body/moon, tier=LUNAR, distance=4, clouds=false, orbit=1.0, gravity=0.166, needs=null]] stage=Stage[name=Moon, discovered=false, landed=false, analyzed=false] spectra=[unbound:sun, unbound:venus, unbound:mars, unbound:earth, unbound:moon, unbound:mercury, unbound:jupiter, unbound:saturn, unbound:uranus, unbound:neptune, unbound:ceres, unbound:europa, unbound:enceladus, unbound:miranda, unbound:triton, unbound:pluto, unbound:charon, unbound:haumea, unbound:sedna, unbound:arrokoth, unbound:io, unbound:titan, unbound:phobos, unbound:deimos, unbound:anomaly_solar_corona, unbound:anomaly_supernova, unbound:anomaly_black_hole_merger, unbound:anomaly_planet_nine, unbound:quasar_3c273]
+PASS native Journal.grant to B only, discovery=body/moon landing=world/moon
+PASS permission-4 command, same subject, distinct A/B system chat packets
+PASS A negotiated tick-only renewal, foreign/replay denied, B legacy full view + atlas
+PASS A sneak center Earth only, B command Earth + Moon, cross-viewer stamp and forged UUID blocked
+PASS real native keys in isolated players, landing revoked B ticket, separate analysis unbound:sun
+PASS Moon discovery, landing and native spectrum together for B only
+Sky body/sun after spectrum=false stage=Stage[name=Sun, discovered=false, landed=false, analyzed=true]
+Sky body/sun explicit=true stage=Stage[name=Sun, discovered=true, landed=false, analyzed=true]
+PASS explicit native Space key space/thalassia_mouth/found for B only, no landing
+PASS A passive expiry and old replay, sneak terminal, no writes
+PASS queued poll invalidated before dispatch on native landing
+PASS private forged close + old ticket denied, changed native spectrum expires before write

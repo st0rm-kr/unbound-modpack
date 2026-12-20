@@ -1,0 +1,11 @@
+R09 ticks=1000 bodies=48 rows=165 public=OPEN+10 private=OPEN+25 polls
+map box=12,60,330,292 yaw=.32 pitch=.73 zoom=-4/+7 frames=12 rotate=2,-1 step=50ms
+viewer=1 rows=24 publicReads=11 guardCalls=1022 directoryBuilds=11 atlasBuilds=11 publicPackets=22 publicS2C=119405 publicC2S=600 terminalReads=26 industrialBuilds=26 terminalPackets=1 terminalS2C=6879 textChecks=5871
+noise sessions_ns=594128100
+viewer=48 rows=165 publicReads=11 guardCalls=1022 directoryBuilds=11 atlasBuilds=11 publicPackets=44 publicS2C=878284 publicC2S=600 terminalReads=26 industrialBuilds=26 terminalPackets=1 terminalS2C=45199 textChecks=40745
+noise sessions_ns=102089500
+far bodies=48 tracks=24 lines=34560 project=70848 pixelAttempts=120501 quads=29732 imageCRC=3352148926 hitCRC=2520585921
+noise prepare_ns=31199400
+near bodies=48 tracks=24 lines=34560 project=69996 pixelAttempts=536635 quads=147574 imageCRC=3247762604 hitCRC=98125969
+noise prepare_ns=25052200
+terminal frames=60 hubArcQuads=27840 eightRowArcQuads=39360

@@ -1,0 +1,4397 @@
+{
+  "version": 7,
+  "chapters": [
+    {
+      "id": "prologue",
+      "title": "欢迎来到无垠",
+      "icon": "unbound:star_journal",
+      "color": "#F6C969",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "home",
+      "title": "落地生根",
+      "icon": "minecraft:oak_sapling",
+      "color": "#82CC88",
+      "x": 80,
+      "y": -40
+    },
+    {
+      "id": "harvest",
+      "title": "田园牧歌",
+      "icon": "minecraft:wheat",
+      "color": "#EDBE55",
+      "x": 166,
+      "y": -28
+    },
+    {
+      "id": "gears",
+      "title": "齿轮时代",
+      "icon": "create:water_wheel",
+      "color": "#DC9E58",
+      "x": 225,
+      "y": 38
+    },
+    {
+      "id": "digital",
+      "title": "数字革命",
+      "icon": "ae2:fluix_crystal",
+      "color": "#BD93FC",
+      "x": 150,
+      "y": 98
+    },
+    {
+      "id": "starlight",
+      "title": "第一缕星光",
+      "icon": "dysoncubeproject:solar_sail",
+      "color": "#5DAEFF",
+      "x": 64,
+      "y": 90
+    },
+    {
+      "id": "flight",
+      "title": "飞向群星",
+      "icon": "unbound:lunar_rocket",
+      "color": "#DFEDFF",
+      "x": 4,
+      "y": 158
+    },
+    {
+      "id": "frontier",
+      "title": "星际开拓",
+      "icon": "unbound:raw_ilmenite",
+      "color": "#47D9D7",
+      "x": 94,
+      "y": 208
+    },
+    {
+      "id": "orbit",
+      "title": "轨道工业",
+      "icon": "unbound_megastructures:orbital_controller",
+      "color": "#FF9748",
+      "x": 186,
+      "y": 184
+    },
+    {
+      "id": "voyage",
+      "title": "跨越星海",
+      "icon": "unbound:ship_cockpit",
+      "color": "#5288E8",
+      "x": 284,
+      "y": 158
+    },
+    {
+      "id": "ruins",
+      "title": "消逝的文明",
+      "icon": "unbound:swarm_panel",
+      "color": "#E36158",
+      "x": 358,
+      "y": 222
+    },
+    {
+      "id": "dyson",
+      "title": "捕获恒星",
+      "icon": "dysoncubeproject:solar_sail",
+      "color": "#FFCD51",
+      "x": 443,
+      "y": 162
+    },
+    {
+      "id": "planet",
+      "title": "行星尺度",
+      "icon": "ae2:controller",
+      "color": "#BD88FF",
+      "x": 426,
+      "y": 68
+    },
+    {
+      "id": "furnace",
+      "title": "恒星熔炉",
+      "icon": "minecraft:blast_furnace",
+      "color": "#FF6246",
+      "x": 358,
+      "y": -8
+    },
+    {
+      "id": "unbound",
+      "title": "无垠",
+      "icon": "minecraft:amethyst_shard",
+      "color": "#ED9DDA",
+      "x": 300,
+      "y": 68
+    }
+  ],
+  "nodes": [
+    {
+      "id": "prologue.welcome",
+      "chapter": "prologue",
+      "title": "点亮第一颗星",
+      "description": "欢迎来到无垠。打开星辰日志，在「开拓」选中星点，右侧便是当前目标。拖动星图，滚轮缩远能看总图。选「追踪」再合上日志，进度会留在屏幕左上角。",
+      "icon": "unbound:star_journal",
+      "x": 0,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:star_journal",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:star_journal"
+        },
+        {
+          "type": "shop"
+        }
+      ]
+    },
+    {
+      "id": "prologue.table",
+      "chapter": "prologue",
+      "title": "第一张工作台",
+      "description": "一段原木拆成四块木板，填满随身合成格。请亲手取出工作台。想查下一台机器，在物品栏右侧的 JEI 搜索栏打字，悬停后按 R 查配方、U 查用途。改过键位可在按键设置中查 JEI。",
+      "icon": "minecraft:crafting_table",
+      "x": 96,
+      "y": -38,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.welcome"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "craft",
+          "id": "minecraft:crafting_table",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:torch",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:crafting_table"
+        }
+      ]
+    },
+    {
+      "id": "prologue.market",
+      "chapter": "prologue",
+      "title": "第一笔收入",
+      "description": "从下方进入贸易中心，检查买卖方向与数量，再结算购物车。完成回收、售货箱出货或订单，赚到第一枚金币。日志赠款与队友转账都不计入收入。",
+      "icon": "minecraft:gold_nugget",
+      "x": 96,
+      "y": 38,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.welcome"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "vshop:coins_earned",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "permission",
+          "id": "guide:merchant"
+        }
+      ],
+      "links": [
+        {
+          "type": "shop"
+        }
+      ]
+    },
+    {
+      "id": "prologue.route",
+      "chapter": "prologue",
+      "title": "自选航线",
+      "description": "工作台和第一笔收入选一条就能出发。横排三份小麦做面包。保留一份口粮，沿星图前往家园和农田。已达成的前置无需先领奖。",
+      "icon": "minecraft:bread",
+      "x": 192,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.table",
+        "prologue.market"
+      ],
+      "mode": "any",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:bread",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:oak_sapling",
+          "amount": 1
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:bread"
+        }
+      ]
+    },
+    {
+      "id": "prologue.jade",
+      "chapter": "prologue",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.table"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:wooden_pickaxe",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:stick",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:wooden_pickaxe"
+        }
+      ],
+      "x": 96,
+      "y": -114,
+      "title": "抬头读数",
+      "description": "拿到木镐，准星对着石头，再试着对准箱子。Jade 会提示方块名称和所属模组。没有浮窗时，在按键设置搜索 Jade，检查显示开关。木镐就是本次练习的凭据。",
+      "icon": "minecraft:wooden_pickaxe"
+    },
+    {
+      "id": "prologue.team",
+      "chapter": "prologue",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.welcome"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:paper",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:ink_sac",
+          "amount": 1
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:paper"
+        }
+      ],
+      "x": 0,
+      "y": 114,
+      "title": "同一片星空",
+      "description": "准备一张纸记下队友名。星辰日志原生页左下角可管理队伍，输入 /starteam list 能查看星尘小队。组队前先约定使用哪一队。工程按当前队伍核算，奖励各领一份。独行也能完成。",
+      "icon": "minecraft:paper"
+    },
+    {
+      "id": "home.hearth",
+      "chapter": "home",
+      "title": "今夜有火",
+      "description": "先挖八块圆石，在工作台围成一圈做熔炉。用木板作燃料烧原木，木炭搭配木棍就能照亮落脚点。 初次开荒还没有食物时，可先完成序章的「自选航线」。",
+      "icon": "minecraft:furnace",
+      "x": 0,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.welcome"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:furnace",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:charcoal",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:furnace"
+        }
+      ]
+    },
+    {
+      "id": "home.prefab",
+      "chapter": "home",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.welcome"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "prefab:item_house",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [],
+      "x": 0,
+      "y": -86,
+      "title": "选址与蓝图",
+      "description": "带上初始物品「房子」。先在平坦空地试用 Prefab，预览边界，确认门向、地基和周边箱子都安全再建造。自己盖房也可继续。这里仅检查持有过房子。",
+      "icon": "prefab:item_house"
+    },
+    {
+      "id": "home.light",
+      "chapter": "home",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "home.hearth"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:torch",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:ladder",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:torch"
+        }
+      ],
+      "x": 96,
+      "y": 0,
+      "title": "留一盏灯",
+      "description": "在门口和矿道转角插火把。进洞时沿同一侧放置，回程沿另一侧走。身上同时备够四支就可以动身。",
+      "icon": "minecraft:torch"
+    },
+    {
+      "id": "home.store",
+      "chapter": "home",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "home.light"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:chest",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:oak_sign",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:chest"
+        }
+      ],
+      "x": 192,
+      "y": 0,
+      "title": "归港入库",
+      "description": "留出一面墙给储物箱。八块木板围出空心方框做箱子，给石料、农产和贵重样本分区。将来自动收割的作物也要有地方存放。",
+      "icon": "minecraft:chest"
+    },
+    {
+      "id": "home.workshop",
+      "chapter": "home",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "home.hearth"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "refurbished_furniture:workbench",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "refurbished_furniture:workbench"
+        }
+      ],
+      "x": 96,
+      "y": 86,
+      "title": "木工角",
+      "description": "在 JEI 搜索 @refurbished_furniture，先合成家具工作台。把材料放在身上，在台面选家具时核对用量。",
+      "icon": "refurbished_furniture:workbench"
+    },
+    {
+      "id": "home.chair",
+      "chapter": "home",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "home.workshop"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "refurbished_furniture:oak_chair",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:flower_pot",
+          "amount": 1
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "refurbished_furniture:oak_chair"
+        }
+      ],
+      "x": 192,
+      "y": 86,
+      "title": "窗边一席",
+      "description": "带四块橡木木板去家具工作台，选择橡木椅并取出。给靠窗的座位留一格活动空间。",
+      "icon": "refurbished_furniture:oak_chair"
+    },
+    {
+      "id": "home.iron",
+      "chapter": "home",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "home.store"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:bucket",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:coal",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:bucket"
+        }
+      ],
+      "x": 288,
+      "y": 0,
+      "title": "石器之后",
+      "description": "用石镐取得粗铁，回家熔炼。三枚铁锭先拿来做桶，另一批留给齿轮工坊。用桶引水到农田和水车。 进入「齿轮时代」，从第一圈水花开始搭建工坊。",
+      "icon": "minecraft:bucket"
+    },
+    {
+      "id": "harvest.ship",
+      "chapter": "harvest",
+      "title": "第一次出货",
+      "description": "打开售货箱，把计价作物放进自己的格子。等到次日结算再核对金币。胡萝卜和炒饭都能出货，未定价的物品仍在原处。 前往「齿轮时代」试做自动农场。",
+      "icon": "shipping_box:shipping_box",
+      "x": 0,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "vshop:shipped",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:carrot",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "shipping_box:shipping_box"
+        },
+        {
+          "type": "shop"
+        }
+      ]
+    },
+    {
+      "id": "harvest.order",
+      "chapter": "harvest",
+      "title": "第一封委托",
+      "description": "在贸易中心「星际订单」结算免费入口，或输入 /vshop orders。选一份委托，看清需求、期限和次数。把货带在身上，更新库存后交付。接单不会预扣，逾期不会罚款。",
+      "icon": "minecraft:paper",
+      "x": 106,
+      "y": 86,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "event",
+          "id": "vshop:order_delivered",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "shop"
+        }
+      ]
+    },
+    {
+      "id": "harvest.repeat",
+      "chapter": "harvest",
+      "title": "熟客的来信",
+      "description": "第二次履约后，商人寄来一张空白蓝图。想记录工坊布局，可以把它做成蓝图与笔。",
+      "icon": "create:empty_schematic",
+      "x": 212,
+      "y": 86,
+      "scope": "personal",
+      "category": "hidden",
+      "milestone": false,
+      "hidden": true,
+      "requires": [
+        "harvest.order"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "event",
+          "id": "vshop:order_delivered",
+          "count": 2
+        }
+      ],
+      "reveal": [
+        {
+          "type": "event",
+          "id": "vshop:order_delivered",
+          "count": 2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "blueprint",
+          "id": "create:empty_schematic",
+          "amount": 1
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "create:empty_schematic"
+        }
+      ]
+    },
+    {
+      "id": "harvest.wheat",
+      "chapter": "harvest",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.welcome",
+        "home.iron"
+      ],
+      "mode": "any",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:wheat",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:bone_meal",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:wheat"
+        }
+      ],
+      "x": 0,
+      "y": -86,
+      "title": "第一垄麦",
+      "description": "清理草丛收种子。在水源四格内用锄整地，播种后留出光照，成熟再收割。收下小麦，留一份种子播下一季。",
+      "icon": "minecraft:wheat"
+    },
+    {
+      "id": "harvest.box",
+      "chapter": "harvest",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "harvest.wheat"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "shipping_box:shipping_box",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "shipping_box:shipping_box"
+        },
+        {
+          "type": "shop"
+        }
+      ],
+      "x": 106,
+      "y": 0,
+      "title": "打包待发",
+      "description": "从配方页找到售货箱。先用少量作物试出货，剩余种子留在家里。拿到箱子就完成本步，出货是否到账请看「第一次出货」。",
+      "icon": "shipping_box:shipping_box"
+    },
+    {
+      "id": "harvest.pot",
+      "chapter": "harvest",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "harvest.wheat"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "farmersdelight:cooking_pot",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:bowl",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "farmersdelight:cooking_pot"
+        }
+      ],
+      "x": 106,
+      "y": -86,
+      "title": "晚饭有着落",
+      "description": "在营火上放厨锅，配方页逐格看原料和容器。先准备碗，把盛好的饭从输出格取走。",
+      "icon": "farmersdelight:cooking_pot"
+    },
+    {
+      "id": "harvest.rice",
+      "chapter": "harvest",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "harvest.pot"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "farmersdelight:fried_rice",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "farmersdelight:fried_rice"
+        },
+        {
+          "type": "shop"
+        }
+      ],
+      "x": 212,
+      "y": -86,
+      "title": "一锅炒饭",
+      "description": "在厨锅放入米、蛋、胡萝卜和洋葱，保持加热并备好碗。留一份出门用，富余的送去售货箱。",
+      "icon": "farmersdelight:fried_rice"
+    },
+    {
+      "id": "harvest.trade",
+      "chapter": "harvest",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "harvest.ship"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "vshop:purchased",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "shop"
+        }
+      ],
+      "x": 0,
+      "y": 86,
+      "title": "货款回家",
+      "description": "带着出货收入在贸易中心结算一次有价商品。先确认每份数量，按需补给。只要有成功购买的记录即可。",
+      "icon": "minecraft:emerald"
+    },
+    {
+      "id": "gears.wheel",
+      "chapter": "gears",
+      "title": "第一圈水花",
+      "description": "用八块木板围住传动轴做水车。让水沿轮缘流过，接出转轴。上方是可选的自动农场，下方是冲压线。选「思索」看演示。两路都能向仓储发展。",
+      "icon": "create:water_wheel",
+      "x": 0,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "create:water_wheel",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:oak_planks",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "ponder",
+          "id": "create:water_wheel"
+        },
+        {
+          "type": "jei",
+          "id": "create:water_wheel"
+        }
+      ]
+    },
+    {
+      "id": "gears.bearing",
+      "chapter": "gears",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "gears.wheel"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "create:mechanical_bearing",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "create:mechanical_bearing"
+        },
+        {
+          "type": "ponder",
+          "id": "create:mechanical_bearing"
+        }
+      ],
+      "x": 92,
+      "y": -62,
+      "title": "围田而转",
+      "description": "从水车引出转轴，接到朝上的动力轴承。在轴承顶面铺一排径向木板，用强力胶粘好，可先空载转一圈检查净空。",
+      "icon": "create:mechanical_bearing"
+    },
+    {
+      "id": "gears.harvest",
+      "chapter": "gears",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "gears.bearing"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "create:mechanical_harvester",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "minecraft:chest",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:bone_meal",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "create:mechanical_harvester"
+        },
+        {
+          "type": "ponder",
+          "id": "create:mechanical_harvester"
+        }
+      ],
+      "x": 188,
+      "y": -62,
+      "title": "麦浪收割线",
+      "description": "用铁板制作动力收割机。刀口朝运动方向，扫过成熟作物的高度。将箱子粘在转臂上，用轴承启动，观察箱中收成。此步检查收割机和箱子。",
+      "icon": "create:mechanical_harvester"
+    },
+    {
+      "id": "gears.kitchen",
+      "chapter": "gears",
+      "scope": "personal",
+      "category": "side",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "gears.harvest",
+        "harvest.ship"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "farmersdelight:fried_rice",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "farmersdelight:fried_rice"
+        },
+        {
+          "type": "shop"
+        }
+      ],
+      "x": 284,
+      "y": -62,
+      "title": "从田头到货站",
+      "description": "收下胡萝卜，配上米、蛋和洋葱做炒饭。把富余产物放进售货箱等到账。核对拿到过炒饭和已有一次有效出货，作物来源和出货品种不限。",
+      "icon": "farmersdelight:fried_rice"
+    },
+    {
+      "id": "gears.press",
+      "chapter": "gears",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "gears.wheel"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "create:mechanical_press",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "create:mechanical_press"
+        },
+        {
+          "type": "ponder",
+          "id": "create:mechanical_press"
+        }
+      ],
+      "x": 92,
+      "y": 62,
+      "title": "向下的力",
+      "description": "由上到下放传动轴、安山机壳和铁块，做出动力冲压机。将动力接入侧轴。让压头与下方置物台之间留一格空气。",
+      "icon": "create:mechanical_press"
+    },
+    {
+      "id": "gears.iron",
+      "chapter": "gears",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "gears.press"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "event",
+          "id": "unbound_integration:iron_sheet_pressed",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "create:iron_sheet"
+        },
+        {
+          "type": "ponder",
+          "id": "create:mechanical_press"
+        }
+      ],
+      "x": 188,
+      "y": 62,
+      "title": "铁锭成板",
+      "description": "亲自放置并驱动动力冲压机。旧机器可空手潜行右击重新登记。将铁锭放在置物台，留在机器 8 格内，等压头产出铁板。捡到铁板或冲压其他金属都不计。",
+      "icon": "create:iron_sheet"
+    },
+    {
+      "id": "gears.copper",
+      "chapter": "gears",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "gears.iron"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "create:copper_sheet",
+          "count": 2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:glass_pane",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "create:copper_sheet"
+        },
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:solar_sail"
+        }
+      ],
+      "x": 284,
+      "y": 62,
+      "title": "铜板与帆骨",
+      "description": "同一台机器换用铜锭。保留两块铜板做批量太阳帆，三块还能轧成铜管。铁板留给结构光束；再压铁板会变成蒙皮板。",
+      "icon": "create:copper_sheet"
+    },
+    {
+      "id": "gears.hub",
+      "chapter": "gears",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "gears.copper",
+        "gears.kitchen"
+      ],
+      "mode": "any",
+      "goals": [
+        {
+          "type": "item",
+          "id": "create:belt_connector",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:redstone",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "create:belt_connector"
+        },
+        {
+          "type": "ponder",
+          "id": "create:belt_connector"
+        }
+      ],
+      "x": 389,
+      "y": 18,
+      "title": "工坊接驳",
+      "description": "料理出货和金属板任选一路。用机械动力传送带连接两根平行的传动轴，在末端接箱子和漏斗。现在可以研究供电与 ME 仓储了。",
+      "icon": "create:belt_connector"
+    },
+    {
+      "id": "gears.union",
+      "chapter": "gears",
+      "scope": "personal",
+      "category": "side",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "gears.kitchen",
+        "gears.copper"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:hopper",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:hopper"
+        },
+        {
+          "type": "ponder",
+          "id": "create:portable_storage_interface"
+        }
+      ],
+      "x": 376,
+      "y": -119,
+      "title": "两路会师",
+      "description": "两条生产线都就绪时，准备一个漏斗做接收试验。停下转臂转移收成，或用成对的移动式存储接口把农产送出。此挑战不会阻挡第四章。",
+      "icon": "minecraft:hopper"
+    },
+    {
+      "id": "digital.core",
+      "chapter": "digital",
+      "title": "网络中枢",
+      "description": "ME 控制器给大型网络分配通道。小网可先用能源接收器供电，设备多了再接控制器。检查线缆通道占用，确保驱动器与终端都在线。",
+      "icon": "ae2:controller",
+      "x": 0,
+      "y": 60,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "ae2:controller",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "ae2:controller"
+        }
+      ]
+    },
+    {
+      "id": "digital.furnator",
+      "chapter": "digital",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "gears.hub"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "powah:furnator_starter",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:coal",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "powah:furnator_starter"
+        },
+        {
+          "type": "jei",
+          "id": "powah:capacitor_basic"
+        }
+      ],
+      "x": 0,
+      "y": -92,
+      "title": "炉火变电流",
+      "description": "在 Powah 初级熔炉发电机里放入煤或木炭。将输出面接向相邻储能或机器，观察 FE 增加。初级型号用小型电容，批量太阳帆要另做中型。",
+      "icon": "powah:furnator_starter"
+    },
+    {
+      "id": "digital.buffer",
+      "chapter": "digital",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "digital.furnator"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "powah:energy_cell_starter",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "powah:energy_cell_starter"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:energy_acceptor"
+        }
+      ],
+      "x": 100,
+      "y": -92,
+      "title": "存下余电",
+      "description": "把初级能量单元接到发电机的输出面。先充一段时间，撤掉燃料再带负载。输入输出面相反时，检查两边的面板设置。",
+      "icon": "powah:energy_cell_starter"
+    },
+    {
+      "id": "digital.flux",
+      "chapter": "digital",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "digital.buffer"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "fluxnetworks:flux_plug",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "fluxnetworks:flux_point",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "fluxnetworks:flux_plug"
+        },
+        {
+          "type": "jei",
+          "id": "fluxnetworks:flux_point"
+        }
+      ],
+      "x": 100,
+      "y": -182,
+      "title": "隔空送电",
+      "description": "把通量网络输入点接发电端，接入点贴在用电端。创建私人网络，选同一网络并核对存取权限。两端方向颠倒时，设备会一直缺电。",
+      "icon": "fluxnetworks:flux_plug"
+    },
+    {
+      "id": "digital.chip",
+      "chapter": "digital",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "digital.buffer"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "ae2:logic_processor",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:redstone",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "ae2:logic_processor"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:inscriber"
+        }
+      ],
+      "x": 200,
+      "y": -92,
+      "title": "让石英运算",
+      "description": "在通电的 AE2 压印器中，用逻辑压印模板和金锭制成逻辑电路。用硅压印模板处理硅。最后将电路、红石粉与压印硅片按 JEI 叠放，取出逻辑处理器。",
+      "icon": "ae2:logic_processor"
+    },
+    {
+      "id": "digital.drive",
+      "chapter": "digital",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "digital.chip"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "ae2:drive",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "ae2:item_storage_cell_1k",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "ae2:drive"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:item_storage_cell_1k"
+        }
+      ],
+      "x": 200,
+      "y": 0,
+      "title": "第一格存储",
+      "description": "做一个 1k ME 物品存储元件，装入 ME 驱动器。驱动器接入有电的网络后再存货。元件同时受字节数和种类数限制。",
+      "icon": "ae2:drive"
+    },
+    {
+      "id": "digital.terminal",
+      "chapter": "digital",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "digital.drive"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "ae2:terminal",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "ae2:fluix_glass_cable",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 5
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "ae2:terminal"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:fluix_glass_cable"
+        }
+      ],
+      "x": 300,
+      "y": 0,
+      "title": "接入星港",
+      "description": "把 ME 终端装在线缆上。驱动器、终端和供电必须接在同一网络，先存取一份小麦验证。这里记录终端与线缆；后续月球快递另验整批入库。",
+      "icon": "ae2:terminal"
+    },
+    {
+      "id": "digital.expand",
+      "chapter": "digital",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "digital.terminal",
+        "digital.core"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "extendedae:ex_drive",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 5
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "extendedae:ex_drive"
+        },
+        {
+          "type": "jei",
+          "id": "extendedae:crystal_assembler"
+        }
+      ],
+      "x": 200,
+      "y": 92,
+      "title": "扩展机柜",
+      "description": "在 ExtendedAE 的水晶装配器中放入空 ME 驱动器、两根玻璃线缆、容量卡和并发处理器。先取出所有存储元件，做好标记，再组装 ME 扩展驱动器。",
+      "icon": "extendedae:ex_drive"
+    },
+    {
+      "id": "digital.sailkit",
+      "chapter": "digital",
+      "scope": "personal",
+      "category": "side",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "gears.copper",
+        "digital.chip"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "powah:capacitor_basic",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "minecraft:glass_pane",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:solar_sail"
+        },
+        {
+          "type": "jei",
+          "id": "powah:capacitor_basic"
+        }
+      ],
+      "x": 300,
+      "y": -182,
+      "title": "帆面备料",
+      "description": "备好两块铜板、逻辑处理器、中型基础电容和四块玻璃板。加一枚钛锭可制 64 张太阳帆。没有钛时，玻璃板配铜锭和红石粉可做 6 张，配铜板和青金石可做 24 张。",
+      "icon": "dysoncubeproject:solar_sail"
+    },
+    {
+      "id": "starlight.sail",
+      "chapter": "starlight",
+      "title": "恒星来信",
+      "description": "给电磁弹射器投入结构梁，等梁发完再放太阳帆。每根梁容纳 6 帆。确认自己的戴森立方已有部署记录；手里的帆和队友的帆不会点亮这里。",
+      "icon": "dysoncubeproject:solar_sail",
+      "x": 0,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "dysoncubeproject:solar_sail",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:solar_sail"
+        }
+      ]
+    },
+    {
+      "id": "starlight.frame",
+      "chapter": "starlight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.welcome"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "dysoncubeproject:beam",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:iron_nugget",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:beam"
+        },
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:solar_sail"
+        }
+      ],
+      "x": 0,
+      "y": -96,
+      "title": "搭起第一根梁",
+      "description": "两枚铁锭和两枚铁粒交错摆放可做四根结构梁。用铁板、安山合金和铁粒做十六根。把两根留给设备，剩余的才装进弹射器。",
+      "icon": "dysoncubeproject:beam"
+    },
+    {
+      "id": "starlight.launch",
+      "chapter": "starlight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "starlight.frame"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "dysoncubeproject:em_railejector_controller",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:glass_pane",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:em_railejector_controller"
+        }
+      ],
+      "x": 102,
+      "y": -96,
+      "title": "日照窗口",
+      "description": "在无遮挡的场地放下电磁弹射器控制器。四周留出成形空间，晴天白昼可先靠日照启动。若装不下帆，检查发射槽和已部署的梁。",
+      "icon": "dysoncubeproject:em_railejector_controller"
+    },
+    {
+      "id": "starlight.receiver",
+      "chapter": "starlight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "starlight.launch"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "dysoncubeproject:ray_receiver_controller",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:ray_receiver_controller"
+        },
+        {
+          "type": "jei",
+          "id": "powah:energy_cell_starter"
+        }
+      ],
+      "x": 204,
+      "y": -96,
+      "title": "接住光束",
+      "description": "用两张太阳帆、结构梁、铜锭和铁锭合成射线接收站控制器。用同一角色放置两台设备，核对界面归属。接收站正下方先留一格放储能。",
+      "icon": "dysoncubeproject:ray_receiver_controller"
+    },
+    {
+      "id": "starlight.charge",
+      "chapter": "starlight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "event",
+          "id": "unbound_integration:cell_charged",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "powah:energy_cell_starter"
+        },
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:ray_receiver_controller"
+        }
+      ],
+      "x": 0,
+      "y": 96,
+      "title": "第一格电",
+      "description": "靠近 Powah 能量单元，主手空着潜行右击开始读表，随后松开潜行。保持在 8 格内约 20 秒，让接收站或其他电源充电。满电或只放电不计。若又潜行空手点了别的方块，请重新读表。",
+      "icon": "powah:energy_cell_starter"
+    },
+    {
+      "id": "starlight.grid",
+      "chapter": "starlight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "starlight.sail",
+        "starlight.charge"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "dysoncubeproject:solar_sail",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:solar_sail"
+        },
+        {
+          "type": "jei",
+          "id": "powah:energy_cell_basic"
+        }
+      ],
+      "x": 108,
+      "y": 48,
+      "title": "点亮基地",
+      "description": "本人部署四张帆，并见证一次储能净充入。晴天四帆实测 80 FE/t，夜间请靠储能过渡。两项分别记录，接入其他发电机也能完成充电测试。",
+      "icon": "dysoncubeproject:solar_sail"
+    },
+    {
+      "id": "starlight.reserve",
+      "chapter": "starlight",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "starlight.grid"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "dysoncubeproject:solar_sail",
+          "count": 28
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "powah:energy_cell_basic"
+        },
+        {
+          "type": "jei",
+          "id": "fluxnetworks:flux_plug"
+        }
+      ],
+      "x": 212,
+      "y": 48,
+      "title": "跨过黑夜",
+      "description": "再加四根梁和二十四张帆。晴天二十八帆实测 560 FE/t。用通量网络把余电送往机房，查看整夜后的电量再扩建。此处核对本人部署数。",
+      "icon": "powah:energy_cell_basic"
+    },
+    {
+      "id": "starlight.series",
+      "chapter": "starlight",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "digital.sailkit"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "dysoncubeproject:solar_sail",
+          "count": 24
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:glass_pane",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:solar_sail"
+        }
+      ],
+      "x": 212,
+      "y": 140,
+      "title": "铜板成批",
+      "description": "通往发射场的另一条路来自数字工坊。钛锭配处理器、电容、铜板和玻璃板可做 64 帆。先备一批 24 帆也能交接，包裹请先拆开。",
+      "icon": "dysoncubeproject:solar_sail"
+    },
+    {
+      "id": "flight.moon",
+      "chapter": "flight",
+      "title": "落月",
+      "description": "在原生星图选月球，核对燃料、着陆腿和返程级。点火后按飞行提示转移、下降。本人抵达，或有过本人月球采矿记录即可。提前登陆也能从这里进入采样任务。",
+      "icon": "unbound:lunar_rocket",
+      "x": 0,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "dimension",
+          "id": "unbound:moon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "permission",
+          "id": "guide:lunar"
+        }
+      ],
+      "links": [
+        {
+          "type": "planet",
+          "id": "unbound:moon"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:lunar_rocket"
+        }
+      ]
+    },
+    {
+      "id": "flight.scope",
+      "chapter": "flight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "prologue.welcome"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:refractor_telescope",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:refractor_telescope"
+        },
+        {
+          "type": "planet",
+          "id": "unbound:moon"
+        }
+      ],
+      "x": 0,
+      "y": -98,
+      "title": "望远镜旁",
+      "description": "在有围护、视野开阔的位置放置折射望远镜。打开原生「路线」查找望远镜说明。等月球升起，稳住视野并按住观测。",
+      "icon": "unbound:refractor_telescope"
+    },
+    {
+      "id": "flight.observe",
+      "chapter": "flight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound:body_moon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "planet",
+          "id": "unbound:moon"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:refractor_telescope"
+        }
+      ],
+      "x": 108,
+      "y": -98,
+      "title": "辨认月球",
+      "description": "到原生「世界」核对月球条目。这里只读原生日志的月球发现状态，队伍可见的观测也有效。拿到月岩、进入月球维度和观测分别记录。",
+      "icon": "unbound:refractor_telescope"
+    },
+    {
+      "id": "flight.suit",
+      "chapter": "flight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:spacesuit_helmet",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "unbound:spacesuit_chestplate",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "unbound:spacesuit_leggings",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "unbound:spacesuit_boots",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:spacesuit_chestplate"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:oxygen_tank_mk1"
+        }
+      ],
+      "x": 0,
+      "y": 103,
+      "title": "生命支持",
+      "description": "首航备好头盔、胸甲、护腿和靴子。借更衣台检查氧气与温控，在「路线」核对宇航服配置。节点只核对四件基础装备；起飞前仍要检查氧量。",
+      "icon": "unbound:spacesuit_chestplate"
+    },
+    {
+      "id": "flight.pad",
+      "chapter": "flight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:launch_pad",
+          "count": 9
+        },
+        {
+          "type": "item",
+          "id": "unbound:lunar_rocket",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:launch_pad"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:lunar_rocket"
+        }
+      ],
+      "x": 108,
+      "y": 103,
+      "title": "发射场",
+      "description": "准备九块发射台铺成三乘三。沿中轴向上搭发动机、两段油箱、箭体、登月舱和鼻锥，周围装四片尾翼。先在原生路线看结构，再按提示组装。",
+      "icon": "unbound:launch_pad"
+    },
+    {
+      "id": "flight.return",
+      "chapter": "flight",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "flight.pad"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:module_return_stage",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "unbound:module_landing_gear",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:bread",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:module_return_stage"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:module_landing_gear"
+        }
+      ],
+      "x": 216,
+      "y": 103,
+      "title": "回程优先",
+      "description": "将着陆腿和返程级分装在箭体两侧。首航实测带八罐燃料，两块满电电池一装一备。先认齐模块，再用原生界面核对实际消耗。",
+      "icon": "unbound:module_return_stage"
+    },
+    {
+      "id": "flight.power",
+      "chapter": "flight",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "starlight.charge"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:charging_station",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:charging_station"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:battery"
+        }
+      ],
+      "x": 216,
+      "y": -98,
+      "title": "舱外充电",
+      "description": "从「第一格电」过来，准备 Unbound 充电站和返程电池。能量单元有电仍要检查充电站的输入条件与电池读数，出发前把备用电池留在背包。",
+      "icon": "unbound:charging_station"
+    },
+    {
+      "id": "flight.check",
+      "chapter": "flight",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "flight.observe",
+        "flight.return",
+        "flight.suit"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:fuel_canister",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:fuel_canister"
+        }
+      ],
+      "x": 216,
+      "y": 0,
+      "title": "放行核对",
+      "description": "月球发现、返程模块和生命支持都就绪后，再清点燃料。装入火箭前在背包同时备满八罐。已登月可直接做采样，这项检查是额外航前练习。",
+      "icon": "unbound:fuel_canister"
+    },
+    {
+      "id": "flight.relay",
+      "chapter": "flight",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "starlight.charge",
+        "flight.moon"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:star_journal",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "planet",
+          "id": "unbound:moon"
+        }
+      ],
+      "x": 106,
+      "y": 0,
+      "title": "电网到月面",
+      "description": "在基地完成一次储能实测，并抵达月球。选下方的前置可回看充电或登月记录。需要月岩时，从「落月」的后续任务前往第七章。",
+      "icon": "unbound:star_journal"
+    },
+    {
+      "id": "frontier.sample",
+      "chapter": "frontier",
+      "title": "一份月岩样本",
+      "description": "在月球用铁镐或更高等级工具开采天然钛铁矿，亲手收下粗钛铁矿。伙伴的资格、复购物和机器产出都不能替代亲采。想回看航程可点前置「落月」。",
+      "icon": "unbound:raw_ilmenite",
+      "x": 0,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "flight.moon"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "sample",
+          "id": "unbound:raw_ilmenite",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "planet",
+          "id": "unbound:moon"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:raw_ilmenite"
+        }
+      ]
+    },
+    {
+      "id": "frontier.selenite",
+      "chapter": "frontier",
+      "title": "透石膏标本",
+      "description": "在月球寻找天然透石膏矿，用合适的镐亲手开采并收下碎片。把它留给轨道采集器的分析工序。",
+      "icon": "unbound:selenite_shard",
+      "x": 0,
+      "y": 90,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "flight.moon"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "sample",
+          "id": "unbound:selenite_shard",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "planet",
+          "id": "unbound:moon"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:selenite_shard"
+        }
+      ]
+    },
+    {
+      "id": "frontier.unlock",
+      "chapter": "frontier",
+      "title": "矿物档案",
+      "description": "有效首采时的小队成员获得永久复购资格。后来才加入的成员需要亲自首采。这里只核对本人能否复购粗钛铁矿，未亲采也可能有资格。",
+      "icon": "unbound:raw_ilmenite",
+      "x": 108,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "discovery",
+          "id": "unbound:raw_ilmenite",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "shop"
+        },
+        {
+          "type": "planet",
+          "id": "unbound:moon"
+        }
+      ]
+    },
+    {
+      "id": "frontier.buy",
+      "chapter": "frontier",
+      "title": "补给抵达",
+      "description": "进入贸易中心的星际资源页，选已解锁的矿物，检查单价后结算。这里记录成功复购过任一种外星矿物，普通商品、拿到赠品或首采本身都不计。",
+      "icon": "minecraft:chest",
+      "x": 220,
+      "y": 0,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "vshop:repurchase_unbound",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "shop"
+        }
+      ]
+    },
+    {
+      "id": "frontier.research",
+      "chapter": "frontier",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "frontier.sample",
+        "frontier.unlock"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:raw_ilmenite",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:raw_ilmenite"
+        },
+        {
+          "type": "shop"
+        }
+      ],
+      "x": 108,
+      "y": 90,
+      "title": "从样本到补给",
+      "description": "先带回真实样本，再用个人资格回到贸易中心。留下一份粗钛铁矿供轨道采集器分析，复购件可以作原料，不能充当原始采样事件。",
+      "icon": "unbound:raw_ilmenite"
+    },
+    {
+      "id": "frontier.hull",
+      "chapter": "frontier",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "advancement",
+          "id": "unbound:path/shipyard",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:shipyard_console"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:shipyard_crane"
+        }
+      ],
+      "x": 0,
+      "y": -100,
+      "title": "船坞选址",
+      "description": "先取得船坞控制台，解锁原生进度「造船匠」。控制台放在长边中点，后方同高铺 9×5 船台板。对角各立四节塔吊，点击控制台核对缺块。详图见原生船坞页。",
+      "icon": "unbound:shipyard_console"
+    },
+    {
+      "id": "frontier.parts",
+      "chapter": "frontier",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "frontier.hull"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:ship_frame",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "unbound:ship_drive",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "unbound:ship_cockpit",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "unbound:ship_core",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:ship_frame"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:ship_core"
+        }
+      ],
+      "x": 110,
+      "y": -100,
+      "title": "四件船装",
+      "description": "在船坞选已解锁的舰型，查看船体段、主引擎、驾驶舱和飞船核心的数量。以胡蜂为例，依次需要 4、3、1、1 件。这里只检查四种部件是否经手。",
+      "icon": "unbound:ship_frame"
+    },
+    {
+      "id": "frontier.ship",
+      "chapter": "frontier",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "advancement",
+          "id": "unbound:path/starship",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 5
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:ship_blueprint"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:shipyard_console"
+        }
+      ],
+      "x": 0,
+      "y": -188,
+      "title": "星舰入列",
+      "description": "用可用蓝图或已解锁舰型，在船坞点击建造。等吊臂组装完，查看原生造船进度。任一原生舰型完成此进度均可，拿到蓝图和开工都不计。",
+      "icon": "unbound:ship_swift"
+    },
+    {
+      "id": "frontier.pilot",
+      "chapter": "frontier",
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "frontier.ship"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "advancement",
+          "id": "unbound:path/above_sky",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:ship_cockpit"
+        }
+      ],
+      "x": 110,
+      "y": -188,
+      "title": "离港首航",
+      "description": "新船油箱是空的。按航线备燃料，例如星舰用氦-3。对机头进入驾驶席，持续爬升至转场结束。以原生进度「云层之上」为准，记得留足返程燃料。",
+      "icon": "unbound:ship_cockpit"
+    },
+    {
+      "id": "frontier.mars",
+      "chapter": "frontier",
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "dimension",
+          "id": "unbound:mars",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "planet",
+          "id": "unbound:mars"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:interplanetary_rocket"
+        }
+      ],
+      "x": 220,
+      "y": -100,
+      "title": "红色地平线",
+      "description": "从「世界」核对火星观测和轨道条件。选择支持该航线的交通工具，按原生要求检查防护和返程储备。抵达火星或有本人当地首采记录即可。",
+      "icon": "unbound:mars_rock"
+    },
+    {
+      "id": "frontier.peridot",
+      "chapter": "frontier",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "frontier.mars"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "sample",
+          "id": "unbound:peridot",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "planet",
+          "id": "unbound:mars"
+        },
+        {
+          "type": "shop"
+        }
+      ],
+      "x": 332,
+      "y": -100,
+      "title": "绿晶切面",
+      "description": "在火星用铁镐或更高等级工具挖天然橄榄石矿，收下橄榄石。只给实际采样者记这一项。",
+      "icon": "unbound:peridot"
+    },
+    {
+      "id": "frontier.salt",
+      "chapter": "frontier",
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "frontier.mars"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "sample",
+          "id": "unbound:perchlorate_salt",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "planet",
+          "id": "unbound:mars"
+        },
+        {
+          "type": "shop"
+        }
+      ],
+      "x": 332,
+      "y": -188,
+      "title": "盐层采样",
+      "description": "用石镐或更高等级工具采集火星的天然高氯酸盐矿，确保背包能接住真实掉落。新样本解锁后，到贸易中心核对可购数量。",
+      "icon": "unbound:perchlorate_salt"
+    },
+    {
+      "id": "orbit.build",
+      "chapter": "orbit",
+      "title": "第一座轨道设施",
+      "description": "在月球亲采两份同种矿样，用 /ubmoon 分析一份。回主世界准备星际工业终端、轨道工程发射平台、12 铁锭、8 铜锭和 4 红石粉。主手拿另一份矿样，在终端选择月球、采集器和一条空轨，核对材料再确认开工。到露天平台前，用 /ublauncher bind <订单编号> 绑定，执行 /ublauncher fuel 投煤。四批物资全部部署才算建成，在途材料不计入进度。\n月球满轨时请直接转到「随船签收」，使用获准操作的现有设施，无需再占一轨。",
+      "icon": "unbound_integration:interstellar_terminal",
+      "x": 0,
+      "y": 0,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:facility_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:redstone",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_integration:interstellar_terminal"
+        },
+        {
+          "type": "jei",
+          "id": "unbound_megastructures:orbital_launcher"
+        }
+      ]
+    },
+    {
+      "id": "orbit.produce",
+      "chapter": "orbit",
+      "title": "轨道开工",
+      "description": "在星际工业终端找到已建的月球采集器，核对设施编号。用 /ubmoon charge <编号> 给这台采集器充电，再用 /ubmoon status <编号> 核对首批产量。先把矿物留在轨道仓里，供物流站接运。",
+      "icon": "minecraft:hopper",
+      "x": 98,
+      "y": -88,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.build"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:produced",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": []
+    },
+    {
+      "id": "orbit.freight",
+      "chapter": "orbit",
+      "title": "穿过大气层",
+      "description": "先在星际工业终端查找可用物流站。月球满轨时，其他星球的站也能接运月矿。若需新站，可选地球空轨预览并开工，再到地面平台发射材料。竣工后用 /ubfacility select <编号> 选站，打开并关闭目标箱或 ME 接口，靠近执行 /ubfreight bind。配置月矿航线，给站点供电并启动。普通箱子也能完成本步。\n个人参与路线见「随船签收」。箱子只能证明货运，首单仍需主世界 ME 实收。",
+      "icon": "minecraft:barrel",
+      "x": 202,
+      "y": -88,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.produce"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:freight_delivered",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": []
+    },
+    {
+      "id": "orbit.ae2",
+      "chapter": "orbit",
+      "title": "来自月球的第一份快递",
+      "description": "经物流站把月球轨道矿物运入主世界同网的 ME 接口整方块。驱动器装入物品存储元件，留好通道与容量。用 /ubfreight history 查看批号，余货清零后才签收。手放、箱子中转和只收一部分都不计。既有首批回执自动沿用。\n月球满轨或已有设施时，也可完成「随船签收」。两条路线共用本人的一次首单奖励。个人签收不会替工程补建造记录。",
+      "icon": "ae2:fluix_crystal",
+      "x": 300,
+      "y": 0,
+      "scope": "project",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "orbit.freight",
+        "orbit.build"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "event",
+          "id": "unbound_megastructures:ae2_first_delivery",
+          "count": 1
+        },
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:ae2_first_delivery",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 5
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "ae2:interface"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:drive"
+        }
+      ],
+      "alternative": "orbit.crew"
+    },
+    {
+      "id": "orbit.sample",
+      "chapter": "orbit",
+      "title": "装进信封的月尘",
+      "description": "从第七章两种月面样本里任选一种亲采。带走两份相同矿样，一份交分析，一份留给部署。队友能共享工程，个人采样记录由自己取得。",
+      "icon": "unbound:selenite_shard",
+      "x": -110,
+      "y": 104,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "frontier.sample",
+        "frontier.selenite"
+      ],
+      "mode": "any",
+      "goals": [
+        {
+          "type": "dimension",
+          "id": "unbound:moon",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "planet",
+          "id": "unbound:moon"
+        }
+      ]
+    },
+    {
+      "id": "orbit.press",
+      "chapter": "orbit",
+      "title": "压出第一张铁板",
+      "description": "把铁锭放在接有动力的冲压机下。回看第三章的压板记录，铁板留给结构光束。已有压板记录可直接沿用。",
+      "icon": "create:iron_sheet",
+      "x": -110,
+      "y": 200,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "gears.iron"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "event",
+          "id": "unbound_integration:iron_sheet_pressed",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "ponder",
+          "id": "create:mechanical_press"
+        }
+      ]
+    },
+    {
+      "id": "orbit.logic",
+      "chapter": "orbit",
+      "title": "分拣之前",
+      "description": "在压印器做出逻辑处理器，备好 ME 接口整方块。用驱动器内的物品存储元件接货。留一个空闲通道，打开终端查容量。",
+      "icon": "ae2:interface",
+      "x": 0,
+      "y": 200,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.press",
+        "digital.chip"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "ae2:interface",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "id": "ae2:logic_processor",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 1
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "ae2:interface"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:logic_processor"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:drive"
+        }
+      ]
+    },
+    {
+      "id": "orbit.power",
+      "chapter": "orbit",
+      "title": "两盏绿灯",
+      "description": "回看第五章的充电记录。让 ME 网络持续供电，再用 /ubfreight 检查站点电量。物流站和网络要分别供电。",
+      "icon": "powah:energy_cell_starter",
+      "x": 100,
+      "y": 200,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.logic",
+        "starlight.charge"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "event",
+          "id": "unbound_integration:cell_charged",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "powah:energy_cell_starter"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:energy_acceptor"
+        }
+      ]
+    },
+    {
+      "id": "orbit.collector",
+      "chapter": "orbit",
+      "title": "月面发件人",
+      "description": "在星际工业终端查看天体容量和采集器状态。预览不占轨，确认开工才占一条共享轨道。升级沿用原位，离线和缺电均保留位置。缺电先充电，满仓先安排出库。需要三维星图时，用终端合成全息指挥中心。把核心放在 3×3 平面正中，四角放涂蜡铜块，四边中点放海晶灯。空手点核心查看星图，拆除入口不会释放轨道。",
+      "icon": "unbound:raw_ilmenite",
+      "x": 0,
+      "y": 104,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.sample",
+        "orbit.build"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:collector_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 1
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_integration:holographic_command_center"
+        }
+      ]
+    },
+    {
+      "id": "orbit.station",
+      "chapter": "orbit",
+      "title": "收货地址",
+      "description": "在终端核对接运站与目的地。新建物流站需要 8 铁锭、8 铜锭和 4 红石粉。选轨确认后，到现场让轨道工程发射平台送齐物资。竣工后选定接运站，打开主世界 ME 接口，关窗后在五格内执行 /ubfreight bind，三十秒内完成。",
+      "icon": "minecraft:chest",
+      "x": 100,
+      "y": 104,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.collector"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:station_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 1
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "orbit.check",
+      "chapter": "orbit",
+      "title": "核对运单",
+      "description": "将采样、冲压、AE2 制件和供电记录与本工程的首单相核对。两人分工时，各自能先查看工程签收记录，个人工序可随时补记。",
+      "icon": "ae2:terminal",
+      "x": 300,
+      "y": 150,
+      "scope": "project",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.power",
+        "orbit.station",
+        "orbit.ae2"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:ae2_first_delivery",
+          "count": 1
+        },
+        {
+          "type": "event",
+          "id": "unbound_megastructures:ae2_first_delivery",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "ae2:terminal"
+        }
+      ]
+    },
+    {
+      "id": "orbit.vault",
+      "chapter": "orbit",
+      "title": "轨道仓储中心",
+      "description": "在星际工业终端选空轨建设仓储中心，到轨道工程发射平台送齐建材。建成后选定仓库，放好两台同网、有电、有通道的 ME 接口。打开首接口再关闭，靠近执行 /ubvault bind。公共页面可查看设施，库存与网络仍按原授权存取。",
+      "icon": "ae2:drive",
+      "x": 0,
+      "y": -186,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:vault_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "ae2:interface"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:drive"
+        }
+      ]
+    },
+    {
+      "id": "orbit.refinery",
+      "chapter": "orbit",
+      "title": "分出金属",
+      "description": "在星际工业终端为精炼站选空轨，核对所选仓库再确认建设。到地面平台发射材料。竣工后给精炼站充电，选定矿石和配方，先给产物留出库位，再启动第一条精炼线。",
+      "icon": "minecraft:blast_furnace",
+      "x": 104,
+      "y": -242,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.vault"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:refinery_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "orbit.farm",
+      "chapter": "orbit",
+      "title": "舷窗旁的麦田",
+      "description": "在星际工业终端给生态农场选空轨，核对所选仓库。轨道工业控制器是建材，和其他材料一起交给地面平台发射。竣工后向仓库送入种子，用 /ubfarm 投种并选择收获目标。满仓时先腾出空间，无需重新投种。",
+      "icon": "minecraft:wheat",
+      "x": 104,
+      "y": -164,
+      "scope": "project",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.vault"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:farm_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_megastructures:orbital_controller"
+        }
+      ]
+    },
+    {
+      "id": "orbit.sails",
+      "chapter": "orbit",
+      "title": "给阳光留出跑道",
+      "description": "在主世界放帆梁装配台，四角用铜块，四边用铁块。沿一个正方向相隔四格放原生电磁弹射器。瞄准装配台执行 /ubsail build，留出上空，接好仓储、ME 和电源。组装站独立运行，不占轨道。到现场调整设备，终端可查看工况。独立帆可以先发电，正式建球才占恒星工程位。",
+      "icon": "unbound_megastructures:sail_works",
+      "x": -108,
+      "y": -186,
+      "scope": "project",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.vault"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:sail_works_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_megastructures:sail_works"
+        },
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:solar_sail"
+        }
+      ]
+    },
+    {
+      "id": "voyage.line",
+      "chapter": "voyage",
+      "title": "从运单到航线",
+      "description": "从星际工业终端进入物流管理。选生产设施、货物与登记接收端，设置源仓保留和接收上限，保存后主动启动。按接收端实收核对货单，仍在路上的货物另计。已有工程实际签收的货物可回填。",
+      "icon": "minecraft:chest_minecart",
+      "x": 0,
+      "y": 0,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:freight_delivered",
+          "count": 1
+        },
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:station_built",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": []
+    },
+    {
+      "id": "voyage.pad",
+      "chapter": "voyage",
+      "title": "第一扇舱门",
+      "description": "在终端查找已建成的设施，记下编号。若要布置独立舱口，用八块磨制深板岩围住铁块，中央放空讲台，留出上空后执行 /ubcabin bind <设施编号>。空手点击讲台入舱。舱口供人员出入，远程管理无需逐座放置讲台。",
+      "icon": "minecraft:lectern",
+      "x": 0,
+      "y": -96,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "orbit.freight"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "minecraft:lectern",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:lectern"
+        }
+      ]
+    },
+    {
+      "id": "voyage.lift",
+      "chapter": "voyage",
+      "title": "太空电梯",
+      "description": "铺设 5×5 磨制深板岩地面，四角换海晶灯，中心换涂蜡铜块。站在地表站内，对准中央上方的空讲台执行 /ublift bind <设施编号>。在站内空手点讲台选择目的地并乘梯。电梯连接已有设施，不占新轨道。终端和指挥中心只显示运行情况，乘梯要到现场。",
+      "icon": "minecraft:sea_lantern",
+      "x": 105,
+      "y": -90,
+      "scope": "project",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:elevator_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "minecraft:lectern"
+        },
+        {
+          "type": "jei",
+          "id": "minecraft:waxed_copper_block"
+        }
+      ]
+    },
+    {
+      "id": "voyage.dock",
+      "chapter": "voyage",
+      "title": "四盏泊位灯",
+      "description": "在星际工业终端给船坞选一条空轨，备齐 16 铁块、8 铜块、4 海晶灯和 2 避雷针。确认开工后，通过地面发射平台送齐物资。在停稳的本人星舰旁登记，清舱后到太空电梯选择船坞，前往舰桥。",
+      "icon": "unbound:shipyard_console",
+      "x": 214,
+      "y": -90,
+      "scope": "project",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "voyage.lift"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:dock_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "voyage.bridge",
+      "chapter": "voyage",
+      "title": "货物有去处，舰船有归处",
+      "description": "核对已签收的货单、电梯和船坞。舰桥灯光标出泊位，先验船况与油量，再沿引导灯走向登舰台。离港前请清点返航燃料。",
+      "icon": "unbound:ship_cockpit",
+      "x": 317,
+      "y": 0,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "voyage.dock",
+        "voyage.line"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:elevator_built",
+          "count": 1
+        },
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:dock_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "voyage.stores",
+      "chapter": "voyage",
+      "title": "返程余量",
+      "description": "回看第七章的离港首航。准备一罐氦-3练习补给，实际带量看星舰油表、航线和返程栏。原生星舰可以先行探索，工程船坞供维修与停靠。",
+      "icon": "unbound:helium_canister",
+      "x": 105,
+      "y": 102,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "frontier.pilot"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:helium_canister",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 1
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:helium_canister"
+        }
+      ]
+    },
+    {
+      "id": "voyage.drive",
+      "chapter": "voyage",
+      "title": "太阳之外",
+      "description": "到冥王星边缘之环取得门槛之钥。用它和心冰、锇铱、镍纹石、霍金火花制作星际驱动器 I。放进 A 级或更高星舰的空模块槽，导航记录要另做观测。",
+      "icon": "unbound:ship_module_star_drive_1",
+      "x": 214,
+      "y": 102,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:ship_module_star_drive_1",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:ship_module_star_drive_1"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:threshold_key"
+        }
+      ]
+    },
+    {
+      "id": "voyage.jump",
+      "chapter": "voyage",
+      "title": "航向标记",
+      "description": "驾驶舱打开星际地图，选已记录的目的地并规划航线。核对返程，机头对准标记，按住跃迁键三秒。以原生星际跃迁进度为准。",
+      "icon": "unbound:ship_cockpit",
+      "x": 424,
+      "y": 102,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "advancement",
+          "id": "unbound:path/star_drive",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "ruins.suit",
+      "chapter": "ruins",
+      "title": "双层防护",
+      "description": "星舰外的面板一半明亮，一半漆黑。出舱前，在更衣台穿齐有氧的原生宇航服，再在普通护甲槽穿齐同阶星旅者、深空行者或恒星守望者。用 /ue 检查氧气与模块。本步只认本人实穿。",
+      "icon": "unbound_equipment:starfarer_chestplate",
+      "x": 208,
+      "y": 110,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_equipment:expedition_suit",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_equipment:starfarer_chestplate"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:dressing_table"
+        }
+      ]
+    },
+    {
+      "id": "ruins.mask",
+      "chapter": "ruins",
+      "title": "遮住恒星中心",
+      "description": "天文台研究日冕仪，准备漫游者的两份数据与暗物质微粒。制成后带在身上，去引力镜旁寻找天鹅座那颗暖色恒星。",
+      "icon": "unbound:coronagraph",
+      "x": 0,
+      "y": -110,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:coronagraph",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 1
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:coronagraph"
+        }
+      ]
+    },
+    {
+      "id": "ruins.curve",
+      "chapter": "ruins",
+      "title": "三个不同的夜晚",
+      "description": "拿到引力镜，瞄准塔比星。接近午夜，等倒计时进入记录窗口，在低谷点按观测。分别记录三个夜晚的光变，查原生路线确认已标定。此处记录获得引力镜的原生进度。",
+      "icon": "unbound:graviscope",
+      "x": 105,
+      "y": -110,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "ruins.mask"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "advancement",
+          "id": "unbound:path/graviscope",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 1
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:graviscope"
+        }
+      ]
+    },
+    {
+      "id": "ruins.tabby",
+      "chapter": "ruins",
+      "title": "破碎的日轮",
+      "description": "引力镜记下的阴影有整齐的边缘。携日冕仪记录三夜低谷，装上星际驱动器，在星际地图规划去塔比戴森群的跃迁。亲自抵达戴森群才会留下到访记录。",
+      "icon": "unbound:swarm_mirror",
+      "x": 105,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_integration:tabby_visit",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:coronagraph"
+        },
+        {
+          "type": "jei",
+          "id": "unbound:ship_module_star_drive_1"
+        }
+      ]
+    },
+    {
+      "id": "ruins.panel",
+      "chapter": "ruins",
+      "title": "琥珀色的心脏",
+      "description": "避开无光缺口和凹面镜焦点。确认宇航服有氧，再出舱靠近完好面板。用铁镐或更好的镐采下中央发亮的戴森群节点。留一块完整面板给档案馆。",
+      "icon": "unbound:swarm_panel",
+      "x": 208,
+      "y": -105,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "ruins.tabby"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:swarm_panel",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 1
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "ruins.archive",
+      "chapter": "ruins",
+      "title": "大板背后",
+      "description": "在中央大面板背后寻找戴森群档案馆。亮起的灯会被附近的阴影熄灭，试着重新点亮。破损翼没有空气，带好氧气，亲自走进馆内。",
+      "icon": "unbound:archive_lamp",
+      "x": 208,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "ruins.tabby"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_integration:archive_visit",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "ruins.lattice",
+      "chapter": "ruins",
+      "title": "恒星集光阵列",
+      "description": "穿齐二阶或更高同阶远征套装，主手携一块戴森群面板，右击馆内光录架或筑环者壁龛，现场比对阵列纹路。取得的阵列技术由本人保留，面板带回。余下的石板和蓝图请沿原生路线探索。\n带着这张光路图回到母星。核对「航向标记」和月球首单后，转往第十一章「捕获恒星」。",
+      "icon": "unbound:light_record",
+      "x": 320,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "ruins.archive",
+        "ruins.suit"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_integration:stellar_lattice",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 5
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "ruins.route",
+      "chapter": "ruins",
+      "title": "来自另一颗恒星的回信",
+      "description": "把星舰的跃迁记录与档案馆取得的技术对照。家标记指向返航方向，先确认余油，再对准标记按住跃迁键。抵达后去天文台查看面板的其他用途。",
+      "icon": "unbound:star_journal",
+      "x": 430,
+      "y": 0,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "ruins.lattice",
+        "voyage.jump"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_integration:stellar_lattice",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": []
+    },
+    {
+      "id": "voyage.check",
+      "chapter": "voyage",
+      "title": "向星际空间出港",
+      "description": "在舰桥复核星舰的返程余量与星际驱动器。要找到档案馆，回到天文台准备日冕仪，携带它在引力镜里寻找天鹅座的暗星。",
+      "icon": "unbound:ship_module_star_drive_1",
+      "x": 317,
+      "y": 190,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "voyage.stores",
+        "voyage.drive",
+        "voyage.bridge",
+        "voyage.jump"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "advancement",
+          "id": "unbound:path/star_drive",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound:coronagraph"
+        }
+      ]
+    },
+    {
+      "id": "orbit.crew",
+      "chapter": "orbit",
+      "title": "随船签收",
+      "description": "月球已满轨也能寄出自己的第一单。先在星际工业终端查月球采集器和物流站的编号，请设施方开放所需操作权限。公开可见不等于获准取货，无需换队。\n亲自参与这台采集器的生产，核对新产出的月矿。用获准的物流站接运这批货，亲自参与真实交付。检查目的地是主世界已供电、留有通道和存储空间的 ME 接口整方块，再启动航线。\n用 /ubfreight history 对照批号和余货。等主世界 ME 收齐整批，下面两项均有回执即可。普通箱、手动存入、部分到货都不能代签。",
+      "icon": "ae2:interface",
+      "x": 300,
+      "y": -132,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:lunar_participant",
+          "count": 1
+        },
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:lunar_me_participant",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_integration:interstellar_terminal"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:interface"
+        },
+        {
+          "type": "jei",
+          "id": "ae2:drive"
+        }
+      ]
+    },
+    {
+      "id": "dyson.return",
+      "chapter": "dyson",
+      "title": "把光路带回家",
+      "description": "那座档案馆的窗户朝向一片暗夜。把在馆内亲手比对的阵列纹路覆在家乡恒星的光谱上，缺失的一段恰好合拢。\n先核对第十章「恒星集光阵列」、第九章「航向标记」和第八章月球首单。旧回执可以沿用。只有面板、借来的套装或队友的技术都不能代替你的现场比对。",
+      "icon": "unbound:swarm_panel",
+      "x": 0,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "ruins.lattice",
+        "voyage.jump",
+        "orbit.ae2"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_integration:stellar_lattice",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_integration:interstellar_terminal"
+        }
+      ]
+    },
+    {
+      "id": "dyson.first",
+      "chapter": "dyson",
+      "title": "第一片弧光",
+      "description": "在星际工业终端选恒星，查看正式工程的位置、材料与开工条件。已有本工程的球体或已获有效供电授权时，先查实装，避免重复建设。\n在太阳帆组装站准备帆梁，按订单到现场操作发射设备。核对第一张实装帆。第五章的独立帆、库存、发射量和在途数量都不折入这里。",
+      "icon": "unbound_integration:interstellar_terminal",
+      "x": 106,
+      "y": -54,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "dyson.return"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:solar_sails_deployed",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": [
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:solar_sail"
+        },
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:beam"
+        }
+      ]
+    },
+    {
+      "id": "dyson.shell",
+      "chapter": "dyson",
+      "title": "五千万张帆",
+      "description": "从母星望去，太阳边缘出现了一圈细密的刻度。逐批补齐同一座球的帆与梁，在工程详情分别查看实装、需求与在途。\n本章背景随当前一座有效工程的实装帆变化。目标为 50,000,000 张，不能拼接多颗恒星的进度。帆齐后还要核对工程竣工。",
+      "icon": "dysoncubeproject:solar_sail",
+      "x": 216,
+      "y": -54,
+      "scope": "project",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "dyson.first"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:solar_sails_deployed",
+          "count": 50000000
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "dysoncubeproject:beam"
+        }
+      ]
+    },
+    {
+      "id": "dyson.ready",
+      "chapter": "dyson",
+      "title": "合拢的日轮",
+      "description": "检查梁架和剩余建材，等戴森球正式竣工。接入他方电源时，请供电方核对本工程的授权。只看见满帆球壳，还不能证明这束光属于你的电网。",
+      "icon": "minecraft:beacon",
+      "x": 326,
+      "y": 0,
+      "scope": "project",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "dyson.shell"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:stellar_power_ready",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": []
+    },
+    {
+      "id": "dyson.load",
+      "chapter": "dyson",
+      "title": "一束光的去处",
+      "description": "在现场接好恒星能源接收设备和有余量的负载，核对实际接收量。也可让行星计算机或恒星熔炉实际消耗恒星能源。网络满储时先接负载，再看读数。\n太阳帆组装站、发射平台、太空电梯和接收设备各自工作。全息指挥中心只供查看，无需专用管理控制器。",
+      "icon": "minecraft:redstone_lamp",
+      "x": 436,
+      "y": 0,
+      "scope": "project",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "dyson.ready"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:stellar_energy_used",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "dyson.equator",
+      "chapter": "dyson",
+      "title": "半明半暗",
+      "description": "当实装帆越过二千五百万张时，打开总星图，再回到这片日轮。沿亮弧找出仍然裸露的一侧。若数字小于发射清单，请先核对在途批次与当前授权。",
+      "icon": "minecraft:clock",
+      "x": 216,
+      "y": 80,
+      "scope": "project",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "dyson.first"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:solar_sails_deployed",
+          "count": 25000000
+        }
+      ],
+      "rewards": [],
+      "links": []
+    },
+    {
+      "id": "planet.built",
+      "chapter": "planet",
+      "title": "让行星思考",
+      "description": "那束光终于抵达了一处比机房更大的地方。在星际工业终端选定行星，核对行星计算机的专用改造位和建设条件。它不占普通轨道。\n按订单从现场发射材料，等计算机实际竣工。已有计算机会按当前工程回填，无需再建一座。",
+      "icon": "ae2:controller",
+      "x": 0,
+      "y": 0,
+      "scope": "project",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "dyson.load"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:planet_computer_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_integration:interstellar_terminal"
+        }
+      ]
+    },
+    {
+      "id": "planet.compute",
+      "chapter": "planet",
+      "title": "第一次回答",
+      "description": "在计算机的管理页核对供电和运算选项，选择一项巨型运算，按要求备料并启动。看工时向前走，等待结果写回。排队、预览和中途撤销没有结果。",
+      "icon": "ae2:logic_processor",
+      "x": 110,
+      "y": -52,
+      "scope": "project",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "planet.built"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:mega_computations",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": []
+    },
+    {
+      "id": "planet.blueprint",
+      "chapter": "planet",
+      "title": "从光谱到图纸",
+      "description": "选择通向究极装备蓝图的运算，逐项核对材料与供能。等结果归入本工程，确认蓝图已经解锁。其他运算留下的次数和背包里的一张纸都不能充当这份设计。\n把图纸带到恒星熔炉旁。第一批炉料将决定它能否离开屏幕。",
+      "icon": "minecraft:knowledge_book",
+      "x": 220,
+      "y": 0,
+      "scope": "project",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "planet.compute"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:ultimate_equipment_blueprint",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 4
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_integration:interstellar_terminal"
+        }
+      ]
+    },
+    {
+      "id": "planet.repeat",
+      "chapter": "planet",
+      "title": "交叉校验",
+      "description": "让计算机完成三次巨型运算。每次只核对已经落账的结果。重复打开日志不会增加次数。第三份答案返回时，看看折射望远镜还朝着哪片天空。",
+      "icon": "minecraft:comparator",
+      "x": 110,
+      "y": 86,
+      "scope": "project",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "planet.compute"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:mega_computations",
+          "count": 3
+        }
+      ],
+      "rewards": [],
+      "links": []
+    },
+    {
+      "id": "furnace.built",
+      "chapter": "furnace",
+      "title": "在日冕下开炉",
+      "description": "在星际工业终端进入恒星工程，选中已有电源的恒星，核对技术、授权和恒星熔炉的独立位置。预览后确认，按工程编号到现场发射材料。\n等熔炉实际竣工。它消耗恒星能源，不能替代戴森球发电。已有熔炉可直接接续。",
+      "icon": "minecraft:blast_furnace",
+      "x": 0,
+      "y": 0,
+      "scope": "project",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "planet.blueprint"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:stellar_furnace_built",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 3
+        }
+      ],
+      "links": [
+        {
+          "type": "jei",
+          "id": "unbound_integration:interstellar_terminal"
+        }
+      ]
+    },
+    {
+      "id": "furnace.material",
+      "chapter": "furnace",
+      "title": "第一炉星材",
+      "description": "亲自进入有权使用的熔炉管理页，选择材料配方，核对原料与可用恒星能源。投料、确认开工，等待本人的制造记录写入。断电时检查授权和余量。\n只收到别人给的材料、替人保管成品或撤回订单都不能留下这条记录。",
+      "icon": "minecraft:blaze_powder",
+      "x": 110,
+      "y": -54,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "furnace.built"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:stellar_material_forged",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": []
+    },
+    {
+      "id": "furnace.alloy",
+      "chapter": "furnace",
+      "title": "无垠合金",
+      "description": "在材料列表找到无垠合金，按配方备料。用自己的订单锻成一批，再检查结果。若第一炉恰好就是合金，两项凭据会一同点亮。",
+      "icon": "minecraft:netherite_ingot",
+      "x": 220,
+      "y": -54,
+      "scope": "personal",
+      "category": "main",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "furnace.material"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:unbound_alloy_forged",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 2
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "furnace.first",
+      "chapter": "furnace",
+      "title": "为自己铸造",
+      "description": "核对行星计算机解锁的究极装备蓝图。在熔炉里选择一个部位，按实际配方补齐合金和辅料。亲自下单并等这件装备制造完成。\n第一次戴上它之前，看看护甲上那道熟悉的纹路。它就来自塔比星那座熄了灯的档案馆。",
+      "icon": "minecraft:netherite_chestplate",
+      "x": 330,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "furnace.alloy"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:unbound_equipment_forged",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coin",
+          "amount": 5
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "unbound.horizon",
+      "chapter": "unbound",
+      "title": "无垠",
+      "description": "亲手造齐头盔、胸甲、护腿与靴子。每个部位只记一次，转交或反复制造同一件不能补齐四个星点。\n四道纹路接成一圈。你第一次点亮的火把还在门口，门外的夜色却已不再陌生。那座沉默的档案馆等到了回信。你的回信，是一颗仍在发光的恒星。\n主线至此完成。领取刻有本人名字的「归航星印」，把下一页留给自己。你仍可自由建造、远航和补完支线。",
+      "icon": "minecraft:amethyst_shard",
+      "x": 0,
+      "y": 0,
+      "scope": "personal",
+      "category": "main",
+      "milestone": true,
+      "hidden": false,
+      "requires": [
+        "furnace.first"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "fact",
+          "id": "unbound_megastructures:unbound_equipment_types",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "id": "minecraft:amethyst_shard",
+          "amount": 1
+        },
+        {
+          "type": "permission",
+          "id": "guide:unbound"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "unbound.home",
+      "chapter": "unbound",
+      "title": "第一盏灯",
+      "description": "沿总星图重访出发时的几站。从第一笔出货、工坊的皮带、ME 终端和四帆电网，到第一次落月与驾船离港。核对曾随身携带的星辰日志，给这条航线留一张书签。\n这是一条自由回访支线。漏掉的星点仍可逐个点开，主线和纪念奖励不受影响。",
+      "icon": "unbound:star_journal",
+      "x": 118,
+      "y": 72,
+      "scope": "personal",
+      "category": "side",
+      "milestone": false,
+      "hidden": false,
+      "requires": [
+        "unbound.horizon",
+        "prologue.route",
+        "home.store",
+        "harvest.ship",
+        "gears.hub",
+        "digital.terminal",
+        "starlight.grid",
+        "flight.moon",
+        "frontier.pilot"
+      ],
+      "mode": "all",
+      "goals": [
+        {
+          "type": "item",
+          "id": "unbound:star_journal",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "links": []
+    }
+  ],
+  "facts": [
+    "unbound_megastructures:collector_built",
+    "unbound_megastructures:station_built",
+    "unbound_megastructures:refinery_built",
+    "unbound_megastructures:vault_built",
+    "unbound_megastructures:farm_built",
+    "unbound_megastructures:elevator_built",
+    "unbound_megastructures:dock_built",
+    "unbound_megastructures:sail_works_built",
+    "unbound_megastructures:solar_sails_deployed",
+    "unbound_megastructures:stellar_power_ready",
+    "unbound_megastructures:stellar_energy_used",
+    "unbound_megastructures:planet_computer_built",
+    "unbound_megastructures:mega_computations",
+    "unbound_megastructures:ultimate_equipment_blueprint",
+    "unbound_megastructures:stellar_furnace_built",
+    "unbound_megastructures:lunar_participant",
+    "unbound_megastructures:lunar_me_participant",
+    "unbound_megastructures:stellar_material_forged",
+    "unbound_megastructures:unbound_alloy_forged",
+    "unbound_megastructures:unbound_equipment_forged",
+    "unbound_megastructures:unbound_equipment_types"
+  ]
+}

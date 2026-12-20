@@ -1,0 +1,122 @@
+{
+  "v": 1,
+  "recipes": [
+    {
+      "id": "stellar_alloy",
+      "result": "unbound_equipment:stellar_alloy",
+      "count": 1,
+      "ticks": 160,
+      "fePerTick": 128,
+      "compute": 1,
+      "inputs": {
+        "minecraft:gold_ingot": 1,
+        "minecraft:iron_ingot": 4,
+        "unbound:hull_plate": 2
+      }
+    },
+    {
+      "id": "coronal_crystal",
+      "result": "unbound_equipment:coronal_crystal",
+      "count": 1,
+      "ticks": 200,
+      "fePerTick": 192,
+      "compute": 1,
+      "inputs": {
+        "minecraft:amethyst_shard": 4,
+        "minecraft:blaze_powder": 2,
+        "unbound_equipment:stellar_alloy": 1
+      }
+    },
+    {
+      "id": "stellar_core_matter",
+      "result": "unbound_equipment:stellar_core_matter",
+      "count": 1,
+      "ticks": 260,
+      "fePerTick": 256,
+      "compute": 1,
+      "inputs": {
+        "minecraft:diamond": 1,
+        "unbound:circuit_board": 2,
+        "unbound_equipment:coronal_crystal": 1
+      }
+    },
+    {
+      "id": "singularity_crystal",
+      "result": "unbound_equipment:singularity_crystal",
+      "count": 1,
+      "ticks": 320,
+      "fePerTick": 384,
+      "compute": 1,
+      "inputs": {
+        "minecraft:ender_pearl": 4,
+        "minecraft:obsidian": 2,
+        "unbound_equipment:stellar_core_matter": 1
+      }
+    },
+    {
+      "id": "unbound_alloy",
+      "result": "unbound_equipment:unbound_alloy",
+      "count": 1,
+      "ticks": 400,
+      "fePerTick": 512,
+      "compute": 1,
+      "inputs": {
+        "minecraft:netherite_scrap": 1,
+        "unbound_equipment:singularity_crystal": 1,
+        "unbound_equipment:stellar_alloy": 2
+      }
+    },
+    {
+      "id": "unbound_helmet",
+      "result": "unbound_equipment:unbound_helmet",
+      "count": 1,
+      "ticks": 440,
+      "fePerTick": 512,
+      "compute": 1,
+      "inputs": {
+        "unbound:circuit_board": 4,
+        "unbound:hull_plate": 5,
+        "unbound_equipment:unbound_alloy": 1
+      }
+    },
+    {
+      "id": "unbound_chestplate",
+      "result": "unbound_equipment:unbound_chestplate",
+      "count": 1,
+      "ticks": 600,
+      "fePerTick": 512,
+      "compute": 1,
+      "inputs": {
+        "unbound:circuit_board": 6,
+        "unbound:hull_plate": 8,
+        "unbound_equipment:unbound_alloy": 1
+      }
+    },
+    {
+      "id": "unbound_leggings",
+      "result": "unbound_equipment:unbound_leggings",
+      "count": 1,
+      "ticks": 520,
+      "fePerTick": 512,
+      "compute": 1,
+      "inputs": {
+        "unbound:circuit_board": 3,
+        "unbound:hull_plate": 7,
+        "unbound_equipment:unbound_alloy": 1
+      }
+    },
+    {
+      "id": "unbound_boots",
+      "result": "unbound_equipment:unbound_boots",
+      "count": 1,
+      "ticks": 400,
+      "fePerTick": 512,
+      "compute": 1,
+      "inputs": {
+        "unbound:circuit_board": 2,
+        "unbound:hull_plate": 4,
+        "unbound_equipment:unbound_alloy": 1
+      }
+    }
+  ]
+}

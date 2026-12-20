@@ -1,0 +1,4 @@
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+docs/U34-recipes.json text eol=lf

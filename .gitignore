@@ -1,0 +1,67 @@
+# ==============================================================================
+# Unbound (无垠星海) Modpack .gitignore
+# ==============================================================================
+
+# ModMind / VoxelDesk runtime instances, test worlds, caches & built .mrpack
+.modmind/
+build/
+server-tests/
+
+# Third-party mod JARs (reproducible via modmind.modpack.lock.json & modmind.pack.json)
+mods/*.jar
+mods/*.jar.disabled
+
+# Duplicate / editor-only directories (root-level only; keep overrides/tacz/)
+/tacz/
+/structures/
+
+# Internal dev test logs & scratch evidence in docs/ (keep docs/readme/)
+docs/unbound/
+docs/orbit-tests/
+docs/port-checks/
+docs/port-inputs/
+docs/unbound-ui/
+docs/check-trade.ps1
+docs/idea.md
+docs/trade-cart.jpg
+docs/trade-center.md
+
+# Legacy/deprecated stub modules (only keep the 4 active self-authored modules)
+modules/unbound_megastructures/
+modules/unbound_mega_collector/
+modules/unbound_mega_computer/
+modules/unbound_mega_dock/
+modules/unbound_mega_dyson/
+modules/unbound_mega_freight/
+modules/unbound_mega_furnace/
+modules/unbound_mega_lib/
+modules/unbound_mega_lift/
+modules/unbound_mega_refinery/
+modules/unbound_mega_sail/
+modules/unbound_mega_vault/
+
+# Gradle, build outputs, local caches & runtime folders inside active modules
+modules/*/.gradle/
+modules/*/.modmind/
+modules/*/build/
+modules/*/libs/
+modules/*/logs/
+modules/*/run/
+modules/*/run-*/
+modules/*/structures/
+modules/*/deliveries/
+modules/*/phase0-handoff/
+modules/*/tools/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.iml
+*.log
+*.tmp
+*.bak
+hs_err_pid*.log
+replay_pid*.log

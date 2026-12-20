@@ -1,0 +1,2 @@
+﻿Sky body/sun after spectrum=false stage=Stage[name=Sun, discovered=false, landed=false, analyzed=true]
+Sky body/sun explicit=true stage=Stage[name=Sun, discovered=false, landed=false, analyzed=true]

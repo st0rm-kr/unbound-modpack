@@ -1,0 +1,27 @@
+{
+  "values": [
+    "#minecraft:diamond_ores",
+    "#minecraft:emerald_ores",
+    "minecraft:ancient_debris",
+    {
+      "id": "unbound:adamant_ore",
+      "required": false
+    },
+    {
+      "id": "unbound:aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "unbound:resonant_ore",
+      "required": false
+    },
+    {
+      "id": "unbound:cryo_amber_ore",
+      "required": false
+    },
+    {
+      "id": "unbound:pallasite_olivine_ore",
+      "required": false
+    }
+  ]
+}

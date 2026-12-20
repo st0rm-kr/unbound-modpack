@@ -1,0 +1,7 @@
+{
+  "betteradvancedtooltips.configuration.remove_creative_tab_tooltip": "隐藏创造模式物品栏标签提示",
+  "betteradvancedtooltips.configuration.remove_component_count_tooltip": "隐藏数据组件数量提示",
+  "betteradvancedtooltips.configuration.fuel_tooltip": "显示燃料燃烧时间提示",
+  "betteradvancedtooltips.configuration.tag_tooltip": "显示物品标签提示",
+  "betteradvancedtooltips.configuration.component_tooltip": "显示数据组件详情提示"
+}

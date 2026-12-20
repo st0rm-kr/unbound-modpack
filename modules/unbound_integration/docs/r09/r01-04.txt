@@ -1,0 +1,25 @@
+R01-04 PASS 24 / synthetic policy and bridge fixtures, no external Mega
+PASS A actual v1 bytes remove hidden rows, text and global counts
+PASS B sees Moon, A unchanged, foreign namespace never aliases Earth
+PASS analysis alone grants no visibility
+PASS v2 retains visible detail, strips body, system, issue, links and target UUID
+PASS three independent native state labels
+PASS A -> B -> A client search Chinese, ID and body counts
+PASS command resource disclosure uses viewer, not subject
+PASS self packet and count hide foreign progress without revoking stored rights
+PASS hidden order and receipt omitted from viewer count, original order readable on server
+PASS equipment stays available while embedded foreign UUID is removed
+PASS management choices reindexed after filtering destination and warning
+PASS logistics both directions, actual outbound JSON
+PASS full and unpowered reports preserved, no simulated transfer
+PASS public UUID collision denies private route
+PASS known Earth endpoint does not reveal Moon-only resource
+PASS forged hidden request rejected power
+PASS forged hidden request rejected start
+PASS forged hidden request rejected return
+PASS forged hidden request rejected remove
+PASS forged hidden request rejected create
+PASS forged hidden request rejected update
+PASS scope loss with unchanged revision, replay and stale cache
+PASS viewer B authorized endpoints preserved
+PASS unchanged route ID and revision, changed endpoint position

@@ -1,0 +1,58 @@
+PASS fixed test inputs
+PASS viewer=1 stable rows
+PASS viewer=1 stable publicReads
+PASS viewer=1 stable terminalReads
+PASS viewer=1 stable terminalPackets
+PASS viewer=1 stable terminalS2C
+PASS viewer=1 reduced publicS2C
+PASS viewer=1 reduced publicC2S
+PASS viewer=1 reduced publicPackets
+PASS viewer=1 reduced directoryBuilds
+PASS viewer=1 reduced atlasBuilds
+PASS viewer=1 reduced industrialBuilds
+PASS viewer=1 reduced textChecks
+PASS viewer=48 stable rows
+PASS viewer=48 stable publicReads
+PASS viewer=48 stable terminalReads
+PASS viewer=48 stable terminalPackets
+PASS viewer=48 stable terminalS2C
+PASS viewer=48 reduced publicS2C
+PASS viewer=48 reduced publicC2S
+PASS viewer=48 reduced publicPackets
+PASS viewer=48 reduced directoryBuilds
+PASS viewer=48 reduced atlasBuilds
+PASS viewer=48 reduced industrialBuilds
+PASS viewer=48 reduced textChecks
+PASS near identical bodies
+PASS near identical tracks
+PASS near identical lines
+PASS near identical imageCRC
+PASS near identical hitCRC
+PASS near reduced project
+PASS near reduced quads
+PASS far identical bodies
+PASS far identical tracks
+PASS far identical lines
+PASS far identical imageCRC
+PASS far identical hitCRC
+PASS far reduced project
+PASS far reduced quads
+PASS reduced hubArcQuads
+PASS reduced eightRowArcQuads
+PASS A/B/A no shared memo
+PASS same revision with a changed name
+PASS malformed provider response never replays previous object
+PASS same freight, new public collision hidden
+PASS same revision energy update
+PASS cross-session renewal rejected
+PASS poll obeys original queue
+PASS no competing input
+PASS newer tick updates without reindex
+PASS old ticket and repeated ACK refused
+PASS changed body at same tick forces full receipt
+PASS manual refresh always full
+PASS regressing tick never renewed
+PASS legacy frame accepted
+PASS stale v2 cleared and no renewal until recovered
+PASS expired data cleared
+PASS private close needs complete ticket

@@ -1,0 +1,83 @@
+import java.security.MessageDigest
+// NeoForge ships the public API and PathLayout in a nested jar. Never bundle either jar.
+def unbound = file('libs/modmind/unbound-neoforge-1.21.1-0.18.2.jar')
+def unpackJournal = tasks.register('unpackJournal', Sync) {
+    from(zipTree(unbound)) { include 'META-INF/jarjar/unbound_pack.jar' }
+    into layout.buildDirectory.dir('journalApi')
+}
+def journalApi = files(layout.buildDirectory.file('journalApi/META-INF/jarjar/unbound_pack.jar')).builtBy(unpackJournal)
+// The pack builds the API separately. A file dependency must never trigger a sibling build.
+def megaApi = files('../unbound_mega_api/build/libs/unbound_mega_api-0.1.0.jar')
+dependencies {
+    compileOnly journalApi
+    contractRuntimeOnly journalApi
+}
+
+def productionGuide = file('docs/U37-guide.json')
+def journalResources = { task, File catalog ->
+    def source = file('src/main/resources/unbound_integration/journal.json')
+    task.inputs.file(catalog)
+    task.inputs.files(fileTree('src/main/resources/assets/unbound_integration/lang'))
+    task.doLast {
+        assert Arrays.equals(source.bytes, catalog.bytes) : 'Journal and U37 guide must match'
+        def guide = new groovy.json.JsonSlurper().parse(catalog, 'UTF-8')
+        assert guide.chapters && guide.nodes
+        assert guide.chapters.size() == 22 && guide.nodes.size() == 226
+        ['zh_cn','en_us'].each { locale ->
+            def path = "assets/unbound_integration/lang/${locale}.json"
+            def lang = new groovy.json.JsonSlurper().parse(file("src/main/resources/${path}"), 'UTF-8')
+            guide.chapters.each { lang["guide.unbound_integration.chapter.${it.id}"] = it.title }
+            guide.nodes.each { node ->
+                def key = "guide.unbound_integration.node.${node.id}"
+                lang[key + '.title'] = node.title
+                lang[key + '.task'] = node.description
+                lang[key + '.text'] = node.description
+            }
+            def json = new groovy.json.JsonGenerator.Options().disableUnicodeEscaping().build()
+            def output = new File(task.destinationDir, path)
+            output.parentFile.mkdirs()
+            output.setText(json.toJson(lang), 'UTF-8')
+        }
+    }
+}
+tasks.named('processResources') { journalResources(it, productionGuide) }
+tasks.register('journalRegression', JavaExec) {
+    dependsOn contractClasses
+    classpath = sourceSets.contract.runtimeClasspath.filter { !it.name.startsWith('create-') }
+    mainClass = 'dev.modmind.unbound_integration.JournalRegression'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+    systemProperty 'file.encoding', 'UTF-8'
+    args layout.buildDirectory.file('reports/journal/regression.txt').get().asFile.absolutePath
+}
+tasks.named('test') { dependsOn 'journalRegression' }
+
+[false,true].each { present ->
+    def name = present ? 'megaJournalWithApi' : 'megaJournalWithoutApi'
+    def verify = tasks.register(name, JavaExec) {
+        dependsOn contractClasses
+        classpath = files(sourceSets.main.output, present ? megaApi : files(),
+                sourceSets.contract.runtimeClasspath.filter { !it.name.startsWith('create-') })
+        mainClass = 'dev.modmind.unbound_integration.client.MegaJournalRegression'
+        javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+        systemProperty 'file.encoding', 'UTF-8'
+        args present.toString(), productionGuide.absolutePath,
+                layout.buildDirectory.file("reports/journal/${name}.txt").get().asFile.absolutePath
+    }
+    tasks.named('check') { dependsOn verify }
+}
+
+tasks.register('prefabPatchIntegrity') {
+    def root = file('src/main/java/dev/modmind/unbound_integration')
+    def sources = [
+        'PrefabMixinPlugin.java': '50857337e8b4607ed65d896fa752134e6047e19cad0198b65b4330cf58ce683a',
+        'mixin/PrefabPreferencesMixin.java': '68a29f6a424419bf22b38f94a9036613b76ec55603c8413adebd33574e5f8a90'
+    ]
+    inputs.files(sources.keySet().collect { new File(root,it) })
+    doLast {
+        sources.each { name, expected ->
+            def bytes = new File(root,name).bytes
+            assert MessageDigest.getInstance('SHA-256').digest(bytes).encodeHex().toString() == expected
+        }
+    }
+}
+tasks.named('check') { dependsOn 'prefabPatchIntegrity' }

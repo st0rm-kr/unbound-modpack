@@ -1,0 +1,12 @@
+Pre-bootstrap catalogue() == docs/U34-recipes.json (exact UTF-8), v1, five recipes
+31 rejected catalogues: signed bounds, FE product overflow, empty, duplicate, cycle, bad inputs
+5 registry entries, creative/search order, bilingual names, tooltip events, 64-stack NBT, models and distinct PNGs
+11 vanilla item IDs + 4 Unbound 0.18.2 shaped recipes decoded, matched and assembled using fixture item IDs
+stellar_alloy x1: 160 ticks * 128 FE/t = 20480 FE, compute 1
+coronal_crystal x1: 200 ticks * 192 FE/t = 38400 FE, compute 1
+stellar_core_matter x1: 260 ticks * 256 FE/t = 66560 FE, compute 1
+singularity_crystal x1: 320 ticks * 384 FE/t = 122880 FE, compute 1
+unbound_alloy x1: 400 ticks * 512 FE/t = 204800 FE, compute 1
+One final alloy: 7 jobs, 1660 ticks, 494080 FE, compute 7, {minecraft:amethyst_shard=4, minecraft:blaze_powder=2, minecraft:diamond=1, minecraft:ender_pearl=4, minecraft:gold_ingot=3, minecraft:iron_ingot=12, minecraft:netherite_scrap=1, minecraft:obsidian=2, unbound:circuit_board=2, unbound:hull_plate=6}
+26 module recipe files checked, no stellar material crafting route
+PASS 280 assertions. No live furnace, world, server or client.

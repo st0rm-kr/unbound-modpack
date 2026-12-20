@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " S ",
+    "CNC",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "unbound_equipment:stellar_alloy"
+    },
+    "C": {
+      "item": "unbound_equipment:coronal_crystal"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "id": "unbound_equipment:stellar_core_matter",
+    "count": 1
+  }
+}

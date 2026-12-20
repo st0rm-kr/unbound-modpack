@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "unbound_equipment:block/exo_refit_station"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="unbound_integration"
+version="${version}"
+displayName="Unbound Integration"
+description='''无垠日志 · 个人路线、奖励、追踪与全服巨构概览。'''
+
+[[mixins]]
+config="unbound_integration.mixins.json"
+
+[[dependencies.unbound_integration]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.unbound_integration]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.unbound_integration]]
+modId="unbound_mega_api"
+type="optional"
+versionRange="[0.1.0,)"
+ordering="AFTER"
+side="CLIENT"
+
+# MODMIND ADDON RELATIONSHIPS START
+[[dependencies.unbound_integration]]
+modId="unbound"
+type="required"
+versionRange="[0.18.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.unbound_integration]]
+modId="create"
+type="optional"
+versionRange="[6.0.10]"
+ordering="AFTER"
+side="BOTH"
+# MODMIND ADDON RELATIONSHIPS END

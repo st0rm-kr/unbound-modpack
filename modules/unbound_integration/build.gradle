@@ -1,0 +1,70 @@
+plugins {
+    id 'java-library'
+    id 'maven-publish'
+    id 'net.neoforged.moddev' version '2.0.143'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+
+    }
+    mods {
+        "unbound_integration" { sourceSet(sourceSets.main) }
+    }
+}
+
+processResources {
+    filteringCharset = 'UTF-8'
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}
+
+tasks.configureEach {
+    if (name in ['runClient', 'runServer', 'runGameTestServer']) {
+        dependsOn 'processResources', 'classes'
+    }
+}
+
+sourceSets {
+    contract {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.runtimeClasspath
+    }
+}
+dependencies {
+    compileOnly files('../unbound_mega_api/build/libs/unbound_mega_api-0.1.0.jar')
+// MODMIND DEPENDENCIES START
+    implementation files('libs/modmind/unbound-neoforge-1.21.1-0.18.2.jar')
+    implementation files('libs/modmind/prefab-custom-addon-1.6.0.jar')
+    implementation files('libs/modmind/create-1.21.1-6.0.10.jar')
+    implementation files('libs/modmind/geckolib-neoforge-1.21.1-4.9.6.jar')
+    implementation files('libs/modmind/prefab-neoforge-1.0.0.jar')
+    implementation files('libs/modmind/ldlib-neoforge-1.21.1-1.0.27.a.jar')
+    implementation files('libs/modmind/cloth-config-15.0.130-neoforge.jar')
+// MODMIND DEPENDENCIES END
+}
+apply from: 'journal.gradle'
+

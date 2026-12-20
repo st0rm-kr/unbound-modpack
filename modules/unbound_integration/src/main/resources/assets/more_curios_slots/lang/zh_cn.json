@@ -1,0 +1,22 @@
+{
+  "item.more_curios_slots.extra_belt_slot": "额外腰带饰品槽",
+  "item.more_curios_slots.extra_head_slot": "额外头部饰品槽",
+  "item.more_curios_slots.extra_feet_slot": "额外足部饰品槽",
+  "item.more_curios_slots.extra_hands_slot": "额外手部饰品槽",
+  "item.more_curios_slots.extra_charm_slot": "额外护符饰品槽",
+  "item.more_curios_slots.extra_ring_slot": "额外戒指饰品槽",
+  "item.more_curios_slots.extra_back_slot": "额外背部饰品槽",
+  "item.more_curios_slots.extra_bracelet_slot": "额外手镯饰品槽",
+  "item.more_curios_slots.extra_necklace_slot": "额外项链饰品槽",
+  "item.more_curios_slots.extra_body_slot": "额外身体饰品槽",
+  "item.more_curios_slots.extra_curio_slot": "额外通用饰品槽",
+  "item.more_curios_slots.extra_slot": "额外通用饰品槽",
+  "item.more_curios_slots.extra_slot.named": "额外%s饰品槽",
+  "tooltip.more_curios_slots.adds_slot": "为你永久增加 +1 个%s饰品槽！",
+  "tooltip.more_curios_slots.no_slot": "未配置槽位！",
+  "tooltip.more_curios_slots.no_slot.hint": "尚未设置对应的饰品槽。",
+  "message.more_curios_slots.unlocked": "你刚刚解锁了 +1 个%s饰品槽！",
+  "message.more_curios_slots.slot_unavailable": "此整合包中不可用%s饰品槽！",
+  "message.more_curios_slots.no_curios": "未找到 Curios 饰品栏，请确认已安装支持 Curios 的模组。",
+  "message.more_curios_slots.no_slot": "此物品尚未配置对应的饰品槽。"
+}

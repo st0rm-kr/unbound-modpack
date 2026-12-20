@@ -1,0 +1,22 @@
+{
+  "studioId": "minecraft-modpack",
+  "kind": "modpack",
+  "name": "Unbound",
+  "loader": "neoforge",
+  "minecraftVersion": "1.21.1",
+  "studioValues": {
+    "name": "Unbound",
+    "edition": "java",
+    "loader": "neoforge",
+    "version": "1.21.1"
+  },
+  "studioName": "整合包工作台",
+  "namespace": "unbound",
+  "namespaceSource": "generated",
+  "path": "D:\\ModMind Projects\\unbound",
+  "createdAt": "2026-12-13T11:33:03.603Z",
+  "loaderVersion": "21.1.268",
+  "javaVersion": 21,
+  "projectVersion": "1.1.3",
+  "toolDataDirectory": ".modmind"
+}

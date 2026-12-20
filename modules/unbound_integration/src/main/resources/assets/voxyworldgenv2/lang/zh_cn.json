@@ -1,0 +1,20 @@
+{
+  "config.voxyworldgenv2.title": "Voxy 世界远景生成配置",
+  "config.voxyworldgenv2.category.general": "常规设置",
+  "config.voxyworldgenv2.category.client": "客户端",
+  "config.voxyworldgenv2.category.server": "服务端",
+  "config.voxyworldgenv2.server.readonly": "§7此为服务端设置，仅管理员可修改。",
+  "config.voxyworldgenv2.option.enabled": "启用远景自动生成",
+  "config.voxyworldgenv2.option.enabled.tooltip": "完全开启或关闭 Voxy 远景区块自动生成逻辑。",
+  "config.voxyworldgenv2.option.f3_stats": "在 F3 界面显示统计",
+  "config.voxyworldgenv2.option.f3_stats.tooltip": "在 F3 调试界面中显示 Voxy 远景生成队列统计信息。",
+  "config.voxyworldgenv2.option.radius": "生成半径（区块）",
+  "config.voxyworldgenv2.option.radius.tooltip": "以玩家为中心自动生成远景 LOD 的区块半径。",
+  "config.voxyworldgenv2.option.update_interval": "扫描间隔（刻）",
+  "config.voxyworldgenv2.option.update_interval.tooltip": "每隔多少游戏刻扫描一次尚未生成的远景区块。",
+  "config.voxyworldgenv2.option.max_queue": "最大队列容量",
+  "config.voxyworldgenv2.option.max_queue.tooltip": "待处理远景生成队列中保留的最大区块数量。",
+  "config.voxyworldgenv2.option.max_active": "最大并发任务数",
+  "config.voxyworldgenv2.option.max_active.tooltip": "允许同时并行生成的最大远景区块数量。",
+  "debug.voxyworldgenv2.skipped": "已跳过"
+}

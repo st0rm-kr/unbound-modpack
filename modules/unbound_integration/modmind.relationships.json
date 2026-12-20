@@ -1,0 +1,734 @@
+{
+  "version": 1,
+  "minecraftVersion": "1.21.1",
+  "loader": "neoforge",
+  "updatedAt": "2026-12-16T05:26:00.548Z",
+  "relationships": [
+    {
+      "id": "platform:curseforge:1750057",
+      "role": "required",
+      "provider": "curseforge",
+      "projectId": "1750057",
+      "versionId": "10265851",
+      "slug": "1750057",
+      "name": "Unbound",
+      "version": "0.18.2",
+      "primaryModId": "unbound",
+      "modIds": [
+        "unbound"
+      ],
+      "fileName": "unbound-neoforge-1.21.1-0.18.2.jar",
+      "relativePath": "libs/modmind/unbound-neoforge-1.21.1-0.18.2.jar",
+      "installedAt": "2026-12-16T05:25:07.881Z",
+      "environment": "both",
+      "sha256": "3275c013635a52e5797f7e71ca94f5f3715a6d0f5541dfae7ce63d28a2b2f117",
+      "platformLinks": {
+        "curseforge": {
+          "projectId": "1750057",
+          "slug": "unbound"
+        }
+      },
+      "dependencies": [
+        {
+          "provider": "curseforge",
+          "projectId": "310111",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "455508",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "60089",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "388172",
+          "kind": "required"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "238222",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "324717",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "394468",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "309927",
+          "kind": "optional"
+        },
+        {
+          "modId": "geckolib",
+          "kind": "required"
+        },
+        {
+          "modId": "jei",
+          "kind": "optional"
+        },
+        {
+          "modId": "jade",
+          "kind": "optional"
+        },
+        {
+          "modId": "roughlyenoughitems",
+          "kind": "optional"
+        },
+        {
+          "modId": "curios",
+          "kind": "optional"
+        },
+        {
+          "modId": "trinkets_updated",
+          "kind": "optional"
+        }
+      ],
+      "api": {
+        "primaryModId": "unbound",
+        "modIds": [
+          "unbound"
+        ],
+        "displayName": "Unbound",
+        "version": "0.18.2",
+        "loader": "neoforge",
+        "classCount": 65,
+        "packages": [
+          "me.moltea.unbound.neoforge",
+          "me.moltea.unbound.neoforge.fluid",
+          "me.moltea.unbound.neoforge.platform",
+          "me.moltea.unbound.neoforge.compat",
+          "me.moltea.unbound.neoforge.mixin",
+          "me.moltea.unbound.cargo.ae2",
+          "me.moltea.unbound.neoforge.artifact",
+          "me.moltea.unbound.ponder",
+          "me.moltea.unbound.cargo.create",
+          "me.moltea.unbound.neoforge.energy",
+          "me.moltea.unbound.neoforge.mixin.client"
+        ],
+        "sourceKind": "jar"
+      }
+    },
+    {
+      "id": "platform:modrinth:i4msNeGb",
+      "role": "test",
+      "provider": "modrinth",
+      "projectId": "i4msNeGb",
+      "versionId": "nlLgn10K",
+      "slug": "i4msNeGb",
+      "name": "prefab-custom-addon",
+      "version": "1.6.0",
+      "primaryModId": "prefab_custom_addon",
+      "modIds": [
+        "prefab_custom_addon"
+      ],
+      "fileName": "prefab-custom-addon-1.6.0.jar",
+      "relativePath": "libs/modmind/prefab-custom-addon-1.6.0.jar",
+      "installedAt": "2026-12-16T05:25:23.982Z",
+      "environment": "unknown",
+      "sha256": "35126bdec6c2f5cdb619b8c524f9a7c333c174a6eae702ba84432bfaf47e6216",
+      "platformLinks": {
+        "modrinth": {
+          "projectId": "i4msNeGb",
+          "slug": "prefab-custom-addon"
+        }
+      },
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "pTJ1ZloG",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "B1CBVXHX",
+          "kind": "required"
+        },
+        {
+          "modId": "prefab",
+          "kind": "required"
+        },
+        {
+          "modId": "ldlib2",
+          "kind": "required"
+        },
+        {
+          "modId": "xaeroworldmap",
+          "kind": "optional"
+        },
+        {
+          "modId": "xaerominimap",
+          "kind": "optional"
+        }
+      ],
+      "api": {
+        "primaryModId": "prefab_custom_addon",
+        "modIds": [
+          "prefab_custom_addon"
+        ],
+        "displayName": "Prefab Custom Addon",
+        "version": "1.6.0",
+        "loader": "neoforge",
+        "classCount": 152,
+        "packages": [
+          "com.prefab.addon.client.gui",
+          "com.prefab.addon.work",
+          "com.prefab.addon.extension",
+          "com.prefab.addon.network",
+          "com.prefab.addon.client",
+          "com.prefab.addon.cloud",
+          "com.prefab.addon.structure",
+          "com.prefab.addon.download",
+          "com.prefab.addon.config",
+          "com.prefab.addon.integration",
+          "com.prefab.addon.integration.jade",
+          "com.prefab.addon",
+          "com.prefab.addon.integration.xaero",
+          "com.prefab.addon.items",
+          "com.prefab.addon.mixin"
+        ],
+        "sourceKind": "jar",
+        "sourceLicense": "MIT"
+      }
+    },
+    {
+      "id": "platform:modrinth:LNytGWDc",
+      "role": "optional",
+      "provider": "modrinth",
+      "projectId": "LNytGWDc",
+      "versionId": "UjX6dr61",
+      "slug": "LNytGWDc",
+      "name": "Create",
+      "version": "6.0.10",
+      "primaryModId": "create",
+      "modIds": [
+        "create"
+      ],
+      "fileName": "create-1.21.1-6.0.10.jar",
+      "relativePath": "libs/modmind/create-1.21.1-6.0.10.jar",
+      "installedAt": "2026-12-16T05:25:47.848Z",
+      "environment": "unknown",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "platformLinks": {
+        "modrinth": {
+          "projectId": "LNytGWDc",
+          "slug": "create"
+        },
+        "curseforge": {
+          "projectId": "328085",
+          "slug": "create"
+        }
+      },
+      "dependencies": [
+        {
+          "modId": "flywheel",
+          "kind": "required"
+        },
+        {
+          "modId": "ponder",
+          "kind": "required"
+        },
+        {
+          "modId": "sodium",
+          "kind": "optional"
+        },
+        {
+          "modId": "lithium",
+          "kind": "optional"
+        },
+        {
+          "modId": "journeymap",
+          "kind": "optional"
+        },
+        {
+          "modId": "xaeroworldmap",
+          "kind": "optional"
+        },
+        {
+          "modId": "radium",
+          "kind": "incompatible"
+        },
+        {
+          "modId": "palladium",
+          "kind": "incompatible"
+        }
+      ],
+      "api": {
+        "primaryModId": "create",
+        "modIds": [
+          "create"
+        ],
+        "displayName": "Create",
+        "version": "6.0.10",
+        "loader": "neoforge",
+        "classCount": 2692,
+        "packages": [
+          "com.simibubi.create",
+          "com.simibubi.create.content.trains.track",
+          "com.simibubi.create.content.kinetics.mechanicalArm",
+          "com.simibubi.create.content.trains.entity",
+          "com.simibubi.create.foundation.mixin.accessor",
+          "com.simibubi.create.compat.jei.category",
+          "com.simibubi.create.content.redstone.displayLink.source",
+          "com.simibubi.create.foundation.data.recipe",
+          "com.simibubi.create.infrastructure.ponder.scenes",
+          "com.simibubi.create.content.contraptions",
+          "com.simibubi.create.infrastructure.config",
+          "com.simibubi.create.content.equipment.bell",
+          "com.simibubi.create.content.kinetics.base",
+          "com.simibubi.create.foundation.utility",
+          "com.simibubi.create.content.fluids",
+          "com.simibubi.create.content.kinetics.deployer",
+          "com.simibubi.create.content.logistics.stockTicker",
+          "com.simibubi.create.infrastructure.command",
+          "com.simibubi.create.foundation.block.connected",
+          "com.simibubi.create.content.equipment.potatoCannon",
+          "com.simibubi.create.content.logistics.depot",
+          "com.simibubi.create.content.logistics.factoryBoard",
+          "com.simibubi.create.foundation.data",
+          "com.simibubi.create.api.data.recipe",
+          "com.simibubi.create.content.kinetics.chainConveyor",
+          "com.simibubi.create.content.trains.graph",
+          "com.simibubi.create.foundation.item",
+          "com.simibubi.create.content.contraptions.bearing",
+          "com.simibubi.create.content.decoration.palettes",
+          "com.simibubi.create.content.logistics.filter",
+          "com.simibubi.create.content.logistics.item.filter.attribute.attributes",
+          "com.simibubi.create.content.trains.bogey",
+          "com.simibubi.create.content.equipment.armor",
+          "com.simibubi.create.content.logistics.funnel",
+          "com.simibubi.create.foundation.blockEntity.behaviour",
+          "com.simibubi.create.compat.computercraft.implementation.peripherals",
+          "com.simibubi.create.content.kinetics.simpleRelays",
+          "com.simibubi.create.content.equipment.toolbox",
+          "com.simibubi.create.content.fluids.pipes",
+          "com.simibubi.create.content.schematics.cannon",
+          "com.simibubi.create.content.fluids.tank",
+          "com.simibubi.create.content.redstone.link.controller",
+          "com.simibubi.create.foundation.mixin",
+          "com.simibubi.create.content.contraptions.elevator",
+          "com.simibubi.create.content.decoration.copycat",
+          "com.simibubi.create.content.equipment.zapper.terrainzapper",
+          "com.simibubi.create.content.kinetics.belt",
+          "com.simibubi.create.content.logistics.packagePort",
+          "com.simibubi.create.content.logistics.packagerLink",
+          "com.simibubi.create.content.redstone.diodes",
+          "com.simibubi.create.content.trains.station",
+          "com.simibubi.create.foundation.block",
+          "com.simibubi.create.compat.jei",
+          "com.simibubi.create.compat.trainmap",
+          "com.simibubi.create.content.equipment.clipboard",
+          "com.simibubi.create.content.kinetics.fan",
+          "com.simibubi.create.content.logistics.tableCloth",
+          "com.simibubi.create.content.logistics.tunnel",
+          "com.simibubi.create.content.trains.schedule",
+          "com.simibubi.create.content.trains.schedule.condition",
+          "com.simibubi.create.infrastructure.worldgen",
+          "com.simibubi.create.content.kinetics.crafter",
+          "com.simibubi.create.content.trains",
+          "com.simibubi.create.content.trains.signal",
+          "com.simibubi.create.content.contraptions.actors.roller",
+          "com.simibubi.create.content.contraptions.chassis",
+          "com.simibubi.create.content.contraptions.mounted",
+          "com.simibubi.create.content.equipment.blueprint",
+          "com.simibubi.create.content.equipment.zapper",
+          "com.simibubi.create.content.fluids.transfer",
+          "com.simibubi.create.content.kinetics.gauge",
+          "com.simibubi.create.content.kinetics.saw",
+          "com.simibubi.create.content.logistics.chute",
+          "com.simibubi.create.content.processing.burner",
+          "com.simibubi.create.content.schematics",
+          "com.simibubi.create.content.contraptions.minecart",
+          "com.simibubi.create.content.contraptions.pulley",
+          "com.simibubi.create.content.kinetics.transmission.sequencer",
+          "com.simibubi.create.content.kinetics.waterwheel",
+          "com.simibubi.create.content.logistics.packager"
+        ],
+        "sourceKind": "jar",
+        "sourceLicense": "LicenseRef-Create-Mod-License"
+      }
+    },
+    {
+      "id": "platform:curseforge:388172",
+      "role": "required",
+      "provider": "curseforge",
+      "projectId": "388172",
+      "versionId": "9939003",
+      "slug": "388172",
+      "name": "388172",
+      "version": "4.9.6",
+      "primaryModId": "geckolib",
+      "modIds": [
+        "geckolib"
+      ],
+      "fileName": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "relativePath": "libs/modmind/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "installedAt": "2026-12-16T05:25:49.758Z",
+      "environment": "both",
+      "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+      "platformLinks": {
+        "curseforge": {
+          "projectId": "388172",
+          "slug": "388172"
+        }
+      },
+      "automatic": true,
+      "dependencies": [
+        {
+          "modId": "geckoanimfix",
+          "kind": "incompatible"
+        }
+      ],
+      "api": {
+        "primaryModId": "geckolib",
+        "modIds": [
+          "geckolib"
+        ],
+        "displayName": "GeckoLib 4",
+        "version": "4.9.6",
+        "loader": "neoforge",
+        "classCount": 264,
+        "packages": [
+          "software.bernie.geckolib.event",
+          "software.bernie.geckolib.animation",
+          "software.bernie.geckolib.loading.json.raw",
+          "software.bernie.geckolib.network.packet",
+          "software.bernie.geckolib.loading.math.function.generic",
+          "software.bernie.geckolib.renderer",
+          "software.bernie.geckolib.constant.dataticket",
+          "software.bernie.geckolib.loading.math.value",
+          "software.bernie.geckolib.animatable",
+          "software.bernie.geckolib.loading.math.function.round",
+          "software.bernie.geckolib.util",
+          "software.bernie.geckolib.animatable.stateless",
+          "software.bernie.geckolib.animation.keyframe",
+          "software.bernie.geckolib.loading.object",
+          "software.bernie.geckolib.renderer.layer",
+          "software.bernie.geckolib.cache.texture",
+          "software.bernie.geckolib.loading.math",
+          "software.bernie.geckolib.renderer.layer.vanilla",
+          "software.bernie.geckolib",
+          "software.bernie.geckolib.cache.object",
+          "software.bernie.geckolib.model",
+          "software.bernie.geckolib.animation.keyframe.event",
+          "software.bernie.geckolib.animation.keyframe.event.data",
+          "software.bernie.geckolib.loading.math.function.random",
+          "software.bernie.geckolib.mixin.client",
+          "software.bernie.geckolib.renderer.specialty",
+          "software.bernie.geckolib.service",
+          "software.bernie.geckolib.animatable.client",
+          "software.bernie.geckolib.animatable.instance",
+          "software.bernie.geckolib.loading.math.function.limit",
+          "software.bernie.geckolib.loading.math.function.misc",
+          "software.bernie.geckolib.mixin.common",
+          "software.bernie.geckolib.resource",
+          "software.bernie.geckolib.cache",
+          "software.bernie.geckolib.constant",
+          "software.bernie.geckolib.loading.json.typeadapter",
+          "software.bernie.geckolib.loading.math.function",
+          "software.bernie.geckolib.platform",
+          "software.bernie.geckolib.animation.keyframe.event.builtin",
+          "software.bernie.geckolib.animation.state",
+          "software.bernie.geckolib.loading",
+          "software.bernie.geckolib.loading.json",
+          "software.bernie.geckolib.model.data",
+          "software.bernie.geckolib.network",
+          "software.bernie.geckolib.util.helper"
+        ],
+        "sourceKind": "jar"
+      }
+    },
+    {
+      "id": "platform:modrinth:pTJ1ZloG",
+      "role": "required",
+      "provider": "modrinth",
+      "projectId": "pTJ1ZloG",
+      "versionId": "QdXsyxzT",
+      "slug": "pTJ1ZloG",
+      "name": "pTJ1ZloG",
+      "version": "1.0.0",
+      "primaryModId": "prefab",
+      "modIds": [
+        "prefab"
+      ],
+      "fileName": "prefab-neoforge-1.0.0.jar",
+      "relativePath": "libs/modmind/prefab-neoforge-1.0.0.jar",
+      "installedAt": "2026-12-16T05:25:51.646Z",
+      "environment": "unknown",
+      "sha256": "d841497acd14ef049f3339b063b60abfb4abedebc314f75c20d0e84cb6cb8e43",
+      "platformLinks": {
+        "modrinth": {
+          "projectId": "pTJ1ZloG",
+          "slug": "pTJ1ZloG"
+        }
+      },
+      "automatic": true,
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "9s6osm5g",
+          "kind": "required"
+        }
+      ],
+      "api": {
+        "primaryModId": "prefab",
+        "modIds": [
+          "prefab"
+        ],
+        "displayName": "Prefab",
+        "version": "1.0.0",
+        "loader": "neoforge",
+        "classCount": 190,
+        "packages": [
+          "com.prefab.blocks",
+          "com.prefab.structures.config.enums",
+          "com.prefab.structures.base",
+          "com.prefab",
+          "com.prefab.structures.config",
+          "com.prefab.config",
+          "com.prefab.structures.gui",
+          "com.prefab.structures.items",
+          "com.prefab.gui.controls",
+          "com.prefab.items",
+          "com.prefab.recipe",
+          "com.prefab.structures.predefined",
+          "com.prefab.neoforge.blocks",
+          "com.prefab.network.payloads",
+          "com.prefab.gui",
+          "com.prefab.mixins",
+          "com.prefab.neoforge.events",
+          "com.prefab.neoforge.network",
+          "com.prefab.base",
+          "com.prefab.neoforge",
+          "com.prefab.neoforge.items",
+          "com.prefab.network",
+          "com.prefab.registries",
+          "com.prefab.blocks.entities",
+          "com.prefab.network.message",
+          "com.prefab.structures.messages",
+          "com.prefab.structures.render",
+          "com.prefab.gui.screens"
+        ],
+        "sourceKind": "jar",
+        "sourceLicense": "MIT"
+      }
+    },
+    {
+      "id": "platform:modrinth:B1CBVXHX",
+      "role": "required",
+      "provider": "modrinth",
+      "projectId": "B1CBVXHX",
+      "versionId": "GuxOP3Lw",
+      "slug": "B1CBVXHX",
+      "name": "B1CBVXHX",
+      "version": "1.0.27.a",
+      "primaryModId": "ldlib",
+      "modIds": [
+        "ldlib"
+      ],
+      "fileName": "ldlib-neoforge-1.21.1-1.0.27.a.jar",
+      "relativePath": "libs/modmind/ldlib-neoforge-1.21.1-1.0.27.a.jar",
+      "installedAt": "2026-12-16T05:25:52.794Z",
+      "environment": "unknown",
+      "sha256": "2af6b8c0e9d80e3c7e4c46b18293a84450f0abeb89c8132c6db49f2612bb5742",
+      "platformLinks": {
+        "modrinth": {
+          "projectId": "B1CBVXHX",
+          "slug": "B1CBVXHX"
+        }
+      },
+      "automatic": true,
+      "dependencies": [],
+      "api": {
+        "primaryModId": "ldlib",
+        "modIds": [
+          "ldlib"
+        ],
+        "displayName": "LowDragLib",
+        "version": "1.0.27.a",
+        "loader": "neoforge",
+        "classCount": 624,
+        "packages": [
+          "com.lowdragmc.lowdraglib",
+          "com.lowdragmc.lowdraglib.async",
+          "com.lowdragmc.lowdraglib.client",
+          "com.lowdragmc.lowdraglib.emi",
+          "com.lowdragmc.lowdraglib.jei",
+          "com.lowdragmc.lowdraglib.json",
+          "com.lowdragmc.lowdraglib.kjs",
+          "com.lowdragmc.lowdraglib.misc",
+          "com.lowdragmc.lowdraglib.networking",
+          "com.lowdragmc.lowdraglib.pipelike",
+          "com.lowdragmc.lowdraglib.plugin",
+          "com.lowdragmc.lowdraglib.rei",
+          "com.lowdragmc.lowdraglib.side",
+          "com.lowdragmc.lowdraglib.syncdata",
+          "com.lowdragmc.lowdraglib.test",
+          "com.lowdragmc.lowdraglib.utils",
+          "com.lowdragmc.lowdraglib.client.bakedpipeline",
+          "com.lowdragmc.lowdraglib.client.model",
+          "com.lowdragmc.lowdraglib.client.renderer",
+          "com.lowdragmc.lowdraglib.client.scene",
+          "com.lowdragmc.lowdraglib.client.shader",
+          "com.lowdragmc.lowdraglib.client.utils",
+          "com.lowdragmc.lowdraglib.core.mixins",
+          "com.lowdragmc.lowdraglib.gui.animation",
+          "com.lowdragmc.lowdraglib.gui.compass",
+          "com.lowdragmc.lowdraglib.gui.editor",
+          "com.lowdragmc.lowdraglib.gui.factory",
+          "com.lowdragmc.lowdraglib.gui.ingredient",
+          "com.lowdragmc.lowdraglib.gui.modular",
+          "com.lowdragmc.lowdraglib.gui.texture",
+          "com.lowdragmc.lowdraglib.gui.util",
+          "com.lowdragmc.lowdraglib.gui.widget",
+          "com.lowdragmc.lowdraglib.json.factory",
+          "com.lowdragmc.lowdraglib.networking.both",
+          "com.lowdragmc.lowdraglib.networking.c2s",
+          "com.lowdragmc.lowdraglib.networking.s2c",
+          "com.lowdragmc.lowdraglib.side.fluid",
+          "com.lowdragmc.lowdraglib.side.item",
+          "com.lowdragmc.lowdraglib.syncdata.accessor",
+          "com.lowdragmc.lowdraglib.syncdata.annotation",
+          "com.lowdragmc.lowdraglib.syncdata.blockentity",
+          "com.lowdragmc.lowdraglib.syncdata.field",
+          "com.lowdragmc.lowdraglib.syncdata.managed",
+          "com.lowdragmc.lowdraglib.syncdata.payload",
+          "com.lowdragmc.lowdraglib.syncdata.rpc",
+          "com.lowdragmc.lowdraglib.utils.curve",
+          "com.lowdragmc.lowdraglib.utils.interpolate",
+          "com.lowdragmc.lowdraglib.utils.noise",
+          "com.lowdragmc.lowdraglib.utils.virtual",
+          "com.lowdragmc.lowdraglib.client.model.custommodel",
+          "com.lowdragmc.lowdraglib.client.model.forge",
+          "com.lowdragmc.lowdraglib.client.renderer.block",
+          "com.lowdragmc.lowdraglib.client.renderer.impl",
+          "com.lowdragmc.lowdraglib.client.shader.management",
+          "com.lowdragmc.lowdraglib.client.shader.uniform",
+          "com.lowdragmc.lowdraglib.client.utils.glu",
+          "com.lowdragmc.lowdraglib.core.mixins.accessor",
+          "com.lowdragmc.lowdraglib.core.mixins.emi",
+          "com.lowdragmc.lowdraglib.gui.compass.component",
+          "com.lowdragmc.lowdraglib.gui.editor.accessors",
+          "com.lowdragmc.lowdraglib.gui.editor.annotation",
+          "com.lowdragmc.lowdraglib.gui.editor.configurator",
+          "com.lowdragmc.lowdraglib.gui.editor.data",
+          "com.lowdragmc.lowdraglib.gui.editor.runtime",
+          "com.lowdragmc.lowdraglib.gui.editor.ui",
+          "com.lowdragmc.lowdraglib.gui.widget.custom",
+          "com.lowdragmc.lowdraglib.gui.compass.component.animation",
+          "com.lowdragmc.lowdraglib.gui.editor.data.resource",
+          "com.lowdragmc.lowdraglib.gui.editor.ui.menu",
+          "com.lowdragmc.lowdraglib.gui.editor.ui.resource",
+          "com.lowdragmc.lowdraglib.gui.editor.ui.tool",
+          "com.lowdragmc.lowdraglib.gui.editor.ui.view"
+        ],
+        "sourceKind": "sources",
+        "sourcePath": "C:\\Users\\kerne\\AppData\\Roaming\\voxeldesk-local\\addon-references\\modrinth\\B1CBVXHX\\GuxOP3Lw\\sources",
+        "sourceMatched": true,
+        "sourceLicense": "LGPL-3.0-only"
+      }
+    },
+    {
+      "id": "platform:modrinth:9s6osm5g",
+      "role": "required",
+      "provider": "modrinth",
+      "projectId": "9s6osm5g",
+      "versionId": "DqgODWcH",
+      "slug": "9s6osm5g",
+      "name": "9s6osm5g",
+      "version": "15.0.130",
+      "primaryModId": "cloth_config",
+      "modIds": [
+        "cloth_config"
+      ],
+      "fileName": "cloth-config-15.0.130-neoforge.jar",
+      "relativePath": "libs/modmind/cloth-config-15.0.130-neoforge.jar",
+      "installedAt": "2026-12-16T05:26:00.540Z",
+      "environment": "unknown",
+      "sha256": "de73b3a64f5c998ac2f680953a0ece30754bcd1605921d07aa0e0080bd9f1927",
+      "platformLinks": {
+        "modrinth": {
+          "projectId": "9s6osm5g",
+          "slug": "9s6osm5g"
+        }
+      },
+      "automatic": true,
+      "dependencies": [],
+      "api": {
+        "primaryModId": "cloth_config",
+        "modIds": [
+          "cloth_config"
+        ],
+        "displayName": "Cloth Config v15 API",
+        "version": "15.0.130",
+        "loader": "neoforge",
+        "classCount": 633,
+        "packages": [
+          "me.shedaniel.clothconfig2.api.animator",
+          "me.shedaniel.clothconfig2.gui.entries",
+          "me.shedaniel.clothconfig2.impl.builders",
+          "me.shedaniel.cloth.clothconfig.shadowed.com.moandjiezana.toml",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.constructor",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.parser",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.tokens",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.emitter",
+          "me.shedaniel.clothconfig2.api",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.representer",
+          "me.shedaniel.autoconfig.annotation",
+          "me.shedaniel.clothconfig2.gui",
+          "me.shedaniel.clothconfig2.gui.widget",
+          "me.shedaniel.cloth.clothconfig.shadowed.blue.endless.jankson",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.events",
+          "me.shedaniel.autoconfig.serializer",
+          "me.shedaniel.cloth.clothconfig.shadowed.blue.endless.jankson.impl",
+          "me.shedaniel.clothconfig2.impl",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.introspector",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.nodes",
+          "me.shedaniel.autoconfig.example",
+          "me.shedaniel.math",
+          "me.shedaniel.autoconfig",
+          "me.shedaniel.autoconfig.gui.registry",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.scanner",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.util",
+          "me.shedaniel.cloth.clothconfig.shadowed.blue.endless.jankson.annotation",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.external.com.google.gdata.util.common.base",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.serializer",
+          "me.shedaniel.cloth.clothconfig.shadowed.blue.endless.jankson.api",
+          "me.shedaniel.cloth.clothconfig.shadowed.blue.endless.jankson.impl.serializer",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.error",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.extensions.compactnotation",
+          "me.shedaniel.clothconfig2",
+          "me.shedaniel.autoconfig.event",
+          "me.shedaniel.autoconfig.gui",
+          "me.shedaniel.autoconfig.gui.registry.api",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.env",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.reader",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.resolver",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.composer",
+          "me.shedaniel.clothconfig",
+          "architectury_inject_clothconfig_common_e57c20db30a4446f841bca1d09f6840a_b4c1556a63ad9309d4ff83788ce7cfe2cf84e91fc55c2930c50dda2f10eb4ff0clothconfig150130devjar",
+          "me.shedaniel.autoconfig.util",
+          "me.shedaniel.autoconfig.util.neoforge",
+          "me.shedaniel.cloth.clothconfig.shadowed.blue.endless.jankson.magic",
+          "me.shedaniel.cloth.clothconfig.shadowed.org.yaml.snakeyaml.external.biz.base64Coder",
+          "me.shedaniel.clothconfig2.api.scroll",
+          "me.shedaniel.math.api",
+          "me.shedaniel.math.impl"
+        ],
+        "sourceKind": "jar",
+        "sourceLicense": "LGPL-3.0-only"
+      }
+    }
+  ]
+}

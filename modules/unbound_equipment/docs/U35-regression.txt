@@ -1,0 +1,13 @@
+Pre-bootstrap catalogue() == docs/U35-recipes.json byte-for-byte. v1, 9 jobs, U34 rows 1-5 unchanged.
+unbound_helmet x1: {"unbound:circuit_board":4,"unbound:hull_plate":5,"unbound_equipment:unbound_alloy":1}, 440 ticks * 512 FE/t = 225280 FE, compute 1
+unbound_chestplate x1: {"unbound:circuit_board":6,"unbound:hull_plate":8,"unbound_equipment:unbound_alloy":1}, 600 ticks * 512 FE/t = 307200 FE, compute 1
+unbound_leggings x1: {"unbound:circuit_board":3,"unbound:hull_plate":7,"unbound_equipment:unbound_alloy":1}, 520 ticks * 512 FE/t = 266240 FE, compute 1
+unbound_boots x1: {"unbound:circuit_board":2,"unbound:hull_plate":4,"unbound_equipment:unbound_alloy":1}, 400 ticks * 512 FE/t = 204800 FE, compute 1
+From scratch: 32 jobs, 8600 ticks, 2979840 FE, compute 32, {minecraft:amethyst_shard=16, minecraft:blaze_powder=8, minecraft:diamond=4, minecraft:ender_pearl=16, minecraft:gold_ingot=12, minecraft:iron_ingot=48, minecraft:netherite_scrap=4, minecraft:obsidian=8, unbound:circuit_board=23, unbound:hull_plate=48}
+20 combat/search entries, 4 slot-specific armors, exact tags, localized hints, 4 item model decodes and unique alpha icons.
+1,296 armor permutations. No U35 input/output in 26 ordinary recipes. U34 fixture validates both industrial chains.
+Two entity IDs, vanilla ClientboundSetEquipmentPacket round trips: wear, mixed swap, empty, restore, no cross-stack mutation.
+Four NBT round trips: custom name, damage, 320000 FE, all six sockets, oxygen cadence. Transfer 4000/1/0, IV phase 400+600 FE.
+Traversal billing, transient attribute save/reload/cleanup, 32 flight cases, external grant/veto, socket masks, climate and dimension policy.
+ArmorProof: client extension routing IV/V, model bakes, 8 looping nebula frames, 16 ring segments, reset/replay, distance/graphics/particle fallbacks, four offline vertex/UV projections.
+PASS 1753 assertions plus ArmorProof. Registry/codec fixtures only. No game session, live furnace, server, shader or second client.

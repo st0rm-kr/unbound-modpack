@@ -1,0 +1,31 @@
+# 更新日志（Changelog）
+
+本文件记录 **UNBOUND · 无垠星海** 整合包各版本的主要变更。
+
+---
+
+## [0.1-beta] - 2026-12-20
+
+首个公开测试版（Beta）里程碑，完成全包 243 个模组整合、四大自研模组核心功能、顶级画质适配与完整任务指引闭环。
+
+### ✨ 核心新增
+- **四大自研原创模组**：
+  - `unbound_mega` & `unbound_mega_api`：六座独一无二的多层硬科幻轨道巨构（近地双环星港、戴森聚能塔、虚空裂隙锚塔、恒星奇点熔炉、地幔穿刺钻井、行星轨道采集港）、无刷怪宜居**环世界（Ringworld）**维度（支持星舰自由冲出大气层往返太阳系）、**量子磁悬浮电梯**（极简数字楼层盘 + 平滑升降动画）、轨道物流与战术呼叫终端。
+  - `unbound_equipment`：宇航服模块化改装台、恒星扫描仪与无垠终极战甲。
+  - `unbound_integration`：**无垠日志 v14**（22 章节 · 226 任务节点 + 全服巨构共建进度页）、46 格超大饰品栏、全包中文本地化补全。
+- **玩法生态扩充（共 243 个 Mod）**：
+  - 完整机械动力 6.0 生态（新增 **机械动力：生物科技 Create: Biotech**、附魔工业、蒸汽与铁轨、工厂物流、集成农业等）。
+  - 装备与战斗大成：神化 + 通量神化 + 寂静装备 + 机素防护 + 百兵谱 + 灾变武器 + **永恒之门（Gateways to Eternity）** + **TaCZ 三大军械枪包**（Applied / Cyber / Create Armorer）+ 卓越战备 + 模块化傀儡。
+  - 陆空载具与世界大修：Automobility、Immersive Aircraft + Man of Many Planes、Tectonic + Terralith + Incendium + Nullscape + When Dungeons Arise + Seven Seas + Lootr。
+
+### 🎨 画质与渲染升级
+- 迁移至 **Voxy（Roxy 1.21.1 社区版）** 超远视距 + **NVIDIA DLSS / 帧生成（MetalUpscaler）**。
+- 精简并深度适配 **4 款顶配光影**（`ComplementaryUnbound + EuphoriaPatches`、`Photon v1.4`、`Bliss Voxy`、`Solas V3.9`），实现太空巨构维度开启光影同时保留 Unbound 深空银河效果，零残影、零穿模。
+- 优化 **Physics Mod Pro** 默认配置：关闭方块破坏留一地碎屑的烦人物理并恢复原版清爽粒子，保留海浪、雪地脚印、体积烟雾、火焰特效与布料物理。
+
+### 🛠️ 关键缺陷修复
+- 修复 **无垠日志** 5 个旧失效任务 ID，并补齐全包所有玩法 Mod 的任务指引（升级至 v14，226 节点，0 无效 ID）。
+- 修复 **无垠日志 / 星辰日志** 在开启 DLSS 帧生成（`MetalUpscaler`）时背景星云 Alpha 通道被覆盖导致透出底层 3D 世界画面的渲染问题。
+- 修复 **Voxy World Gen V2 × C2ME** 在切换或重进单人存档时因残留旧服务器区块票据引发的 `ConcurrentModificationException: Async update chunks` 服务端崩溃。
+- 解除 Iris 光影快捷键 `K` 与 Unbound 上下飞船快捷键的冲突。
+- 移除导致跨维度崩溃的 Create: Aeronautics 套件，确保主世界 ⇄ 环世界 ⇄ 太阳系往返稳定零崩溃。

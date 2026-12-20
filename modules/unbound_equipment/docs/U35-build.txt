@@ -1,0 +1,52 @@
+U35 Unbound Equipment | managed build 4f66362b-5dad-42cf-9b57-3a05579beff3
+completed success=true exitCode=0
+UTC 2026-12-15T14:47:04.132Z -- 2026-12-15T14:47:14.415Z
+Evidence 72c8dc9bbac03e9263066d017fa4a66373ef0aed998bf1c49cef1ef40709efad
+Managed log excerpts (line numbers preserved, project path shortened)
+4: > Task :createMinecraftArtifacts UP-TO-DATE
+5: > Task :extractUnboundApi UP-TO-DATE
+6: > Task :compileJava
+7: > Task :processResources
+8: > Task :classes
+9: > Task :jarJar NO-SOURCE
+10: > Task :jar
+11: > Task :sourcesJar
+12: > Task :assemble
+13: > Task :compileTestJava NO-SOURCE
+14: > Task :processTestResources NO-SOURCE
+15: > Task :testClasses UP-TO-DATE
+16: > Task :test NO-SOURCE
+18: > Task :compileRegressionJava注: src\regression\java\dev\modmind\unbound_equipment\Regression.java使用或覆盖了已过时的 API。
+22: > Task :processRegressionResources NO-SOURCE
+23: > Task :regressionClasses
+25: > Task :u29Regression
+26: WARN StatusConsoleListener Advanced terminal features are not available in this environment
+28: U29 Unbound JAR: 5 public API classes, 6 planet/material links, loot, mining tags and native entry recipes
+32: U29 26 real recipe and advancement decodes, 26 wire round trips and crafting grids, 15 refits with inherited components
+35: U29 PASS 5955 assertions. Registry fixture only. No game session, no live Unbound simulation.
+36: U34 Pre-bootstrap material encoding == docs/U34-recipes.json (exact UTF-8), v1, five live prefix rows
+47: U34 PASS 285 assertions. No live furnace, world, server or client.
+48: U35 Pre-bootstrap catalogue() == docs/U35-recipes.json byte-for-byte. v1, 9 jobs, U34 rows 1-5 unchanged.
+53: U35 From scratch: 32 jobs, 8600 ticks, 2979840 FE, compute 32, {minecraft:amethyst_shard=16, minecraft:blaze_powder=8, minecraft:diamond=4, minecraft:ender_pearl=16, minecraft:gold_ingot=12, minecraft:iron_ingot=48, minecraft:netherite_scrap=4, minecraft:obsidian=8, unbound:circuit_board=23, unbound:hull_plate=48}
+56: U35 Two entity IDs, vanilla ClientboundSetEquipmentPacket round trips: wear, mixed swap, empty, restore, no cross-stack mutation.
+58: U35 Traversal billing, transient attribute save/reload/cleanup, 32 flight cases, external grant/veto, socket masks, climate and dimension policy.
+59: U35 ArmorProof: client extension routing IV/V, model bakes, 8 looping nebula frames, 16 ring segments, reset/replay, distance/graphics/particle fallbacks, four offline vertex/UV projections.
+60: U35 PASS 1753 assertions plus ArmorProof. Registry/codec fixtures only. No game session, live furnace, server, shader or second client.
+62: > Task :check
+63: > Task :build
+67: Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+73: BUILD SUCCESSFUL in 10s
+74: 8 actionable tasks: 6 executed, 2 up-to-date
+
+Post-build archive verification
+JAR unbound_equipment-0.1.0.jar bytes=140360 SHA-256=3B5807B9136401136E6FEFE1085D96E40283433031EEE7838954BA7B6133277F
+PASS 19 Java 21 classes, entry points and client mixins present. No fixtures, nested JARs or embedded Unbound/GeckoLib classes.
+PASS 164 source resources byte-matched in JAR plus expanded NeoForge descriptor. MC 1.21.1, NeoForge [21.1.268,), Unbound [0.18.2].
+PASS 9 U35 wear textures, 26 ordinary recipes.
+PASS SHA-512 matches pinned dependency unbound-neoforge-1.21.1-0.18.2.jar
+PASS SHA-512 matches pinned dependency geckolib-neoforge-1.21.1-4.9.6.jar
+
+ModMind dependency audit: {"success":true,"checked":2,"errors":[],"warnings":[]}
+Relationship audit: {"success":true,"checked":2,"errors":[],"warnings":["Unbound 没有同版本源码，AI 将以 JAR 为准","388172 没有同版本源码，AI 将以 JAR 为准"]}
+No game session or deployment. A preceding managed JDK preflight failed before Gradle (637f096f-1063-4abd-8c9f-2f64f99a8331). 
+Managed retry 685eff1b-b650-4362-aaba-f7fb3bb5f209 and the final build above succeeded without changing the host or JDK configuration.

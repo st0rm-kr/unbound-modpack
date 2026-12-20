@@ -1,0 +1,77 @@
+{
+  "dyson_beam_hum": {
+    "subtitle": "subtitle.unbound_mega.dyson_beam_hum",
+    "sounds": [
+      { "name": "unbound:cargo/stasis", "volume": 0.65, "pitch": 0.72, "attenuation_distance": 30 },
+      { "name": "unbound:dread/reactor", "volume": 0.55, "pitch": 0.62, "attenuation_distance": 30 }
+    ]
+  },
+  "mass_launcher_fire": {
+    "subtitle": "subtitle.unbound_mega.mass_launcher_fire",
+    "sounds": [
+      { "name": "unbound:dread/blast", "volume": 1.0, "pitch": 1.04, "attenuation_distance": 44 },
+      { "name": "unbound:dread/turret", "volume": 1.0, "pitch": 0.92, "attenuation_distance": 44 }
+    ]
+  },
+  "mass_launcher_charge": {
+    "subtitle": "subtitle.unbound_mega.mass_launcher_charge",
+    "sounds": [
+      { "name": "unbound:dread/charge", "volume": 1.0, "pitch": 1.0, "attenuation_distance": 28 }
+    ]
+  },
+  "mantle_drill_rumble": {
+    "subtitle": "subtitle.unbound_mega.mantle_drill_rumble",
+    "sounds": [
+      { "name": "unbound:flight/engine_vents", "volume": 1.0, "pitch": 0.70, "attenuation_distance": 52 },
+      { "name": "unbound:meteor/roar", "volume": 1.0, "pitch": 0.64, "attenuation_distance": 52 }
+    ]
+  },
+  "rift_tap_pulse": {
+    "subtitle": "subtitle.unbound_mega.rift_tap_pulse",
+    "sounds": [
+      { "name": "unbound:flight/engine_rifts", "volume": 1.0, "pitch": 0.88, "attenuation_distance": 44 },
+      { "name": "unbound:flight/jump_ring", "volume": 1.0, "pitch": 0.78, "attenuation_distance": 44 }
+    ]
+  },
+  "stellar_forge_hum": {
+    "subtitle": "subtitle.unbound_mega.stellar_forge_hum",
+    "sounds": [
+      { "name": "unbound:andromeda/core_charge", "volume": 1.0, "pitch": 0.78, "attenuation_distance": 36 },
+      { "name": "unbound:dread/reactor", "volume": 1.0, "pitch": 0.74, "attenuation_distance": 36 }
+    ]
+  },
+  "harvester_core_hum": {
+    "subtitle": "subtitle.unbound_mega.harvester_core_hum",
+    "sounds": [
+      { "name": "unbound:machine/electrolyzer_work", "volume": 1.0, "pitch": 0.78, "attenuation_distance": 32 },
+      { "name": "unbound:thalassia/flame_separator_work", "volume": 1.0, "pitch": 0.84, "attenuation_distance": 32 }
+    ]
+  },
+  "stress_turbine_hum": {
+    "subtitle": "subtitle.unbound_mega.stress_turbine_hum",
+    "sounds": [
+      { "name": "unbound:machine/electrolyzer_work", "volume": 0.65, "pitch": 0.68, "attenuation_distance": 22 },
+      { "name": "unbound:cargo/stasis", "volume": 0.55, "pitch": 0.64, "attenuation_distance": 22 }
+    ]
+  },
+  "pylon_field_hum": {
+    "subtitle": "subtitle.unbound_mega.pylon_field_hum",
+    "sounds": [
+      { "name": "unbound:cargo/stasis", "volume": 1.0, "pitch": 1.04, "attenuation_distance": 24 },
+      { "name": "unbound:multitool/scan", "volume": 1.0, "pitch": 0.94, "attenuation_distance": 24 }
+    ]
+  },
+  "elevator_hum": {
+    "subtitle": "subtitle.unbound_mega.elevator_hum",
+    "sounds": [
+      { "name": "unbound:flight/engine_planets", "volume": 1.0, "pitch": 1.05, "attenuation_distance": 36 }
+    ]
+  },
+  "drop_dispatch": {
+    "subtitle": "subtitle.unbound_mega.drop_dispatch",
+    "sounds": [
+      { "name": "unbound:cargo_node/send", "volume": 1.0, "pitch": 1.0, "attenuation_distance": 36 },
+      { "name": "unbound:cargo_node/arrive", "volume": 1.0, "pitch": 0.95, "attenuation_distance": 36 }
+    ]
+  }
+}

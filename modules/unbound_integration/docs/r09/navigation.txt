@@ -1,0 +1,21 @@
+Navigation GameTest PASS 20 / embedded players, synthetic public and private bridges, no Mega
+PASS /ubterminal -> public OPEN + REMOTE, solo, team service offline, no private open
+PASS /ubterminal engineering -> public OPEN + REMOTE, solo, team service offline, no private open
+PASS /ubengineering -> public OPEN + REMOTE, solo, team service offline, no private open
+PASS /ubrefinery engineering -> public OPEN + REMOTE, solo, team service offline, no private open
+PASS idle 6000: no private open before sweep
+PASS near -> industrial OPEN, absent provider denied, physical revoked before client close
+PASS industrial bind with personal authorization, energy read, one write, replay rejected
+PASS return inside private pre-write read: no write, no stale ACK
+PASS near return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS broken -> refinery OPEN, absent provider denied, physical revoked before client close
+PASS refinery fuel with personal authorization, energy read, one write, replay rejected
+PASS broken return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS distance -> industrial OPEN, absent provider denied, physical revoked before client close
+PASS distance return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS dimension -> refinery OPEN, absent provider denied, physical revoked before client close
+PASS dimension return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS relogin -> industrial OPEN, absent provider denied, physical revoked before client close
+PASS relogin return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS direct -> refinery OPEN, absent provider denied, physical revoked before client close
+PASS direct return -> fresh remote only, no list, commit, old private read or stale navigation

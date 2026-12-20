@@ -1,0 +1,165 @@
+{
+  "id": "unbound_mega:sun_dyson_ring",
+  "type": "unbound_mega:dyson_ring",
+  "tier": 3,
+  "category": "energy",
+  "host_body": "unbound:sun",
+  "host_dimension": "unbound:solar_system",
+  "space_anchor": {
+    "space_dimension": "unbound:solar_system",
+    "orbit_radius": 96,
+    "orbit_speed": 0,
+    "dock_radius": 120
+  },
+  "unlock": {
+    "mode": "server_any_player",
+    "condition": "discovered",
+    "target": "unbound:sun"
+  },
+  "zone": {
+    "slot_index": 5,
+    "gravity": 0.25,
+    "pressurized_radius": 22,
+    "buildable_boxes": [
+      {
+        "min": [
+          -17,
+          1,
+          -10
+        ],
+        "max": [
+          -4,
+          11,
+          10
+        ]
+      },
+      {
+        "min": [
+          4,
+          1,
+          -10
+        ],
+        "max": [
+          17,
+          11,
+          10
+        ]
+      },
+      {
+        "min": [
+          -33,
+          1,
+          -8
+        ],
+        "max": [
+          -23,
+          10,
+          8
+        ]
+      },
+      {
+        "min": [
+          23,
+          1,
+          -8
+        ],
+        "max": [
+          33,
+          10,
+          8
+        ]
+      }
+    ]
+  },
+  "skybox": {
+    "preset": "unbound_mega:sun_dyson",
+    "planet_texture": "unbound:textures/gui/sprites/observatory/body/sun.png",
+    "planet_scale": 1.52,
+    "rotation_speed": 0.052,
+    "has_extraction_beam": false,
+    "beam_color": "#FFD975"
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "title_key": "mega.unbound_mega.sun_dyson_ring.stage1",
+      "structure": "unbound_mega:sun/ring",
+      "requirements": [
+        {
+          "item": "unbound:observatory_plating",
+          "count": 6000
+        },
+        {
+          "item": "dysoncubeproject:beam",
+          "count": 2048
+        },
+        {
+          "item": "powah:crystal_niotic",
+          "count": 2500
+        },
+        {
+          "item": "create:precision_mechanism",
+          "count": 2048
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "title_key": "mega.unbound_mega.sun_dyson_ring.stage2",
+      "structure": "unbound_mega:sun/frame",
+      "requirements": [
+        {
+          "item": "unbound:rocket_hull",
+          "count": 8000
+        },
+        {
+          "item": "dysoncubeproject:solar_sail",
+          "count": 4096
+        },
+        {
+          "item": "ae2:engineering_processor",
+          "count": 3000
+        },
+        {
+          "item": "powah:crystal_spirited",
+          "count": 2500
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "title_key": "mega.unbound_mega.sun_dyson_ring.stage3",
+      "structure": "unbound_mega:sun/dome",
+      "requirements": [
+        {
+          "item": "unbound:glassplast",
+          "count": 8000
+        },
+        {
+          "item": "dysoncubeproject:beam",
+          "count": 4096
+        },
+        {
+          "item": "powah:crystal_nitro",
+          "count": 2048
+        },
+        {
+          "item": "fluxnetworks:flux_block",
+          "count": 1024
+        }
+      ]
+    }
+  ],
+  "behavior_config": {
+    "energy_per_cycle": 0,
+    "cycle_ticks": 0,
+    "outputs": []
+  },
+  "journal": {
+    "order": 60,
+    "icon": "unbound_mega:stellar_ray_receiver",
+    "summary_key": "mega.unbound_mega.sun_dyson_ring.summary",
+    "mechanics_key": "mega.unbound_mega.sun_dyson_ring.mechanics",
+    "access_key": "mega.unbound_mega.sun_dyson_ring.access"
+  }
+}

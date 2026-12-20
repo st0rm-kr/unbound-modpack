@@ -1,0 +1,1 @@
+PASS both journals, single receipt, hidden, four pages, zh_cn/en_us, 0.18.2 PathLayout; pack=143 Bounds[left=-1806.0, top=-1689.0, right=1982.0, bottom=1825.0] chapters=19 roots=28 edges=168 minDistance=136.0 cross=0 overlaps=0 routeHits=0

@@ -1,0 +1,148 @@
+{
+  "id": "unbound_mega:moon_harvester",
+  "type": "unbound_mega:orbital_harvester",
+  "tier": 2,
+  "category": "extraction",
+  "host_body": "unbound:moon",
+  "host_dimension": "unbound:moon",
+  "space_anchor": {
+    "space_dimension": "unbound:solar_system",
+    "orbit_radius": 18,
+    "orbit_speed": 0,
+    "dock_radius": 80
+  },
+  "unlock": {
+    "mode": "server_any_player",
+    "condition": "landed_or_discovered",
+    "target": "unbound:moon"
+  },
+  "zone": {
+    "slot_index": 1,
+    "gravity": 0.21,
+    "pressurized_radius": 22,
+    "buildable_boxes": [
+      {
+        "min": [
+          -17,
+          1,
+          -10
+        ],
+        "max": [
+          -4,
+          11,
+          10
+        ]
+      },
+      {
+        "min": [
+          4,
+          1,
+          -10
+        ],
+        "max": [
+          17,
+          11,
+          10
+        ]
+      },
+      {
+        "min": [
+          -33,
+          1,
+          -8
+        ],
+        "max": [
+          -23,
+          10,
+          8
+        ]
+      },
+      {
+        "min": [
+          23,
+          1,
+          -8
+        ],
+        "max": [
+          33,
+          10,
+          8
+        ]
+      }
+    ]
+  },
+  "skybox": {
+    "preset": "unbound_mega:moon",
+    "planet_texture": "unbound:textures/gui/sprites/observatory/body/moon.png",
+    "planet_scale": 1.25,
+    "rotation_speed": 0.12,
+    "has_extraction_beam": true,
+    "beam_color": "#FFC354"
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "title_key": "mega.unbound_mega.moon_harvester.stage1",
+      "structure": "unbound_mega:moon/ring",
+      "requirements": [
+        {
+          "item": "unbound:rocket_hull",
+          "count": 3000
+        },
+        {
+          "item": "create:precision_mechanism",
+          "count": 1024
+        },
+        {
+          "item": "ae2:engineering_processor",
+          "count": 1024
+        },
+        {
+          "item": "powah:crystal_blazing",
+          "count": 1500
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "title_key": "mega.unbound_mega.moon_harvester.stage2",
+      "structure": "unbound_mega:moon/well",
+      "requirements": [
+        {
+          "item": "unbound:glassplast",
+          "count": 2500
+        },
+        {
+          "item": "fluxnetworks:flux_core",
+          "count": 1024
+        },
+        {
+          "item": "powah:crystal_niotic",
+          "count": 1200
+        },
+        {
+          "item": "unbound:station_lamp",
+          "count": 512
+        }
+      ]
+    }
+  ],
+  "behavior_config": {
+    "energy_per_cycle": 4000,
+    "cycle_ticks": 20,
+    "outputs": [
+      {
+        "item": "unbound:raw_ilmenite",
+        "count": 3,
+        "weight": 1
+      }
+    ]
+  },
+  "journal": {
+    "order": 20,
+    "icon": "unbound_mega:orbital_harvester_core",
+    "summary_key": "mega.unbound_mega.moon_harvester.summary",
+    "mechanics_key": "mega.unbound_mega.moon_harvester.mechanics",
+    "access_key": "mega.unbound_mega.moon_harvester.access"
+  }
+}

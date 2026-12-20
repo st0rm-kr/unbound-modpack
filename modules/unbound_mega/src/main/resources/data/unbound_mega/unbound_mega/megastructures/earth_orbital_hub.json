@@ -1,0 +1,142 @@
+{
+  "id": "unbound_mega:earth_orbital_hub",
+  "type": "unbound_mega:orbital_hub",
+  "tier": 1,
+  "category": "transport",
+  "host_body": "unbound:earth",
+  "host_dimension": "minecraft:overworld",
+  "space_anchor": {
+    "space_dimension": "unbound:solar_system",
+    "orbit_radius": 24,
+    "orbit_speed": 0,
+    "dock_radius": 80
+  },
+  "unlock": {
+    "mode": "server_any_player",
+    "condition": "in_dimension",
+    "target": "minecraft:overworld"
+  },
+  "zone": {
+    "slot_index": 0,
+    "gravity": 0.36,
+    "pressurized_radius": 22,
+    "buildable_boxes": [
+      {
+        "min": [
+          -17,
+          1,
+          -10
+        ],
+        "max": [
+          -4,
+          11,
+          10
+        ]
+      },
+      {
+        "min": [
+          4,
+          1,
+          -10
+        ],
+        "max": [
+          17,
+          11,
+          10
+        ]
+      },
+      {
+        "min": [
+          -33,
+          1,
+          -8
+        ],
+        "max": [
+          -23,
+          10,
+          8
+        ]
+      },
+      {
+        "min": [
+          23,
+          1,
+          -8
+        ],
+        "max": [
+          33,
+          10,
+          8
+        ]
+      }
+    ]
+  },
+  "skybox": {
+    "preset": "unbound_mega:earth",
+    "planet_texture": "unbound:textures/gui/sprites/observatory/body/earth.png",
+    "planet_scale": 1.5,
+    "rotation_speed": 0.08,
+    "has_extraction_beam": false,
+    "beam_color": "#5BEAFF"
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "title_key": "mega.unbound_mega.earth_orbital_hub.stage1",
+      "structure": "unbound_mega:hub/deck",
+      "requirements": [
+        {
+          "item": "unbound:rocket_hull",
+          "count": 1500
+        },
+        {
+          "item": "create:brass_casing",
+          "count": 800
+        },
+        {
+          "item": "create:precision_mechanism",
+          "count": 512
+        },
+        {
+          "item": "powah:steel_energized",
+          "count": 1024
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "title_key": "mega.unbound_mega.earth_orbital_hub.stage2",
+      "structure": "unbound_mega:hub/canopy",
+      "requirements": [
+        {
+          "item": "unbound:glassplast",
+          "count": 1500
+        },
+        {
+          "item": "create:sturdy_sheet",
+          "count": 800
+        },
+        {
+          "item": "ae2:engineering_processor",
+          "count": 512
+        },
+        {
+          "item": "unbound:station_lamp",
+          "count": 256
+        }
+      ]
+    }
+  ],
+  "behavior_config": {
+    "energy_per_cycle": 0,
+    "cycle_ticks": 0,
+    "outputs": []
+  },
+  "journal": {
+    "order": 10,
+    "icon": "unbound_mega:space_elevator_base",
+    "summary_key": "mega.unbound_mega.earth_orbital_hub.summary",
+    "mechanics_key": "mega.unbound_mega.earth_orbital_hub.mechanics",
+    "access_key": "mega.unbound_mega.earth_orbital_hub.access"
+  }
+}

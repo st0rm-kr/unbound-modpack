@@ -1,0 +1,25 @@
+// 无垠 · 工业配方。保留最初的手工路线和首航成本。
+// 辊压机再压一遍铁板成型。铜制件只用机械动力铜板，避免共用铜板标签绕过加工。
+ServerEvents.recipes(event => {
+  const recipes = [
+    {"id":"hull_press","output":"unbound:hull_plate","count":2,"press":"create:iron_sheet"},
+    {"id":"rolled_tube","output":"unbound:copper_tube","count":1,"pattern":["CCC"],"key":{"C":"create:copper_sheet"}},
+    {"id":"stamped_gears","output":"unbound:copper_gear","count":2,"pattern":[" C ","CNC"],"key":{"C":"create:copper_sheet","N":"minecraft:iron_nugget"}},
+    {"id":"valve","output":"unbound:valve","count":1,"pattern":["CNC","CLC"],"key":{"C":"create:copper_sheet","N":"minecraft:iron_nugget","L":"minecraft:lever"}},
+    {"id":"titanium_beams","output":"dysoncubeproject:beam","count":48,"pattern":[" P ","ATA","PDP"],"key":{"P":"create:iron_sheet","A":"create:andesite_alloy","T":"#c:ingots/titanium","D":"ae2:calculation_processor"}},
+    {"id":"titanium_sails","output":"dysoncubeproject:solar_sail","count":64,"pattern":["GCG","LTA","GCG"],"key":{"G":"minecraft:glass_pane","C":"create:copper_sheet","L":"ae2:logic_processor","T":"#c:ingots/titanium","A":"powah:capacitor_basic"}}
+  ]
+
+  recipes.forEach(row => {
+    const id = 'unbound:industry/' + row.id
+    if (row.press) {
+      event.custom({
+        type: 'create:pressing',
+        ingredients: [{item: row.press}],
+        results: [{id: row.output, count: row.count}]
+      }).id(id)
+    } else {
+      event.shaped(Item.of(row.output, row.count), row.pattern, row.key).id(id)
+    }
+  })
+})

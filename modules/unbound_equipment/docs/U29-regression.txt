@@ -1,0 +1,8 @@
+Unbound JAR: 5 public API classes, 6 planet/material links, loot, mining tags and native entry recipes
+Policy: 625 armor permutations, 256 tier/socket masks, FE thresholds, phase range, climate signs, foreign modifier
+8 NeoForge energy capabilities: simulate, rate, ceiling, exact debit, isolation, NBT reload and module recovery
+Dual debit, switched hand, unpowered gear, oxygen cadence across NBT reload, external flight and six hazards
+26 real recipe and advancement decodes, 26 wire round trips and crafting grids, 15 refits with inherited components
+U30 tier and powered tags validated
+26 bilingual inventory entries and icons, 4 instrument model parses, 8 armor layer bakes (no rendering)
+PASS 5947 assertions. Registry fixture only. No game session, no live Unbound simulation.

@@ -1,0 +1,3484 @@
+{
+    "rules":  [
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:wheat"
+                                },
+                      "output":  {
+                                     "count":  2,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:potato"
+                                },
+                      "output":  {
+                                     "count":  2,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:carrot"
+                                },
+                      "output":  {
+                                     "count":  2,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:beetroot"
+                                },
+                      "output":  {
+                                     "count":  3,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:sweet_berries"
+                                },
+                      "output":  {
+                                     "count":  1,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:melon_slice"
+                                },
+                      "output":  {
+                                     "count":  1,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:pumpkin"
+                                },
+                      "output":  {
+                                     "count":  3,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:bread"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:baked_potato"
+                                },
+                      "output":  {
+                                     "count":  4,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:pumpkin_pie"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:mushroom_stew"
+                                },
+                      "output":  {
+                                     "count":  12,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:rabbit_stew"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:beetroot_soup"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:rice"
+                                },
+                      "output":  {
+                                     "count":  3,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:cabbage"
+                                },
+                      "output":  {
+                                     "count":  3,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:tomato"
+                                },
+                      "output":  {
+                                     "count":  2,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:onion"
+                                },
+                      "output":  {
+                                     "count":  3,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:cooked_rice"
+                                },
+                      "output":  {
+                                     "count":  7,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:fried_egg"
+                                },
+                      "output":  {
+                                     "count":  5,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:mixed_salad"
+                                },
+                      "output":  {
+                                     "count":  15,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:cabbage_rolls"
+                                },
+                      "output":  {
+                                     "count":  13,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:dumplings"
+                                },
+                      "output":  {
+                                     "count":  13,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:melon_juice"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:fried_rice"
+                                },
+                      "output":  {
+                                     "count":  36,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:vegetable_soup"
+                                },
+                      "output":  {
+                                     "count":  23,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:pumpkin_soup"
+                                },
+                      "output":  {
+                                     "count":  27,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:chicken_soup"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:beef_stew"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:fish_stew"
+                                },
+                      "output":  {
+                                     "count":  30,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:hamburger"
+                                },
+                      "output":  {
+                                     "count":  40,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:noodle_soup"
+                                },
+                      "output":  {
+                                     "count":  42,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:apple_cider"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:hot_cocoa"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:pumpkin_slice"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:beef_patty"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:bacon"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:cooked_bacon"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:cod_slice"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:cooked_cod_slice"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:salmon_slice"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:cooked_salmon_slice"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:ham"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:smoked_ham"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:pie_crust"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:cake_slice"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:apple_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:sweet_berry_cheesecake_slice"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:chocolate_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:pumpkin_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:fruit_salad"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:sweet_berry_cookie"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:honey_cookie"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:melon_popsicle"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:glow_berry_custard"
+                                },
+                      "output":  {
+                                     "count":  7,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:mutton_wrap"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:salmon_roll"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:cod_roll"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:nether_salad"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:baked_cod_stew"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:onion_soup"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:bacon_and_eggs"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:pasta_with_meatballs"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:ratatouille"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:mushroom_rice"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:roast_chicken"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:honey_glazed_ham"
+                                },
+                      "output":  {
+                                     "count":  16,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:shepherds_pie"
+                                },
+                      "output":  {
+                                     "count":  26,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersdelight:gleaming_salad"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:green_tea"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:yellow_tea"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:black_tea"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:rose_hip_tea"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:dandelion_tea"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:purulent_tea"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:purulent_tea_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:rose_hip_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:green_tea_cookie"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:black_cod"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:tea_curry"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:coffee_berries"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:coffee"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:coffee_cake_slice"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:blazing_chili"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:green_tea_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:yellow_tea_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:black_tea_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:dandelion_tea_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:rose_hip_tea_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:coffee_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:green_tea_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:yellow_tea_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:black_tea_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:purulent_tea_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:dandelion_tea_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:rose_hip_tea_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:gamblers_tea"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:gamblers_tea_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:gamblers_tea_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:melon_juice_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:melon_juice_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:hot_cocoa_with_milk"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:hot_cocoa_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:coffee_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:apple_cider_with_milk"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "farmersrespite:apple_cider_with_sugar"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "barbequesdelight:bibimbap"
+                                },
+                      "output":  {
+                                     "count":  35,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "barbequesdelight:kebab_wrap"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:corn_kernels"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:avocado"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:cucumber"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:pickle"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:smoked_corn"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:corn_cob"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:ginger"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:popcorn"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:tortilla"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:tortilla_chips"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:squid"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:glow_squid"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:cooked_squid"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:cooked_calamari"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:beans"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:bean_pod"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:refried_beans"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:elote"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:beef_burrito"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:avocado_toast"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:creamed_corn"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:chicken_taco"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:spicy_curry"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:pork_wrap"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:fish_taco"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:chicken_roll"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:midori_roll"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:chicken_roll_slice"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:midori_roll_slice"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:pufferfish_roll"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:tropical_roll"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:rice_ball"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:egg_roll"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:calamari_roll"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:cheesy_chip_wrap"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:chips_with_cheese"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:hot_dog"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:corn_dog"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:cinnamon_mint_curry"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:butterscotch_cinnamon_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:butter"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:buttered_toast"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:cooked_sausage"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:beer"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:wine"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:glow_wine"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:ginger_beer"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:mead"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:apple_cider"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:bloody_mary"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:lemon_liqueur"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:butterbeer"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:vodka"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:rum"
+                                },
+                      "output":  {
+                                     "count":  29,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:pickled_egg"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:cheese_wedge"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:lemon"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:lemon_muffin"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:chocolate_muffin"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:ice_cream"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:lemonade"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:rustic_loaf_slice"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:fish_and_chips"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:beanstalk"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:beanstalk_leaf"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:magic_beans"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "culturaldelights:beanstalk_raft"
+                                },
+                      "output":  {
+                                     "count":  18,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:beer"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:vodka"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:mead"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:rice_wine"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:egg_grog"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:saccharine_rum"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:pale_jane"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:steel_toe_stout"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:glittering_grenadine"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:bloody_mary"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:red_rum"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:withering_dross"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:kimchi"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:jerky"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:pickled_pickles"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:cocoa_fudge"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:cheesy_pasta"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:creamy_onion_soup"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:scarlet_pierogi"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:horror_lasagna"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:flaxen_cheese_wedge"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:scarlet_cheese_wedge"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:pizza_slice"
+                                },
+                      "output":  {
+                                     "count":  31,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:fiery_fondue"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:quiche_slice"
+                                },
+                      "output":  {
+                                     "count":  31,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:sweet_berry_jam"
+                                },
+                      "output":  {
+                                     "count":  31,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:glow_berry_marmalade"
+                                },
+                      "output":  {
+                                     "count":  13,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:apple_jelly"
+                                },
+                      "output":  {
+                                     "count":  31,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "brewinandchewin:kombucha"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:raspberry"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:red_grapes"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:green_grapes"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cherry"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:peanut"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:corn"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:corn_kernels"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:corn_husk"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:mead"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:beer"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:hard_cider"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:red_grape_wine"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:green_grape_wine"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:blueberry_wine"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:raspberry_wine"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cherry_wine"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:sweet_berry_wine"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:glow_berry_wine"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:melon_wine"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cherry_juice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:raspberry_juice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:blueberry_juice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:red_grape_juice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:green_grape_juice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:glow_berry_juice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:sweet_berry_juice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:raspberry_jam"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cherry_jam"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:blueberry_jam"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:grape_jam"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:apple_jam"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:sweet_berry_jam"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:glow_berry_jam"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:melon_jam"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:peanut_butter"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:pickled_carrots"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:pickled_onions"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:caramel"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:caramel_apple"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cotton_candy"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:blueberry_muffin"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:raspberry_scone"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:croissant"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:peanut_butter_cookie"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:roasted_peanuts"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cider_donut"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:baked_apple"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:candy_corn"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:raspberry_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:blueberry_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cherry_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:grape_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:peanut_butter_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:carrot_cake_slice"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:chocolate_cake_slice"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:pizza_slice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:meat_pizza_slice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:veggie_pizza_slice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cheese_pizza_slice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cheese_slice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:goat_cheese_slice"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cooked_sausage"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:skewered_sausage"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:hot_dog"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:jerky"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:butter"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:raisin_cookie"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:popcorn"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:cooked_corn_on_the_cob"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:corn_bread"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:corn_stew"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:tamale"
+                                },
+                      "output":  {
+                                     "count":  32,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:street_corn"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:tortilla"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:taco"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:corn_meal"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:macaroni_and_cheese"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:biscuits_and_gravy"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:glazed_carrots"
+                                },
+                      "output":  {
+                                     "count":  20,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:hops_salad"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:blueberry_pips"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "hearthandharvest:raspberry_pips"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:bread_slice"
+                                },
+                      "output":  {
+                                     "count":  15,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:toast"
+                                },
+                      "output":  {
+                                     "count":  15,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:sweet_berry_jam"
+                                },
+                      "output":  {
+                                     "count":  15,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:sweet_berry_jam_toast"
+                                },
+                      "output":  {
+                                     "count":  15,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:glow_berry_jam"
+                                },
+                      "output":  {
+                                     "count":  15,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:glow_berry_jam_toast"
+                                },
+                      "output":  {
+                                     "count":  15,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:cheese"
+                                },
+                      "output":  {
+                                     "count":  14,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:cheese_toastie"
+                                },
+                      "output":  {
+                                     "count":  15,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:cooked_meatlovers_pizza"
+                                },
+                      "output":  {
+                                     "count":  14,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "refurbished_furniture:meatlovers_pizza_slice"
+                                },
+                      "output":  {
+                                     "count":  15,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:chorus_fruit_milk_tea"
+                                },
+                      "output":  {
+                                     "count":  42,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:bubble_tea"
+                                },
+                      "output":  {
+                                     "count":  42,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:shulker_meat"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:stir_fried_shulker_meat"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:fried_dragon_egg"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:dragon_breath_soda"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:dragon_leg"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:smoked_dragon_leg"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:chorus_fruit_popsicle"
+                                },
+                      "output":  {
+                                     "count":  42,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:chorus_fruit_wine"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:dragon_breath_and_chorus_soup"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:roasted_dragon_meat"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:roasted_shulker_meat"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:chorus_fruit_pie_slice"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:dragon_meat_stew"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:end_mixed_salad"
+                                },
+                      "output":  {
+                                     "count":  42,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:assorted_salad"
+                                },
+                      "output":  {
+                                     "count":  42,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:steamed_dragon_egg"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:roasted_dragon_steak"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:chorus_cookie"
+                                },
+                      "output":  {
+                                     "count":  42,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:ender_congee"
+                                },
+                      "output":  {
+                                     "count":  38,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:enderman_gristle"
+                                },
+                      "output":  {
+                                     "count":  38,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:ender_sausage"
+                                },
+                      "output":  {
+                                     "count":  38,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:enderman_gristle_stew"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:shulker_soup"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:shulker_omelette_mixture"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:shulker_omelette"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:ender_noodle"
+                                },
+                      "output":  {
+                                     "count":  61,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "ends_delight:ender_bamboo_rice"
+                                },
+                      "output":  {
+                                     "count":  38,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "kubejs:lunar_selenite_mochi"
+                                },
+                      "output":  {
+                                     "count":  180,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "kubejs:martian_ember_skewer"
+                                },
+                      "output":  {
+                                     "count":  220,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "kubejs:jovian_ammonia_sorbet"
+                                },
+                      "output":  {
+                                     "count":  250,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "kubejs:thalassian_amber_sushi"
+                                },
+                      "output":  {
+                                     "count":  280,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "kubejs:zero_g_bubble_parfait"
+                                },
+                      "output":  {
+                                     "count":  300,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "kubejs:abyssal_jelly_hotpot"
+                                },
+                      "output":  {
+                                     "count":  340,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "kubejs:rift_chorus_star_tea"
+                                },
+                      "output":  {
+                                     "count":  400,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "kubejs:solar_corona_feast"
+                                },
+                      "output":  {
+                                     "count":  520,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:cooked_beef"
+                                },
+                      "output":  {
+                                     "count":  10,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:cooked_porkchop"
+                                },
+                      "output":  {
+                                     "count":  10,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:cooked_mutton"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:cooked_chicken"
+                                },
+                      "output":  {
+                                     "count":  8,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:cooked_salmon"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:cooked_cod"
+                                },
+                      "output":  {
+                                     "count":  7,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:cooked_rabbit"
+                                },
+                      "output":  {
+                                     "count":  9,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:cake"
+                                },
+                      "output":  {
+                                     "count":  28,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:cookie"
+                                },
+                      "output":  {
+                                     "count":  4,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:golden_carrot"
+                                },
+                      "output":  {
+                                     "count":  22,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:golden_apple"
+                                },
+                      "output":  {
+                                     "count":  45,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "count":  1,
+                                    "item":  "minecraft:honey_bottle"
+                                },
+                      "output":  {
+                                     "count":  12,
+                                     "coin":  true
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:zero_g_starfruit_tart",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  850
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:dyson_corona_banquet",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  2500
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:void_frostberry_elixir",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  1750
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:magma_truffle_ramen",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  1250
+                                 }
+                  }
+              ]
+}

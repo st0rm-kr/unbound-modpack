@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "dependencies": [
+    {
+      "projectId": "curseforge-1750057",
+      "versionId": "10265851",
+      "slug": "1750057",
+      "name": "Unbound",
+      "versionNumber": "Unbound 0.18.2 (NeoForge 1.21.1)",
+      "fileName": "unbound-neoforge-1.21.1-0.18.2.jar",
+      "relativePath": "libs/modmind/unbound-neoforge-1.21.1-0.18.2.jar",
+      "installedAt": "2026-12-14T10:27:57.891Z",
+      "environment": "both",
+      "sha512": "e25c7c2f79cd0b11826291429d5446d5b3fbfc823da6e85277619736bc6c052c14f024dde0217d08bcc3c510e8da8de7d971efea6cd6739620369a1c9c61456a",
+      "relationshipId": "platform:curseforge:1750057",
+      "relationshipRole": "required",
+      "provider": "curseforge"
+    },
+    {
+      "projectId": "curseforge-388172",
+      "versionId": "9939003",
+      "slug": "388172",
+      "name": "388172",
+      "versionNumber": "NeoForge 1.21.1 4.9.6",
+      "fileName": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "relativePath": "libs/modmind/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "installedAt": "2026-12-14T10:28:01.367Z",
+      "environment": "both",
+      "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
+      "relationshipId": "platform:curseforge:388172",
+      "relationshipRole": "transitive",
+      "provider": "curseforge"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "GEG",
+    "III"
+  ],
+  "key": {
+    "I": { "tag": "c:ingots/iron" },
+    "R": { "item": "minecraft:redstone" },
+    "G": { "item": "minecraft:glowstone_dust" },
+    "E": { "item": "minecraft:ender_pearl" }
+  },
+  "result": {
+    "id": "unbound_mega:quantum_elevator",
+    "count": 2
+  }
+}

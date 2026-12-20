@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "unbound_mega:block/quantum_elevator_top",
+    "side": "unbound_mega:block/quantum_elevator_side",
+    "bottom": "unbound_mega:block/quantum_elevator_bottom",
+    "particle": "unbound_mega:block/quantum_elevator_side"
+  }
+}

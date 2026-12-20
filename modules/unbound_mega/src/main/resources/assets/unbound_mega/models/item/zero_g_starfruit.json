@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "unbound_mega:item/zero_g_starfruit"
+  }
+}

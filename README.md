@@ -1,0 +1,272 @@
+<div align="center">
+
+<!-- HERO BANNER -->
+<p align="center">
+  <img src="docs/readme/banner.jpg" alt="UNBOUND · 无垠星海 Banner" width="960" />
+</p>
+
+# 🌌 UNBOUND · 无垠星海
+
+**一款以「星际航行 · 太空巨构 · 深度科技工业 · 极致光影」为核心的 Minecraft 1.21.1 NeoForge 大型联机整合包**
+
+<!-- PROJECT SHIELDS -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-0.1--beta-blueviolet?style=for-the-badge" alt="Version 0.1-beta" />
+  <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
+  <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
+  <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Mods-243-ff69b4?style=for-the-badge" alt="243 Mods" />
+  <img src="https://img.shields.io/badge/Quests-226%20Nodes-00bfff?style=for-the-badge" alt="226 Quest Nodes" />
+  <img src="https://img.shields.io/badge/Self--Authored%20Mods-4-ff7f50?style=for-the-badge" alt="4 Self-Authored Mods" />
+</p>
+
+<p align="center">
+  <a href="#-核心特色">核心特色</a>
+  ·
+  <a href="#-自研太空巨构与实机展示">实机展示</a>
+  ·
+  <a href="#-核心模组生态">模组生态</a>
+  ·
+  <a href="#-无垠日志任务系统">无垠日志</a>
+  ·
+  <a href="#-上手指南">安装与配置</a>
+  ·
+  <a href="CHANGELOG.md">更新日志</a>
+</p>
+
+</div>
+
+> [!IMPORTANT]
+> 当前版本为 **`v0.1-beta`**，整合包仍在持续打磨与内容扩展中！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+
+---
+
+欢迎来到 **UNBOUND · 无垠星海**。
+
+从主世界的第一把水车与炊烟起步，一路走过**机械动力与蒸汽铁路**、**AE2 数字物流与无线电网**、**神化锻造与 TaCZ 现代军工**，最终造出星舰冲破大气层，在近地与太阳轨道上全服共建**六座独一无二的多层硬科幻巨构建筑**、踏足**环绕恒星的宜居环世界**，把一颗恒星的能量与星海的奇珍带回第一盏灯下。
+
+---
+
+## 📑 目录
+
+- [✨ 核心特色](#-核心特色)
+- [🏗️ 自研太空巨构与实机展示](#️-自研太空巨构与实机展示)
+  - [六大硬科幻垂直轨道巨构](#六大硬科幻垂直轨道巨构)
+  - [环世界 · 量子磁悬浮电梯 · Voxy 顶级光影](#环世界--量子磁悬浮电梯--voxy-顶级光影)
+- [🧭 无垠日志任务系统](#-无垠日志任务系统)
+- [🧩 核心模组生态](#-核心模组生态)
+  - [🚀 星际航天与自研模组](#-星际航天与自研模组)
+  - [⚙️ 机械动力与工业科技](#️-机械动力与工业科技)
+  - [⚔️ 装备锻造、现代枪械与 Boss 悬赏](#️-装备锻造现代枪械与-boss-悬赏)
+  - [🌾 田园美食、生态与载具](#-田园美食生态与载具)
+  - [🎨 顶级画质、超远视距与体验优化](#-顶级画质超远视距与体验优化)
+- [📦 上手指南](#-上手指南)
+  - [硬件与内存建议](#硬件与内存建议)
+  - [安装步骤（`.mrpack`）](#安装步骤mrpack)
+  - [内置四大顶级光影切换指南](#内置四大顶级光影切换指南)
+- [🗂️ 仓库结构与自研源码](#️-仓库结构与自研源码)
+- [🗺️ 后续路线图](#️-后续路线图)
+- [🙏 特别鸣谢](#-特别鸣谢)
+
+---
+
+## ✨ 核心特色
+
+1. **四大自研原创模组深度驱动** — 自主研发 `unbound_mega`、`unbound_equipment`、`unbound_integration`、`unbound_mega_api` 四个完整 NeoForge 模组，将原版 **Unbound** 星际航天体验与全包工业、巨构、装备与任务无缝融合。
+2. **六座独一无二的硬科幻多层巨构** — 告别千篇一律的方块盒子！每座巨构（近地双环星港、戴森聚能塔、虫洞裂隙锚塔、恒星奇点熔炉、地幔穿刺钻井、轨道采集港）均拥有专属垂直分区（指挥区、生活区、观景区、能源/钻探核心、开放式星舰停机坪），支持全服联机协同共建。
+3. **宜居环世界维度 & 星舰自由起降** — 原创无刷怪干扰的超级宜居环世界维度，完整接入 Unbound 航天体系：驾驶星舰冲出天穹即可直入太阳系，在深空中回望环绕恒星的宏伟巨环，随时自由泊回。
+4. **自研量子磁悬浮电梯** — 专为多层空间站与垂直基地打造：垂直对齐自动组网（±128 格），站立按空格/潜行丝滑升降，右键弹出极简数字楼层盘一键直达，附带平滑升降动画与专属光效 HUD。
+5. **星图式「无垠日志」全包引导（22 章节 · 226 节点）** — 自研星盘任务系统，覆盖全包 243 个模组的主线、支线、彩蛋与全服巨构进度追踪，内置 JEI 配方直达与拼音首字母搜索。
+6. **极致画质管线（Voxy 超远视距 + 四大深空适配光影 + DLSS）** — 独家打通 **Iris 光影 + Voxy 超远 LOD 视距 + Unbound 深空宇宙天空 + NVIDIA DLSS / 帧生成** 协同渲染，在太空站也能开光影欣赏璀璨银河与戴森球，无残影无穿模。
+7. **完整科技 × 战斗 × 生活闭环** — 机械动力 6.0 全家桶（含生物科技、蒸汽铁轨、工厂物流、附魔工业）、AE2 + ExtendedAE + Powah + Flux Networks、神化 + 寂静装备 + 46 格超大饰品墙、TaCZ + 三大科幻/蒸汽/赛博枪包、永恒之门波次挑战、末世劫/莫兹/毁灭巨兽全套 Boss 与十余款美食乐事拓展。
+
+---
+
+## 🏗️ 自研太空巨构与实机展示
+
+### 六大硬科幻垂直轨道巨构
+
+每座巨构均有独立功能定位、专属建筑美学、开放式星舰停机坪与多层量子电梯联通：
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/readme/megastructure_starport.png" alt="近地双环星港" />
+      <br /><b>🛰️ 近地双环星港（Orbital Hub）</b><br />
+      <sub>轨道指挥中枢 · 开放式星舰停机坪 · 环形观景与生活区</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/readme/megastructure_dyson.png" alt="戴森高能聚束塔" />
+      <br /><b>☀️ 戴森高能聚束塔（Dyson Ring Spire）</b><br />
+      <sub>汇集合服戴森帆与节点 · 跨维度无线供应海量 FE 电力</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/readme/megastructure_forge.png" alt="恒星奇点熔炉" />
+      <br /><b>🔥 恒星奇点熔炉（Stellar Forge Citadel）</b><br />
+      <sub>虹吸恒星烈焰 · 锻造恒星合金、奇点结晶与无垠终极战甲</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/readme/megastructure_wormhole.png" alt="虚空裂隙锚塔" />
+      <br /><b>🌀 虚空裂隙锚塔（Wormhole Rift-Tap）</b><br />
+      <sub>空间环锁锚定虚空裂隙 · 掠夺末地与深空奇珍矿物</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/readme/megastructure_mantle.png" alt="地幔穿刺钻井" />
+      <br /><b>🌋 地幔穿刺钻井（Mantle Drill Station）</b><br />
+      <sub>垂直熔岩红钻塔 · 3D 旋转钻头直穿地幔抽取下界全矿</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/readme/megastructure_harvester.png" alt="行星轨道采集港" />
+      <br /><b>⛏️ 行星轨道采集港（Orbital Harvester）</b><br />
+      <sub>行星级矿石精炼与轨道空投发件枢纽</sub>
+    </td>
+  </tr>
+</table>
+
+### 环世界 · 量子磁悬浮电梯 · Voxy 顶级光影
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/readme/shader_photon.png" alt="轨道空间站 Photon 光影" />
+      <br /><b>✨ 轨道空间 × Photon v1.4 光影实机</b><br />
+      <sub>太空维度开启光影同时保留 Unbound 深空银河与行星立体视效</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/readme/shader_bliss.png" alt="轨道空间站 Bliss Voxy 光影" />
+      <br /><b>🌌 轨道空间 × Bliss Voxy 光影实机</b><br />
+      <sub>独家修复天穹残影与穿模，四大顶级光影即切即用</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/readme/quantum_elevator.png" alt="量子磁悬浮电梯" />
+      <br /><b>🛗 自研量子磁悬浮电梯</b><br />
+      <sub>极简数字楼层盘一键直达 · 平滑悬浮升降动画与自定义楼层简称</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/readme/journal_overview.png" alt="无垠日志星盘界面" />
+      <br /><b>📖 无垠日志 v14（22 章节 · 226 节点）</b><br />
+      <sub>星盘路线 + 全服巨构进度双标签 · 支持 JEI 联动与左上角实时追踪</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧭 无垠日志任务系统
+
+进服即赠 **「无垠日志」** 与 **「星辰日志」** 双书：
+- **22 大章节 · 226 个精心编排的任务节点**，涵盖从原木起步到终极战甲的完整游玩周期；
+- **内置全服「巨构」进度页**：实时查看六大巨构建造期数、缺料清单、进入方式与全服贡献碑铭前五名；
+- **全包中文体验**：内置 **JECharacters 拼音首字母搜索**、完整中文本地化及自研汉化补丁，按需点击任意节点即可一键跳转 JEI 配方或固定在屏幕左上角追踪。
+
+---
+
+## 🧩 核心模组生态
+
+> 全包共精选 **243 个 Mod**（含 4 个自研模组），完整版本锁定清单见 [`modmind.modpack.lock.json`](modmind.modpack.lock.json)。
+
+### 🚀 星际航天与自研模组
+- **Unbound** — 观星测绘、火箭登月、星舰船坞、太阳系与跨星系深空航行
+- **Dyson Cube Project（戴森方块计划）** — 发射太阳帆与戴森节点，捕获恒星能量
+- **Unbound Mega / API（自研）** — 六大垂直轨道巨构、宜居环世界维度、全息星图指挥沙盘、太空电梯、质量投射器、轨道空投物流、行星物流穿梭坪、量子磁悬浮电梯、轨道战术呼叫终端
+- **Unbound Equipment（自研）** — 恒星扫描仪、装备改装台、护目镜/热盾/相移/矢量飞行模块与无垠终极战甲
+- **Unbound Integration（自研）** — 无垠日志星盘任务引擎、46 格扩展饰品栏、光影/DLSS/Voxy/C2ME 深度兼容补丁与统一汉化
+
+### ⚙️ 机械动力与工业科技
+- **机械动力生态**：`Create 6.0`、`Create: Steam 'n' Rails`（蒸汽与铁轨）、`Create: Biotech`（生物科技）、`Create: Enchantment Industry`（附魔工业）、`Create: Dragons Plus`、`Create: Connected`、`Create Factory Logistics`、`Create: Integrated Farming`、`Create Encased`、`Create: Interiors`、`Create Crafts & Additions`、`Create: Cyber Goggles`、`Create Big Cannons`、`Apokinetics`（神化动力学）
+- **数字物流与能源**：`Applied Energistics 2`、`ExtendedAE`、`AE2WTLib`（无线通用终端）、`Powah`、`Flux Networks`、`Functional Storage`、`Sophisticated Backpacks / Storage`、`Pipez`、`Cobblegen Galore`、`Hostile Neural Networks`、`SecurityCraft`
+
+### ⚔️ 装备锻造、现代枪械与 Boss 悬赏
+- **装备与养成**：`Apotheosis`（神化）、`Apothic Enchanting / Spawners / Flux`（通量神化）、`Silent Gear`（寂静装备）、`Simply Swords` + `Simply Cataclysm`、`Protection Pixel`（机素防护动力甲）、`Relics` + `Artifacts` + `RAR-Compat` + `More Curios Slots`（46 格超大饰品墙）、`Modular Golems`、`Better Combat`、`ParCool!`
+- **现代军工与载具**：`TaCZ (Timeless & Classics Guns: Zero)` + **三大精选枪包**（`Applied Armorer` AE2 科幻军械 / `Cyber Armorer` 赛博朋克军械 / `Create Armorer` 蒸汽军械）+ `Curios for Ammo Box`、`LesRaisins Tactical`、`Bullet Armor Enchant`、`Superb Warfare`（卓越战备）
+- **Boss 悬赏与波次试炼**：`L_Ender's Cataclysm`（末世劫）、`Mowzie's Mobs`（莫兹生物）、`Bosses of Mass Destruction`（毁灭巨兽）、`Block Factory's Bosses`、`Gateways to Eternity`（永恒之门 · ATM 同款波次传送门挑战）
+
+### 🌾 田园美食、生态与载具
+- **美食与农业**：`Farmer's Delight`（农夫乐事）、`Brewin' And Chewin'`、`Farmer's Respite`、`Barbeque's Delight`、`Cultural Delights`、`Hearth & Harvest`、`Crabber's Delight`、`Ocean's Delight`、`My Nether's Delight`、`End's Delight`、`Hybrid Delights`、`L_Ender's Delight`、`Naturalist Feast`、`Ribbits Delight`、`Spice of Life: Carrot Edition`、`Shipping Box`（售货箱商路）
+- **生态与探索**：`Tectonic`、`Terralith`、`Incendium`（下界大修）、`Nullscape`（末地大修）、`Towns and Towers`、`When Dungeons Arise + Seven Seas`、`YUNG's Better Dungeons / Mineshafts / Strongholds`、`Lootr`（联机独立战利品）、`Naturalist`、`Hybrid Aquatic`、`Friends&Foes`、`Ribbits`、`Critters & Companions`
+- **陆空载具与居家**：`Automobility`（自由拼装汽车）、`Immersive Aircraft` + `Man of Many Planes`、`Prefab`（一键盖房）、`Building Gadgets 2`、`FramedBlocks`、`Refurbished Furniture`、`Supplementaries`、`Exposure`（胶片相机）、`Hands-On` 沉浸交互全家桶、`Waystones`
+
+### 🎨 顶级画质、超远视距与体验优化
+- **渲染与优化**：`Sodium` + `Iris` + `Voxy`（Roxy 1.21.1 社区版超远视距）+ `Voxy World Gen V2`、`MetalUpscaler`（NVIDIA DLSS / 帧生成）、`Lithium`、`C2ME`、`ModernFix`、`FerriteCore`、`EntityCulling`、`ImmediatelyFast`、`Noisium`
+- **沉浸视听**：`Physics Mod Pro`（已关闭烦人的方块碎屑，保留海浪/雪地/烟雾/布料物理）、`Sound Physics Remastered`、`AmbientSounds`、`Presence Footsteps`、`Subtle Effects`、`Particle Rain`、`Falling Leaves`、`Wakes`、`Visuality`、`3D Skin Layers`、`NotEnoughAnimations`、`Modern UI`
+
+---
+
+## 📦 上手指南
+
+### 硬件与内存建议
+
+| 档位 | 推荐内存分配 | 建议显卡 | 体验说明 |
+|---|---|---|---|
+| **最低要求** | **8 GB**（`-Xmx8G`） | RTX 2060 / RX 6600 及以上 | 关闭或中低光影，流畅体验全套科技与巨构 |
+| **推荐配置** | **10 GB ~ 12 GB** | RTX 3070 / 4070 / 5070 Ti 及以上 | 畅开 **四大顶配 Voxy 光影 + DLSS 帧生成 + 超远视距** |
+
+> [!TIP]
+> 必须使用 **Java 21**（64 位）运行。整合包已针对大内存与多线程区块加载做过深度调优，请勿分配低于 6 GB 内存。
+
+### 安装步骤（`.mrpack`）
+
+1. 前往本仓库的 **Releases** 页面下载最新 **`v0.1-beta`** 的 `unbound.mrpack` 整合包文件；
+2. 打开支持 Modrinth `.mrpack` 格式的启动器（推荐 **PCL2**、**HMCL**、**Modrinth App** 或 **Prism Launcher**）；
+3. 直接将 `unbound.mrpack` 拖入启动器窗口，等待自动安装依赖并补全资源；
+4. 在启动器设置中将游戏内存调整为 **8 GB ~ 12 GB**，选择 **Java 21**，点击启动即可！
+
+### 内置四大顶级光影切换指南
+
+整合包已预装并独家适配了 **4 款支持 Voxy 超远视距与太空维度深空渲染的顶级光影**（默认开启第一款，已解除 `K` 键冲突避免误触星舰上下船）：
+
+1. **`ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7`**（默认 · 综合画质与兼容性之王）
+2. **`photon_v1.4.zip`**（电影级真实体积云与通透大气散射）
+3. **`Bliss-Shader-Unstable-Voxy.zip`**（极致写实光影与 Voxy 远景融合）
+4. **`Solas Shader V3.9.zip`**（绚丽星河夜空与梦幻极光，极度契合星际主题）
+
+在游戏内按 `ESC → 视频设置 → 光影包` 即可一键切换。
+
+---
+
+## 🗂️ 仓库结构与自研源码
+
+本仓库采用 **轻量声明式管理**（不提交数百 MB 的第三方 Mod JAR 与本地测试运行缓存，所有第三方 Mod 均由锁文件精确锁定）：
+
+```text
+unbound/
+├── README.md                      # 项目主文档
+├── CHANGELOG.md                   # 版本更新日志
+├── modmind.project.json           # 项目元信息
+├── modmind.pack.json              # 整合包清单与自研模块注册
+├── modmind.modpack.lock.json      # 243 个 Mod 的精确哈希锁文件
+├── modules/                       # 4 个自研 NeoForge 1.21.1 模组完整源码
+│   ├── unbound_mega_api/          #   巨构公共 API 与跨模块协议
+│   ├── unbound_mega/              #   六大垂直巨构、环世界、量子电梯、轨道物流与天空渲染
+│   ├── unbound_equipment/         #   宇航服模块改装台与终极战甲体系
+│   └── unbound_integration/       #   无垠日志引擎(v14)、46格饰品、Voxy/DLSS/C2ME 兼容补丁与汉化
+├── overrides/                     # 整合包覆写文件
+│   ├── config/                    #   全包调优配置（Physics / Voxy / Iris / 无垠日志等）
+│   ├── kubejs/                    #   联动魔改脚本
+│   ├── shaderpacks/               #   4 款深空 + Voxy 独家适配光影包
+│   ├── resourcepacks/             #   精选材质与自制轨道资源包
+│   └── tacz/                      #   三大精选 TaCZ 军械枪包
+└── docs/readme/                   # README 封面与实机展示截图
+```
+
+---
+
+## 🗺️ 后续路线图
+
+- [ ] 持续收集 `0.1-beta` 联机实测反馈，修复边缘兼容与数值平衡问题
+- [ ] 扩充环世界专属建筑群、环线交通设施与自定义事件
+- [ ] 为无垠日志补充更多跨模组终局联动挑战与联机合作里程碑
+- [ ] 推出开箱即用的专用服务端一键开服包（Server Pack）
+
+---
+
+## 🙏 特别鸣谢
+
+- 感谢 **Unbound**、**Create**、**Applied Energistics 2**、**Apotheosis**、**TaCZ**、**Voxy / Roxy**、**Iris**、**Sodium** 以及全包 240+ 个优秀开源/社区模组与光影的作者们！
+- README 排版风格致敬 [Create-Delight-Remake](https://github.com/Jasons-impart/Create-Delight-Remake)。

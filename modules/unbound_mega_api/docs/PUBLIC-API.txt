@@ -1,0 +1,309 @@
+Compiled from "CelestialBodyInfo.java"
+public final class dev.modmind.unbound_mega_api.compat.CelestialBodyInfo extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.compat.CelestialBodyInfo(net.minecraft.resources.ResourceLocation, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>, java.util.Optional<net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>>, net.minecraft.world.phys.Vec3, double);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.resources.ResourceLocation id();
+  public net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> space();
+  public java.util.Optional<net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>> dimension();
+  public net.minecraft.world.phys.Vec3 center();
+  public double radius();
+}
+Compiled from "DysonPort.java"
+public interface dev.modmind.unbound_mega_api.compat.DysonPort {
+  public abstract long solarSails();
+  public abstract void setSolarSails(long);
+  public abstract long nodeProgress(net.minecraft.resources.ResourceLocation);
+  public abstract void setNodeProgress(net.minecraft.resources.ResourceLocation, long);
+}
+Compiled from "NoopUnboundPort.java"
+public class dev.modmind.unbound_mega_api.compat.NoopUnboundPort implements dev.modmind.unbound_mega_api.compat.UnboundPort {
+  public dev.modmind.unbound_mega_api.compat.NoopUnboundPort();
+  public java.util.Optional<dev.modmind.unbound_mega_api.compat.CelestialBodyInfo> findBody(net.minecraft.resources.ResourceLocation);
+  public java.util.Optional<dev.modmind.unbound_mega_api.compat.CelestialBodyInfo> findBodyByDimension(net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>);
+  public java.util.List<dev.modmind.unbound_mega_api.compat.CelestialBodyInfo> allBodies();
+  public boolean isSpaceDimension(net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>);
+  public boolean hasPlayerUnlocked(net.minecraft.server.level.ServerPlayer, dev.modmind.unbound_mega_api.compat.UnlockCondition);
+  public void onAnyPlayerBodyReached(java.util.function.BiConsumer<net.minecraft.server.level.ServerPlayer, net.minecraft.resources.ResourceLocation>);
+  public void onAnyPlayerLanded(java.util.function.BiConsumer<net.minecraft.server.level.ServerPlayer, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>>);
+  public java.util.Optional<dev.modmind.unbound_mega_api.compat.PilotedShipInfo> getPilotedShipInSpace(net.minecraft.server.level.ServerPlayer);
+  public boolean dockShipToZone(net.minecraft.server.level.ServerPlayer, net.minecraft.world.entity.Entity, net.minecraft.resources.ResourceLocation);
+  public boolean undockShipToSpace(net.minecraft.server.level.ServerPlayer, net.minecraft.resources.ResourceLocation);
+  public void registerGravityZone(net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>, net.minecraft.world.phys.Vec3, double, float);
+  public void maintainPressurizedSphere(net.minecraft.server.level.ServerLevel, net.minecraft.core.BlockPos, net.minecraft.world.phys.Vec3, double);
+  public void releasePressurizedSphere(net.minecraft.server.level.ServerLevel, net.minecraft.core.BlockPos);
+  public void showClientNotice(net.minecraft.network.chat.Component, dev.modmind.unbound_mega_api.compat.NoticeLevel);
+}
+Compiled from "NoticeLevel.java"
+public final class dev.modmind.unbound_mega_api.compat.NoticeLevel extends java.lang.Enum<dev.modmind.unbound_mega_api.compat.NoticeLevel> {
+  public static final dev.modmind.unbound_mega_api.compat.NoticeLevel INFO;
+  public static final dev.modmind.unbound_mega_api.compat.NoticeLevel SUCCESS;
+  public static final dev.modmind.unbound_mega_api.compat.NoticeLevel WARNING;
+  public static final dev.modmind.unbound_mega_api.compat.NoticeLevel ERROR;
+  public static dev.modmind.unbound_mega_api.compat.NoticeLevel[] values();
+  public static dev.modmind.unbound_mega_api.compat.NoticeLevel valueOf(java.lang.String);
+}
+Compiled from "PilotedShipInfo.java"
+public final class dev.modmind.unbound_mega_api.compat.PilotedShipInfo extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.compat.PilotedShipInfo(net.minecraft.world.entity.Entity, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>, net.minecraft.world.phys.Vec3, java.util.Optional<net.minecraft.resources.ResourceLocation>);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.world.entity.Entity ship();
+  public net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> space();
+  public net.minecraft.world.phys.Vec3 position();
+  public java.util.Optional<net.minecraft.resources.ResourceLocation> nearestBody();
+}
+Compiled from "UnboundPort.java"
+public interface dev.modmind.unbound_mega_api.compat.UnboundPort {
+  public abstract java.util.Optional<dev.modmind.unbound_mega_api.compat.CelestialBodyInfo> findBody(net.minecraft.resources.ResourceLocation);
+  public abstract java.util.Optional<dev.modmind.unbound_mega_api.compat.CelestialBodyInfo> findBodyByDimension(net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>);
+  public abstract java.util.List<dev.modmind.unbound_mega_api.compat.CelestialBodyInfo> allBodies();
+  public abstract boolean isSpaceDimension(net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>);
+  public abstract boolean hasPlayerUnlocked(net.minecraft.server.level.ServerPlayer, dev.modmind.unbound_mega_api.compat.UnlockCondition);
+  public abstract void onAnyPlayerBodyReached(java.util.function.BiConsumer<net.minecraft.server.level.ServerPlayer, net.minecraft.resources.ResourceLocation>);
+  public abstract void onAnyPlayerLanded(java.util.function.BiConsumer<net.minecraft.server.level.ServerPlayer, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>>);
+  public abstract java.util.Optional<dev.modmind.unbound_mega_api.compat.PilotedShipInfo> getPilotedShipInSpace(net.minecraft.server.level.ServerPlayer);
+  public abstract boolean dockShipToZone(net.minecraft.server.level.ServerPlayer, net.minecraft.world.entity.Entity, net.minecraft.resources.ResourceLocation);
+  public abstract boolean undockShipToSpace(net.minecraft.server.level.ServerPlayer, net.minecraft.resources.ResourceLocation);
+  public abstract void registerGravityZone(net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level>, net.minecraft.world.phys.Vec3, double, float);
+  public abstract void maintainPressurizedSphere(net.minecraft.server.level.ServerLevel, net.minecraft.core.BlockPos, net.minecraft.world.phys.Vec3, double);
+  public abstract void releasePressurizedSphere(net.minecraft.server.level.ServerLevel, net.minecraft.core.BlockPos);
+  public abstract void showClientNotice(net.minecraft.network.chat.Component, dev.modmind.unbound_mega_api.compat.NoticeLevel);
+}
+Compiled from "UnlockCondition.java"
+public final class dev.modmind.unbound_mega_api.compat.UnlockCondition extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.compat.UnlockCondition(java.lang.String, java.lang.String, net.minecraft.resources.ResourceLocation);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public java.lang.String mode();
+  public java.lang.String condition();
+  public net.minecraft.resources.ResourceLocation target();
+}
+Compiled from "BehaviorConfig.java"
+public final class dev.modmind.unbound_mega_api.definition.BehaviorConfig extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.BehaviorConfig(long, int, java.util.List<dev.modmind.unbound_mega_api.definition.WeightedOutput>);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public long energyPerCycle();
+  public int cycleTicks();
+  public java.util.List<dev.modmind.unbound_mega_api.definition.WeightedOutput> outputs();
+}
+Compiled from "BuildableBox.java"
+public final class dev.modmind.unbound_mega_api.definition.BuildableBox extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.BuildableBox(net.minecraft.core.BlockPos, net.minecraft.core.BlockPos);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.core.BlockPos min();
+  public net.minecraft.core.BlockPos max();
+}
+Compiled from "JournalSpec.java"
+public final class dev.modmind.unbound_mega_api.definition.JournalSpec extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.JournalSpec(int, net.minecraft.resources.ResourceLocation, java.lang.String, java.lang.String, java.lang.String);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public int order();
+  public net.minecraft.resources.ResourceLocation icon();
+  public java.lang.String summaryKey();
+  public java.lang.String mechanicsKey();
+  public java.lang.String accessKey();
+}
+Compiled from "MaterialRequirement.java"
+public final class dev.modmind.unbound_mega_api.definition.MaterialRequirement extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.MaterialRequirement(net.minecraft.resources.ResourceLocation, long);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.resources.ResourceLocation item();
+  public long count();
+}
+Compiled from "MegastructureDef.java"
+public final class dev.modmind.unbound_mega_api.definition.MegastructureDef extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.MegastructureDef(net.minecraft.resources.ResourceLocation, net.minecraft.resources.ResourceLocation, int, java.lang.String, net.minecraft.resources.ResourceLocation, net.minecraft.resources.ResourceLocation, dev.modmind.unbound_mega_api.definition.SpaceAnchor, dev.modmind.unbound_mega_api.compat.UnlockCondition, dev.modmind.unbound_mega_api.definition.OrbitalZone, dev.modmind.unbound_mega_api.definition.SkyboxProfile, java.util.List<dev.modmind.unbound_mega_api.definition.StageSpec>, dev.modmind.unbound_mega_api.definition.BehaviorConfig, dev.modmind.unbound_mega_api.definition.JournalSpec);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.resources.ResourceLocation id();
+  public net.minecraft.resources.ResourceLocation type();
+  public int tier();
+  public java.lang.String category();
+  public net.minecraft.resources.ResourceLocation hostBody();
+  public net.minecraft.resources.ResourceLocation hostDimension();
+  public dev.modmind.unbound_mega_api.definition.SpaceAnchor spaceAnchor();
+  public dev.modmind.unbound_mega_api.compat.UnlockCondition unlock();
+  public dev.modmind.unbound_mega_api.definition.OrbitalZone zone();
+  public dev.modmind.unbound_mega_api.definition.SkyboxProfile skybox();
+  public java.util.List<dev.modmind.unbound_mega_api.definition.StageSpec> stages();
+  public dev.modmind.unbound_mega_api.definition.BehaviorConfig behaviorConfig();
+  public dev.modmind.unbound_mega_api.definition.JournalSpec journal();
+}
+Compiled from "OrbitalZone.java"
+public final class dev.modmind.unbound_mega_api.definition.OrbitalZone extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.OrbitalZone(int, float, double, java.util.List<dev.modmind.unbound_mega_api.definition.BuildableBox>);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public int slotIndex();
+  public float gravity();
+  public double pressurizedRadius();
+  public java.util.List<dev.modmind.unbound_mega_api.definition.BuildableBox> buildableBoxes();
+}
+Compiled from "PortKind.java"
+public final class dev.modmind.unbound_mega_api.definition.PortKind extends java.lang.Enum<dev.modmind.unbound_mega_api.definition.PortKind> {
+  public static final dev.modmind.unbound_mega_api.definition.PortKind ITEM;
+  public static final dev.modmind.unbound_mega_api.definition.PortKind FLUID;
+  public static final dev.modmind.unbound_mega_api.definition.PortKind ENERGY;
+  public static dev.modmind.unbound_mega_api.definition.PortKind[] values();
+  public static dev.modmind.unbound_mega_api.definition.PortKind valueOf(java.lang.String);
+}
+Compiled from "SkyboxProfile.java"
+public final class dev.modmind.unbound_mega_api.definition.SkyboxProfile extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.SkyboxProfile(net.minecraft.resources.ResourceLocation, net.minecraft.resources.ResourceLocation, double, double, boolean, java.lang.String);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.resources.ResourceLocation preset();
+  public net.minecraft.resources.ResourceLocation planetTexture();
+  public double planetScale();
+  public double rotationSpeed();
+  public boolean hasExtractionBeam();
+  public java.lang.String beamColor();
+}
+Compiled from "SpaceAnchor.java"
+public final class dev.modmind.unbound_mega_api.definition.SpaceAnchor extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.SpaceAnchor(net.minecraft.resources.ResourceLocation, double, double, double);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.resources.ResourceLocation spaceDimension();
+  public double orbitRadius();
+  public double orbitSpeed();
+  public double dockRadius();
+}
+Compiled from "StageSpec.java"
+public final class dev.modmind.unbound_mega_api.definition.StageSpec extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.StageSpec(int, java.lang.String, net.minecraft.resources.ResourceLocation, java.util.List<dev.modmind.unbound_mega_api.definition.MaterialRequirement>);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public int stage();
+  public java.lang.String titleKey();
+  public net.minecraft.resources.ResourceLocation structure();
+  public java.util.List<dev.modmind.unbound_mega_api.definition.MaterialRequirement> requirements();
+}
+Compiled from "WeightedOutput.java"
+public final class dev.modmind.unbound_mega_api.definition.WeightedOutput extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.definition.WeightedOutput(net.minecraft.resources.ResourceLocation, long, int);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.resources.ResourceLocation item();
+  public long count();
+  public int weight();
+}
+Compiled from "MegaJournalProvider.java"
+public interface dev.modmind.unbound_mega_api.journal.MegaJournalProvider {
+  public static void register(dev.modmind.unbound_mega_api.journal.MegaJournalProvider);
+  public static java.util.Optional<dev.modmind.unbound_mega_api.journal.MegaJournalProvider> current();
+  public static boolean isPresent();
+  public abstract dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot snapshot();
+}
+Compiled from "MegaJournalSnapshot.java"
+public final class dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot(java.util.List<dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Entry>);
+  public static dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot empty();
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public java.util.List<dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Entry> entries();
+}
+Compiled from "MegaJournalSnapshot.java"
+public final class dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Contributor extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Contributor(java.lang.String, long);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public java.lang.String name();
+  public long score();
+}
+Compiled from "MegaJournalSnapshot.java"
+public final class dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Entry extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Entry(net.minecraft.resources.ResourceLocation, java.lang.String, int, net.minecraft.resources.ResourceLocation, java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean, int, int, java.util.List<dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Material>, java.util.List<dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Contributor>);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.resources.ResourceLocation id();
+  public java.lang.String category();
+  public int order();
+  public net.minecraft.resources.ResourceLocation icon();
+  public java.lang.String titleKey();
+  public java.lang.String summaryKey();
+  public java.lang.String mechanicsKey();
+  public java.lang.String accessKey();
+  public boolean unlocked();
+  public int currentStage();
+  public int totalStages();
+  public java.util.List<dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Material> missing();
+  public java.util.List<dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Contributor> contributors();
+}
+Compiled from "MegaJournalSnapshot.java"
+public final class dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Material extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.journal.MegaJournalSnapshot$Material(net.minecraft.resources.ResourceLocation, long);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.resources.ResourceLocation item();
+  public long count();
+}
+Compiled from "ModMindEntry.java"
+public final class dev.modmind.unbound_mega_api.ModMindEntry {
+  public static final java.lang.String MOD_ID;
+  public dev.modmind.unbound_mega_api.ModMindEntry();
+}
+Compiled from "BehaviorRegistry.java"
+public interface dev.modmind.unbound_mega_api.registry.BehaviorRegistry {
+  public abstract void register(net.minecraft.resources.ResourceLocation, dev.modmind.unbound_mega_api.registry.MegaBehavior);
+  public abstract java.util.Optional<dev.modmind.unbound_mega_api.registry.MegaBehavior> find(net.minecraft.resources.ResourceLocation);
+}
+Compiled from "MegaBehavior.java"
+public interface dev.modmind.unbound_mega_api.registry.MegaBehavior {
+  public abstract void tick(dev.modmind.unbound_mega_api.registry.MegaContext);
+}
+Compiled from "MegaContext.java"
+public interface dev.modmind.unbound_mega_api.registry.MegaContext extends dev.modmind.unbound_mega_api.registry.MegaReadView {
+  public abstract dev.modmind.unbound_mega_api.compat.UnboundPort unbound();
+  public abstract dev.modmind.unbound_mega_api.compat.DysonPort dyson();
+}
+Compiled from "MegaReadView.java"
+public interface dev.modmind.unbound_mega_api.registry.MegaReadView {
+  public abstract dev.modmind.unbound_mega_api.definition.MegastructureDef definition();
+  public abstract boolean unlocked();
+  public abstract int currentStage();
+  public abstract java.util.Map<net.minecraft.resources.ResourceLocation, java.lang.Long> deliveredMaterials();
+}
+Compiled from "MegastructureType.java"
+public interface dev.modmind.unbound_mega_api.registry.MegastructureType {
+  public abstract net.minecraft.resources.ResourceLocation typeId();
+  public abstract void onStageCompleted(dev.modmind.unbound_mega_api.registry.MegaContext, int);
+  public default void tick(dev.modmind.unbound_mega_api.registry.MegaContext);
+  public abstract java.util.List<dev.modmind.unbound_mega_api.registry.TelemetryLine> describeTelemetry(dev.modmind.unbound_mega_api.registry.MegaReadView);
+}
+Compiled from "MegastructureTypeRegistry.java"
+public interface dev.modmind.unbound_mega_api.registry.MegastructureTypeRegistry {
+  public abstract void register(dev.modmind.unbound_mega_api.registry.MegastructureType);
+  public abstract java.util.Optional<dev.modmind.unbound_mega_api.registry.MegastructureType> find(net.minecraft.resources.ResourceLocation);
+}
+Compiled from "TelemetryLine.java"
+public final class dev.modmind.unbound_mega_api.registry.TelemetryLine extends java.lang.Record {
+  public dev.modmind.unbound_mega_api.registry.TelemetryLine(java.lang.String, java.lang.String);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public java.lang.String labelKey();
+  public java.lang.String value();
+}

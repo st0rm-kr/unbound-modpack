@@ -1,0 +1,89 @@
+plugins {
+    id 'java-library'
+    id 'maven-publish'
+    id 'net.neoforged.moddev' version '2.0.143'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'unbound_equipment'
+        }
+    }
+    mods {
+        "unbound_equipment" { sourceSet(sourceSets.main) }
+    }
+}
+
+// Unbound 0.18.2 exposes the public API from a nested JarJar library.
+// Use the exact managed dependency at compile time only. Never embed it.
+def unboundFile = file('libs/modmind/unbound-neoforge-1.21.1-0.18.2.jar')
+def apiJar = layout.buildDirectory.file('unbound-api/unbound_pack.jar')
+def extractApi = tasks.register('extractUnboundApi', Copy) {
+    from(zipTree(unboundFile)) { include 'META-INF/jarjar/unbound_pack.jar'; eachFile { path = name } }
+    includeEmptyDirs = false
+    into layout.buildDirectory.dir('unbound-api')
+}
+dependencies {
+    compileOnly files(apiJar).builtBy(extractApi)
+    testImplementation files(apiJar).builtBy(extractApi)
+}
+
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+repositories { mavenCentral() }
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
+}
+sourceSets.test {
+    compileClasspath += sourceSets.main.compileClasspath
+    runtimeClasspath += sourceSets.main.runtimeClasspath
+}
+test { useJUnitPlatform() }
+
+processResources {
+    filteringCharset = 'UTF-8'
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}
+
+tasks.configureEach {
+    if (name in ['runClient', 'runServer', 'runGameTestServer']) {
+        dependsOn 'processResources', 'classes'
+    }
+}
+
+dependencies {
+// MODMIND DEPENDENCIES START
+    implementation files('libs/modmind/unbound-neoforge-1.21.1-0.18.2.jar')
+    implementation files('libs/modmind/geckolib-neoforge-1.21.1-4.9.6.jar')
+// MODMIND DEPENDENCIES END
+}

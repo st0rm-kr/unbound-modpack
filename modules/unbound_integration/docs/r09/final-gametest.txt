@@ -1,0 +1,77 @@
+ModMind managed GameTest / Minecraft 1.21.1 + NeoForge 21.1.268 / Integration only
+runGameTestServer-1797378243037.log 2026-12-16T07:44:23.7807869+08:00
+[07:44:21] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'defaultBatch:0' (2 tests)...
+[M10] GameTest PASS live status/inspect, forged TRACK/CLAIM and command, no payout
+[M10] GameTest PASS independent journal, no Mega, visible=103
+[07:44:22] [Server thread/INFO] [minecraft/GameTestServer]: All 2 required tests passed :)
+BUILD SUCCESSFUL in 20s
+TerminalServer.java sha256=D724F8EBB6E0030E4C9649F91B5546B9D7EBF3BF609ACFA6C167CC7629F28C74
+Production JAR sha256=6CD41F40C29A845FDDDEA47DEA42FC024F50F6A09992AF337D2BF4E4C5204B51
+
+build/reports/r09/native.txt 2026-12-16T07:44:22.5908373+08:00 sha256=7637791EA7F7F20E6F527E05956B2881F704B755F0888FF5D44EC62BB33C01E9
+API 1.7.0 bodies=71
+idle ticks=200 spectatorCalls A=200 B=200
+noise idle_ns=4592000
+foreign perViewer=100 spectatorCalls A=0 B=0
+noise foreign_ns=64200
+PASS zero outgoing, zero writes, both stamps unchanged
+PASS Space to Travel=40 explicit discovery=1 keyless non-destinations=18
+
+build/reports/r01-04/native.txt 2026-12-16T07:44:22.6063465+08:00 sha256=FE515024F315DF86FDA811D1F206BBE9BD75A8197B2C98B2199A008D374F1A83
+PASS both physical blocks -> synthetic open(ServerPlayer,BlockPos), false and throw consumed
+PASS native Journal.grant to B only, discovery=body/moon landing=world/moon
+PASS permission-4 command, same subject, distinct A/B system chat packets
+PASS A negotiated tick-only renewal, foreign/replay denied, B legacy full view + atlas
+PASS A sneak center Earth only, B command Earth + Moon, cross-viewer stamp and forged UUID blocked
+PASS real native keys in isolated players, landing revoked B ticket, separate analysis unbound:sun
+PASS Moon discovery, landing and native spectrum together for B only
+Sky body/sun after spectrum=false stage=Stage[name=Sun, discovered=false, landed=false, analyzed=true]
+Sky body/sun explicit=true stage=Stage[name=Sun, discovered=true, landed=false, analyzed=true]
+PASS explicit native Space key space/thalassia_mouth/found for B only, no landing
+PASS A passive expiry and old replay, sneak terminal, no writes
+PASS queued poll invalidated before dispatch on native landing
+PASS private forged close + old ticket denied, changed native spectrum expires before write
+
+build/reports/u33d/gametest.txt 2026-12-16T07:44:22.5337881+08:00 sha256=73397C86881FEE2831E7B47D25A16AD2440CFC2314BA9B80A559F4E56325501D
+PASS M10 no Mega, missing refinery dispatch + navigation denied without replacing public session
+PASS M10 status/inspect filtered, TRACK/CLAIM and command locked, inventory/wallet/history intact
+PASS terminal + center action commits=2, actor checked, repeat/foreign player/distance/side/reload/logout blocked
+PASS recipe registry and self drops x2, useBlock terminal, immediate break, incomplete rejection, formed 3x3
+PASS concurrent sessions, 8 / 8.01 distance isolation, missing side, repair, server.reloadResources, reopen
+PASS separate anchors, core break affects only its viewer, player list logout invalidates remaining session
+PASS exact public static UUID physicalSession(ServerPlayer) reflected inside list=9 commit=2
+PASS distinct v4 identities per physical opening=8, stable across refresh, tickets and actions
+PASS no implicit open/send, null, command, same UUID copy, listener swap, off-thread, world, close, reopen, idle 5999/6000
+PASS stale row blocked before provider, center refresh and fresh grant before distance check
+PASS read-only pre-sweep rejection for 8.01 and missing part, core removal, reload and logout
+
+build/reports/u33d/navigation-gametest.txt 2026-12-16T07:44:22.5327873+08:00 sha256=32DA137613074717F25CC2BB1A986F96037D3AD264173C7971F1404118E4D2A0
+Navigation GameTest PASS 20 / embedded players, synthetic public and private bridges, no Mega
+PASS /ubterminal -> public OPEN + REMOTE, solo, team service offline, no private open
+PASS /ubterminal engineering -> public OPEN + REMOTE, solo, team service offline, no private open
+PASS /ubengineering -> public OPEN + REMOTE, solo, team service offline, no private open
+PASS /ubrefinery engineering -> public OPEN + REMOTE, solo, team service offline, no private open
+PASS idle 6000: no private open before sweep
+PASS near -> industrial OPEN, absent provider denied, physical revoked before client close
+PASS industrial bind with personal authorization, energy read, one write, replay rejected
+PASS return inside private pre-write read: no write, no stale ACK
+PASS near return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS broken -> refinery OPEN, absent provider denied, physical revoked before client close
+PASS refinery fuel with personal authorization, energy read, one write, replay rejected
+PASS broken return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS distance -> industrial OPEN, absent provider denied, physical revoked before client close
+PASS distance return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS dimension -> refinery OPEN, absent provider denied, physical revoked before client close
+PASS dimension return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS relogin -> industrial OPEN, absent provider denied, physical revoked before client close
+PASS relogin return -> fresh remote only, no list, commit, old private read or stale navigation
+PASS direct -> refinery OPEN, absent provider denied, physical revoked before client close
+PASS direct return -> fresh remote only, no list, commit, old private read or stale navigation
+
+PASS TerminalServer.class matches the shipped JAR, sha256=16AEF9C552BE379005E22CF8FC7BF81E1ED3EDFA3614179999EC57588B89A9E6
+PASS all 65 non-timing lines match docs/r09/native-after.txt
+PASS fresh r01-04/native.txt matches docs/r09/native-progress.txt byte for byte
+PASS fresh u33d/gametest.txt matches docs/r09/physical.txt byte for byte
+PASS fresh u33d/navigation-gametest.txt matches docs/r09/navigation.txt byte for byte
+
+Managed matrix gametest passed, duration 25302 ms

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SCS",
+    "EFE",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "item": "unbound_equipment:stellar_alloy"
+    },
+    "C": {
+      "item": "unbound_equipment:coronal_crystal"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "F": {
+      "item": "minecraft:elytra"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "result": {
+    "id": "unbound_equipment:vector_flight_module",
+    "count": 1
+  }
+}

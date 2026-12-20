@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "minecraftVersion": "1.21.1",
+  "loader": "neoforge",
+  "updatedAt": "2026-12-14T10:28:01.373Z",
+  "relationships": [
+    {
+      "id": "platform:curseforge:1750057",
+      "role": "required",
+      "provider": "curseforge",
+      "projectId": "1750057",
+      "versionId": "10265851",
+      "slug": "1750057",
+      "name": "Unbound",
+      "version": "0.18.2",
+      "primaryModId": "unbound",
+      "modIds": [
+        "unbound"
+      ],
+      "fileName": "unbound-neoforge-1.21.1-0.18.2.jar",
+      "relativePath": "libs/modmind/unbound-neoforge-1.21.1-0.18.2.jar",
+      "installedAt": "2026-12-14T10:27:57.891Z",
+      "environment": "both",
+      "sha256": "3275c013635a52e5797f7e71ca94f5f3715a6d0f5541dfae7ce63d28a2b2f117",
+      "platformLinks": {
+        "curseforge": {
+          "projectId": "1750057",
+          "slug": "unbound"
+        }
+      },
+      "dependencies": [
+        {
+          "provider": "curseforge",
+          "projectId": "310111",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "455508",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "60089",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "388172",
+          "kind": "required"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "238222",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "324717",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "394468",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "309927",
+          "kind": "optional"
+        },
+        {
+          "modId": "geckolib",
+          "kind": "required"
+        },
+        {
+          "modId": "jei",
+          "kind": "optional"
+        },
+        {
+          "modId": "jade",
+          "kind": "optional"
+        },
+        {
+          "modId": "roughlyenoughitems",
+          "kind": "optional"
+        },
+        {
+          "modId": "curios",
+          "kind": "optional"
+        },
+        {
+          "modId": "trinkets_updated",
+          "kind": "optional"
+        }
+      ],
+      "api": {
+        "primaryModId": "unbound",
+        "modIds": [
+          "unbound"
+        ],
+        "displayName": "Unbound",
+        "version": "0.18.2",
+        "loader": "neoforge",
+        "classCount": 65,
+        "packages": [
+          "me.moltea.unbound.neoforge",
+          "me.moltea.unbound.neoforge.fluid",
+          "me.moltea.unbound.neoforge.platform",
+          "me.moltea.unbound.neoforge.compat",
+          "me.moltea.unbound.neoforge.mixin",
+          "me.moltea.unbound.cargo.ae2",
+          "me.moltea.unbound.neoforge.artifact",
+          "me.moltea.unbound.ponder",
+          "me.moltea.unbound.cargo.create",
+          "me.moltea.unbound.neoforge.energy",
+          "me.moltea.unbound.neoforge.mixin.client"
+        ],
+        "sourceKind": "jar"
+      }
+    },
+    {
+      "id": "platform:curseforge:388172",
+      "role": "required",
+      "provider": "curseforge",
+      "projectId": "388172",
+      "versionId": "9939003",
+      "slug": "388172",
+      "name": "388172",
+      "version": "4.9.6",
+      "primaryModId": "geckolib",
+      "modIds": [
+        "geckolib"
+      ],
+      "fileName": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "relativePath": "libs/modmind/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "installedAt": "2026-12-14T10:28:01.367Z",
+      "environment": "both",
+      "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+      "platformLinks": {
+        "curseforge": {
+          "projectId": "388172",
+          "slug": "388172"
+        }
+      },
+      "automatic": true,
+      "dependencies": [
+        {
+          "modId": "geckoanimfix",
+          "kind": "incompatible"
+        }
+      ],
+      "api": {
+        "primaryModId": "geckolib",
+        "modIds": [
+          "geckolib"
+        ],
+        "displayName": "GeckoLib 4",
+        "version": "4.9.6",
+        "loader": "neoforge",
+        "classCount": 264,
+        "packages": [
+          "software.bernie.geckolib.event",
+          "software.bernie.geckolib.animation",
+          "software.bernie.geckolib.loading.json.raw",
+          "software.bernie.geckolib.network.packet",
+          "software.bernie.geckolib.loading.math.function.generic",
+          "software.bernie.geckolib.renderer",
+          "software.bernie.geckolib.constant.dataticket",
+          "software.bernie.geckolib.loading.math.value",
+          "software.bernie.geckolib.animatable",
+          "software.bernie.geckolib.loading.math.function.round",
+          "software.bernie.geckolib.util",
+          "software.bernie.geckolib.animatable.stateless",
+          "software.bernie.geckolib.animation.keyframe",
+          "software.bernie.geckolib.loading.object",
+          "software.bernie.geckolib.renderer.layer",
+          "software.bernie.geckolib.cache.texture",
+          "software.bernie.geckolib.loading.math",
+          "software.bernie.geckolib.renderer.layer.vanilla",
+          "software.bernie.geckolib",
+          "software.bernie.geckolib.cache.object",
+          "software.bernie.geckolib.model",
+          "software.bernie.geckolib.animation.keyframe.event",
+          "software.bernie.geckolib.animation.keyframe.event.data",
+          "software.bernie.geckolib.loading.math.function.random",
+          "software.bernie.geckolib.mixin.client",
+          "software.bernie.geckolib.renderer.specialty",
+          "software.bernie.geckolib.service",
+          "software.bernie.geckolib.animatable.client",
+          "software.bernie.geckolib.animatable.instance",
+          "software.bernie.geckolib.loading.math.function.limit",
+          "software.bernie.geckolib.loading.math.function.misc",
+          "software.bernie.geckolib.mixin.common",
+          "software.bernie.geckolib.resource",
+          "software.bernie.geckolib.cache",
+          "software.bernie.geckolib.constant",
+          "software.bernie.geckolib.loading.json.typeadapter",
+          "software.bernie.geckolib.loading.math.function",
+          "software.bernie.geckolib.platform",
+          "software.bernie.geckolib.animation.keyframe.event.builtin",
+          "software.bernie.geckolib.animation.state",
+          "software.bernie.geckolib.loading",
+          "software.bernie.geckolib.loading.json",
+          "software.bernie.geckolib.model.data",
+          "software.bernie.geckolib.network",
+          "software.bernie.geckolib.util.helper"
+        ],
+        "sourceKind": "jar"
+      }
+    }
+  ]
+}

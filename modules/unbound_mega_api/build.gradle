@@ -1,0 +1,85 @@
+plugins {
+    id 'java-library'
+    id 'maven-publish'
+    id 'net.neoforged.moddev' version '2.0.143'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'unbound_mega_api'
+        }
+    }
+    mods {
+        "unbound_mega_api" { sourceSet(sourceSets.main) }
+    }
+}
+
+processResources {
+    filteringCharset = 'UTF-8'
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}
+
+repositories { mavenCentral() }
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
+}
+
+tasks.named('test') { useJUnitPlatform() }
+
+// Compile and run the contract checks as an external consumer of the actual binary JAR.
+// No test framework, game bootstrap or test fixtures enter the published artifact.
+sourceSets {
+    test {
+        compileClasspath += sourceSets.main.compileClasspath
+        runtimeClasspath += configurations.runtimeClasspath
+    }
+    contractTest {
+        compileClasspath = files(tasks.named('jar')) + sourceSets.main.compileClasspath
+        runtimeClasspath = output + files(tasks.named('jar')) + configurations.runtimeClasspath
+    }
+}
+
+def contractCheck = tasks.register('contractCheck', JavaExec) {
+    group = 'verification'
+    description = 'Check the packaged API and immutable snapshots on a plain JVM.'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+    classpath = sourceSets.contractTest.runtimeClasspath
+    mainClass = 'dev.modmind.unbound_mega_api.ContractCheck'
+    workingDir = layout.buildDirectory.get().asFile
+}
+
+tasks.named('check') { dependsOn contractCheck }
+
+tasks.configureEach {
+    if (name in ['runClient', 'runServer', 'runGameTestServer']) {
+        dependsOn 'processResources', 'classes'
+    }
+}

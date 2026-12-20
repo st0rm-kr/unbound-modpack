@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["GAG","BTB","POP"],"key":{"G":{"item":"unbound:ring_gold"},"A":{"item":"unbound:astral_lamp"},"B":{"item":"unbound:astral_beam"},"T":{"item":"unbound:titanium_ingot"},"P":{"item":"unbound:observatory_plating"},"O":{"item":"unbound:orbital_plate"}},"result":{"id":"unbound_mega:stellar_ray_receiver","count":1}}

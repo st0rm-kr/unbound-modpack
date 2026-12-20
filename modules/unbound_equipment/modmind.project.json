@@ -1,0 +1,13 @@
+{
+  "kind": "mod",
+  "name": "Unbound Equipment",
+  "path": "C:\\Users\\kerne\\Documents\\ModMind Projects\\unbound\\modules\\unbound_equipment",
+  "loader": "neoforge",
+  "minecraftVersion": "1.21.1",
+  "namespace": "unbound_equipment",
+  "createdAt": "2026-12-14T10:25:44.753Z",
+  "loaderVersion": "21.1.268",
+  "javaVersion": 21,
+  "projectVersion": "1.1.3",
+  "toolDataDirectory": ".modmind"
+}

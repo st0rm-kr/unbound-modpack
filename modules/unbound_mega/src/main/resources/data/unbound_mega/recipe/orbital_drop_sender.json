@@ -1,0 +1,1 @@
+{"key":{"C":{"item":"minecraft:dropper"},"R":{"item":"minecraft:redstone"},"B":{"item":"unbound:hull_rib"},"H":{"item":"unbound:rocket_hull"}},"pattern":["HRH","BCB","HRH"],"result":{"id":"unbound_mega:orbital_drop_sender","count":1},"type":"minecraft:crafting_shaped"}

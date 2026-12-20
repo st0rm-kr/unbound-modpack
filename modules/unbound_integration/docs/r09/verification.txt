@@ -1,0 +1,69 @@
+﻿Baseline archive files=25 verified pre-edit main files=19 sha256=7B4795E8A33D1C0218DBE45F4736CC2CDADDC41CA60DD4AD385E527E471F1D8A
+Before manifest entries=167 changed=21
+src/main/java/dev/modmind/unbound_integration/AtlasNetwork.java
+src/main/java/dev/modmind/unbound_integration/ConsoleSession.java
+src/main/java/dev/modmind/unbound_integration/EngineeringAccess.java
+src/main/java/dev/modmind/unbound_integration/EngineeringNetwork.java
+src/main/java/dev/modmind/unbound_integration/EngineeringSession.java
+src/main/java/dev/modmind/unbound_integration/IndustrialConsoles.java
+src/main/java/dev/modmind/unbound_integration/ModMindEntry.java
+src/main/java/dev/modmind/unbound_integration/RefineryNetwork.java
+src/main/java/dev/modmind/unbound_integration/ServerIntegration.java
+src/main/java/dev/modmind/unbound_integration/TerminalNetwork.java
+src/main/java/dev/modmind/unbound_integration/TerminalServer.java
+src/main/java/dev/modmind/unbound_integration/ViewerProgress.java
+src/main/java/dev/modmind/unbound_integration/ViewerProjection.java
+src/main/java/dev/modmind/unbound_integration/client/EngineeringMap.java
+src/main/java/dev/modmind/unbound_integration/client/EngineeringScreen.java
+src/main/java/dev/modmind/unbound_integration/client/StarProjection.java
+src/main/java/dev/modmind/unbound_integration/client/TerminalClient.java
+src/main/java/dev/modmind/unbound_integration/client/TerminalPaint.java
+src/main/java/dev/modmind/unbound_integration/client/TerminalScreen.java
+src/gametest/java/dev/modmind/unbound_integration/ConsoleGameTest.java
+build.gradle
+PASS packaged unbound_integration/journal.json matches original docs/U37-guide.json
+PASS source resources unchanged=23 archived resources matching processResources=23 identical to raw excluding generated languages and metadata=20
+PASS modId=unbound_integration, both optional payloads, public/private consoles, star projection, journal classes present. No R09/R10 probes, GameTest or Mega provider classes.
+JAR build/libs/unbound_integration-0.1.0.jar bytes=761113 sha256=6CD41F40C29A845FDDDEA47DEA42FC024F50F6A09992AF337D2BF4E4C5204B51
+Managed build f3f4cf8d-c880-4748-8a49-6b94642bffbe
+M10 PASS 30791
+R09/R10 PASS 58
+U05 PASS 30
+U06 PASS 63
+U09 PASS 28
+U14 PASS 48
+U16 CLIENT PASS 75
+U16 PASS 84
+U17 PASS 44
+U18 PASS 75
+U20 PASS 117
+U22 PASS 173
+U30 seed PASS 35
+U30 cold PASS 23
+U33C PASS 133
+U33D actions PASS 90
+Navigation PASS 27
+U33D route labels PASS 25
+U33D PASS 81
+U34 PASS 137
+U37 PASS 14
+U36 PASS 80
+BUILD SUCCESSFUL in 23s
+R01-04 PASS 24 / synthetic policy and bridge fixtures, no external Mega
+Managed module GameTest runGameTestServer-1797377505999.log
+[07:32:05] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'defaultBatch:0' (2 tests)...
+[M10] GameTest PASS live status/inspect, forged TRACK/CLAIM and command, no payout
+[M10] GameTest PASS independent journal, no Mega, visible=103
+[07:32:06] [Server thread/INFO] [minecraft/GameTestServer]: All 2 required tests passed :)
+BUILD SUCCESSFUL in 21s
+GameTest preceded one final change in TerminalServer.java (conditional remove after close).
+  public static int open(net.minecraft.server.level.ServerPlayer);
+  public static java.util.UUID physicalSession(net.minecraft.server.level.ServerPlayer);
+PASS final TerminalServer bytecode after ConsoleSession.close uses Map.remove(key, value)
+Final module GameTest after conditional remove: runGameTestServer-1797378243037.log
+All 2 required tests passed. Managed matrix duration 25302 ms. See final-gametest.txt.
+PASS TerminalServer.class matches the shipped JAR, sha256=16AEF9C552BE379005E22CF8FC7BF81E1ED3EDFA3614179999EC57588B89A9E6
+PASS all 65 non-timing lines match docs/r09/native-after.txt
+PASS fresh r01-04/native.txt matches docs/r09/native-progress.txt byte for byte
+PASS fresh u33d/gametest.txt matches docs/r09/physical.txt byte for byte
+PASS fresh u33d/navigation-gametest.txt matches docs/r09/navigation.txt byte for byte

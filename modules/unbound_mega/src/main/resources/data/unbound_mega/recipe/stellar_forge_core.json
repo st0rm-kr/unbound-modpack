@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GLG",
+    "IHI",
+    "PTP"
+  ],
+  "key": {
+    "G": {
+      "item": "unbound:gilded_furnace_bricks"
+    },
+    "L": {
+      "item": "unbound:gilded_furnace_lamp"
+    },
+    "I": {
+      "item": "unbound:iridium_ingot"
+    },
+    "H": {
+      "item": "unbound:orbital_heart"
+    },
+    "P": {
+      "item": "unbound:dark_plating"
+    },
+    "T": {
+      "item": "unbound:titanium_ingot"
+    }
+  },
+  "result": {
+    "id": "unbound_mega:stellar_forge_core",
+    "count": 1
+  }
+}

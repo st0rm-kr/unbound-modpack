@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "unbound_mega:block/quantum_elevator"
+    }
+  }
+}

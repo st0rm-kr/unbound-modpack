@@ -1,0 +1,5 @@
+{
+  "message.handson_furniture.no_power": "未通电：请使用电力扳手将其连接到发电机",
+  "message.handson_furniture.nothing_to_heat": "里面没有可用微波炉加热的物品",
+  "message.handson_furniture.no_fuel": "缺少燃料：请在烤架上放入煤炭或其他燃料"
+}

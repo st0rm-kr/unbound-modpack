@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " S ",
+    "ACA",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "unbound_equipment:singularity_crystal"
+    },
+    "A": {
+      "item": "unbound_equipment:stellar_alloy"
+    },
+    "C": {
+      "item": "unbound_equipment:stellar_core_matter"
+    }
+  },
+  "result": {
+    "id": "unbound_equipment:unbound_alloy",
+    "count": 3
+  }
+}

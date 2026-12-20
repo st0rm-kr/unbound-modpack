@@ -1,0 +1,158 @@
+import java.security.MessageDigest
+
+plugins {
+    id 'java-library'
+    id 'maven-publish'
+    id 'net.neoforged.moddev' version '2.0.143'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+// The pack owns both dependencies. Do not launch a sibling build or bundle either mod.
+def megaApi = file('../unbound_mega_api/build/libs/unbound_mega_api-0.1.0.jar')
+def unbound = file('../../mods/unbound-neoforge-1.21.1-0.18.2.jar')
+def apiDir = layout.buildDirectory.dir('compile-only/unbound-0.18.2')
+def preparePublicApi = tasks.register('prepareUnboundPublicApi') {
+    inputs.file(unbound)
+    outputs.dir(apiDir)
+    doLast {
+        def digest = MessageDigest.getInstance('SHA-256')
+        unbound.withInputStream { input ->
+            byte[] buf = new byte[65536]
+            for (int n; (n = input.read(buf)) != -1;) digest.update(buf, 0, n)
+        }
+        if (digest.digest().encodeHex().toString() != '3275c013635a52e5797f7e71ca94f5f3715a6d0f5541dfae7ce63d28a2b2f117')
+            throw new GradleException('Unbound differs from the 0.18.2 pack lock')
+        // NeoForge resolves the nested mod at runtime. javac needs the API and UI bridge.
+        new java.util.zip.ZipFile(unbound).withCloseable { outer ->
+            def pack = outer.getEntry('META-INF/jarjar/unbound_pack.jar')
+            new java.util.zip.ZipInputStream(outer.getInputStream(pack)).withCloseable { nested ->
+                for (def entry; (entry = nested.nextEntry) != null;) {
+                    if (entry.name ==~ /me\/moltea\/unbound\/(?:api|space|client\/(?:gui|passage|observe|space)|mc|compat\/viewer)\/[a-zA-Z0-9_\$\/]+\.class/) {
+                        def target = apiDir.get().file(entry.name).asFile
+                        target.parentFile.mkdirs()
+                        target.withOutputStream { out -> nested.transferTo(out) }
+                    }
+                }
+            }
+        }
+    }
+}
+
+def optionalIntegrations = layout.projectDirectory.dir('../../mods').asFileTree.matching {
+    include 'appliedenergistics2-*.jar', 'create-1.21.1-*.jar'
+}
+
+def createLibraries = tasks.register('prepareCreateCompileLibraries', Sync) {
+    from({ optionalIntegrations.files.findAll { it.name.startsWith('create-') }.collect { zipTree(it) } })
+    include 'META-INF/jarjar/*.jar'
+    into layout.buildDirectory.dir('compile-only/create-libraries')
+}
+
+dependencies {
+    implementation files(megaApi)
+    compileOnly files(apiDir).builtBy(preparePublicApi)
+
+    def jadeJar = file('../../mods/Jade-1.21.1-NeoForge-15.10.6.jar')
+    compileOnly optionalIntegrations
+    compileOnly files(createLibraries).asFileTree.matching { include '**/*.jar' }
+    if (jadeJar.exists()) compileOnly files(jadeJar)
+    def jeiJar = file('../../mods/jei-1.21.1-neoforge-19.76.1.484.jar')
+    if (jeiJar.exists()) compileOnly files(jeiJar)
+    def dhJar = file('../../mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar')
+    if (dhJar.exists()) compileOnly files(dhJar)
+}
+
+tasks.register('phaseZeroTest', JavaExec) {
+    group = 'verification'
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+    mainClass = 'dev.modmind.unbound_mega.PhaseZeroChecks'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+    doFirst {
+        def selected = optionalIntegrations.files
+        def missing = selected - sourceSets.main.compileClasspath.files
+        if (!missing.empty) throw new GradleException("Missing optional compile inputs: ${missing}")
+        logger.lifecycle("WAVE_5A_COMPILE_ONLY ${selected*.name.sort()}")
+    }
+}
+tasks.register('wave5BTest', JavaExec) {
+    group = 'verification'
+    dependsOn testClasses
+    classpath = (sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath) - optionalIntegrations - files(createLibraries).asFileTree
+    mainClass = 'dev.modmind.unbound_mega.Wave5BChecks'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+}
+
+tasks.named('test') {
+    dependsOn 'wave5BTest'
+    // The offline suite is an executable Java main, independent of a JUnit engine.
+    dependsOn 'phaseZeroTest'
+    failOnNoDiscoveredTests = false
+}
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'unbound_mega'
+        }
+    }
+    mods {
+        "unbound_mega" { sourceSet(sourceSets.main) }
+    }
+}
+
+// ModDev configures the main source set. Reuse its mapped classes for offline checks.
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+
+// Unbound closes gravity registration before the server data-pack reload.
+def definitionsDir = file('src/main/resources/data/unbound_mega/unbound_mega/megastructures')
+def gravityIndex = layout.buildDirectory.file('generated/mega/gravity-index.txt')
+def indexGravity = tasks.register('indexOrbitalGravity') {
+    inputs.dir(definitionsDir)
+    outputs.file(gravityIndex)
+    doLast {
+        def output = gravityIndex.get().asFile
+        output.parentFile.mkdirs()
+        def names = fileTree(definitionsDir).matching { include '**/*.json' }.files.collect {
+            definitionsDir.toPath().relativize(it.toPath()).toString().replace(File.separator, '/').dropRight(5)
+        }
+        output.setText(names.sort().join('\n') + '\n', 'UTF-8')
+    }
+}
+
+processResources {
+    dependsOn indexGravity
+    from(gravityIndex) { into 'data/unbound_mega' }
+    filteringCharset = 'UTF-8'
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}
+
+tasks.configureEach {
+    if (name in ['runClient', 'runServer', 'runGameTestServer']) {
+        dependsOn 'processResources', 'classes'
+    }
+}

@@ -1,0 +1,15 @@
+{
+  "enchantment.bulletarmorenchant.bullet_protection": "防弹保护",
+  "item.bulletarmorenchant.kavler_vest": "凯夫拉防弹背心（防弹 8 级）",
+  "item.bulletarmorenchant.kavler_vest_bp10": "凯夫拉防弹背心（防弹 12 级）",
+  "item.bulletarmorenchant.kavler_vest_bp12": "凯夫拉防弹背心（防弹 14 级）",
+  "item.bulletarmorenchant.kavler_vest_bp14": "凯夫拉防弹背心（防弹 16 级）",
+  "item.bulletarmorenchant.kavler_vest_bp16": "凯夫拉防弹背心（防弹 18 级）",
+  "item.bulletarmorenchant.kavler_vest_bp18": "凯夫拉防弹背心（防弹 20 级）",
+  "item.bulletarmorenchant.kavler_vest_bp20": "凯夫拉防弹背心（防弹 24 级）",
+  "itemGroup.bulletarmorenchant": "防弹护甲附魔",
+  "tooltip.bulletarmorenchant.built_in_bullet_proof": "内置防弹等级 %s",
+  "tooltip.bulletarmorenchant.built_in_bullet_proof_inactive": "防弹效果未激活",
+  "tooltip.bulletarmorenchant.repair_material": "修复材料：%s",
+  "tooltip.bulletarmorenchant.upgrade_material": "升级材料：%s"
+}

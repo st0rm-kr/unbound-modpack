@@ -1,0 +1,6 @@
+[client]
+	#Allowed Values: GRAY_CAT_WORKSHOP, GLASS_DARK
+	shopUiTheme = "GLASS_DARK"
+	# Default: 1.0
+	# Range: 0.5 ~ 1.5
+	shopContentScale = 1.0

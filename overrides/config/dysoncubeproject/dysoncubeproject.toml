@@ -1,0 +1,12 @@
+[Config]
+    # 每个戴森立方最多容纳五千万片太阳帆。
+    MAX_SOLAR_PANELS = 50000000
+    # 一根结构梁支撑一批手工帆。
+    BEAM_TO_SOLAR_PANEL_RATIO = 6
+    POWER_PER_SAIL = 20
+    SHOW_AT_MAX_PROGRESS = false
+    RAY_RECEIVER_EXTRACT_POWER = 50000000
+    RAY_RECEIVER_POWER_BUFFER = 100000000
+    RAIL_EJECTOR_POWER_BUFFER = 400000
+    # 发射可不接电，供电时每件耗能维持 40。
+    RAIL_EJECTOR_CONSUME = 40

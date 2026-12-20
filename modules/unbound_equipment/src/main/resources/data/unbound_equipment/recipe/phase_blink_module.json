@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SPS",
+    "ECE",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "item": "unbound_equipment:stellar_alloy"
+    },
+    "P": {
+      "item": "minecraft:ender_pearl"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "C": {
+      "item": "unbound_equipment:coronal_crystal"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "unbound_equipment:phase_blink_module",
+    "count": 1
+  }
+}
