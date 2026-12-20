@@ -193,8 +193,8 @@
 - **陆空载具与居家**：`Automobility`（自由拼装汽车）、`Immersive Aircraft` + `Man of Many Planes`、`Prefab`（一键盖房）、`Building Gadgets 2`、`FramedBlocks`、`Refurbished Furniture`、`Supplementaries`、`Exposure`（胶片相机）、`Hands-On` 沉浸交互全家桶、`Waystones`
 
 ### 🎨 顶级画质、超远视距与体验优化
-- **渲染与优化**：`Sodium` + `Iris` + `Voxy`（Roxy 1.21.1 社区版超远视距）+ `Voxy World Gen V2`、`MetalUpscaler`（NVIDIA DLSS / 帧生成）、`Lithium`、`C2ME`、`ModernFix`、`FerriteCore`、`EntityCulling`、`ImmediatelyFast`、`Noisium`
-- **沉浸视听**：`Physics Mod Pro`（已关闭烦人的方块碎屑，保留海浪/雪地/烟雾/布料物理）、`Sound Physics Remastered`、`AmbientSounds`、`Presence Footsteps`、`Subtle Effects`、`Particle Rain`、`Falling Leaves`、`Wakes`、`Visuality`、`3D Skin Layers`、`NotEnoughAnimations`、`Modern UI`
+- **渲染与优化**：`Sodium` + `Iris` + `Voxy`（Roxy 1.21.1 社区版超远视距）+ `Voxy World Gen V2`、`MetalUpscaler`（NVIDIA DLSS / AMD 自动回退 FSR）、`Lithium`、`C2ME`、`ModernFix`、`FerriteCore`、`EntityCulling`、`ImmediatelyFast`、`Noisium`
+- **沉浸视听**：`Physics Mod Pro`（默认轻量配置：关闭方块碎屑与高负载海浪/体积烟/火焰 VFX，保留物品/披风/旗帜/藤蔓/雪地脚印物理，高配玩家可在物理选项按需开启）、`Sound Physics Remastered`、`AmbientSounds`、`Presence Footsteps`、`Subtle Effects`、`Particle Rain`、`Falling Leaves`、`Wakes`、`Visuality`、`3D Skin Layers`、`NotEnoughAnimations`、`Modern UI`
 
 ---
 
@@ -204,11 +204,12 @@
 
 | 档位 | 推荐内存分配 | 建议显卡 | 体验说明 |
 |---|---|---|---|
-| **最低要求** | **8 GB**（`-Xmx8G`） | RTX 2060 / RX 6600 及以上 | 关闭或中低光影，流畅体验全套科技与巨构 |
-| **推荐配置** | **10 GB ~ 12 GB** | RTX 3070 / 4070 / 5070 Ti 及以上 | 畅开 **四大顶配 Voxy 光影 + DLSS 帧生成 + 超远视距** |
+| **入门流畅（默认配置）** | **8 GB**（`-Xmx8G`） | GTX 1660 / RTX 2060 / RX 6600 及以上 | 默认关闭光影、10 区块实渲染 + Voxy 轻量远景，进服即享流畅体验 |
+| **高配极致画质** | **10 GB ~ 12 GB** | RTX 3070 / 4070 / 5070 Ti / RX 7800 XT 及以上 | 在设置中开启 **四大顶配 Voxy 光影 + DLSS/FSR + Pro 物理特效** |
 
 > [!TIP]
 > 必须使用 **Java 21**（64 位）运行。整合包已针对大内存与多线程区块加载做过深度调优，请勿分配低于 6 GB 内存。
+> **AMD 显卡兼容说明**：已默认将机械动力 `Flywheel` 后端设为 `flywheel:instancing`（彻底避免 A 卡与 Roxy 远景渲染冲突），`MetalUpscaler` 在 A 卡上自动回退为 **AMD FSR**；若 Linux 玩家或老款 A 卡出现远景 LOD 闪烁，可在系统/启动器环境变量添加 `AMD_DEBUG=nohyperz`。
 
 ### 安装步骤（`.mrpack`）
 
@@ -219,9 +220,9 @@
 
 ### 内置四大顶级光影切换指南
 
-整合包已预装并独家适配了 **4 款支持 Voxy 超远视距与太空维度深空渲染的顶级光影**（默认开启第一款，已解除 `K` 键冲突避免误触星舰上下船）：
+整合包已预装并独家适配了 **4 款支持 Voxy 超远视距与太空维度深空渲染的顶级光影**（为照顾中端机默认关闭光影，高配玩家可在视频设置中一键开启；已解除 `K` 键冲突避免误触星舰上下船）：
 
-1. **`ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7`**（默认 · 综合画质与兼容性之王）
+1. **`ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7`**（已预置平衡画质档 · 综合画质与兼容性之王，高配可在光影选项调至 High/Ultra）
 2. **`photon_v1.4.zip`**（电影级真实体积云与通透大气散射）
 3. **`Bliss-Shader-Unstable-Voxy.zip`**（极致写实光影与 Voxy 远景融合）
 4. **`Solas Shader V3.9.zip`**（绚丽星河夜空与梦幻极光，极度契合星际主题）
@@ -240,7 +241,7 @@ unbound/
 ├── CHANGELOG.md                   # 版本更新日志
 ├── modmind.project.json           # 项目元信息
 ├── modmind.pack.json              # 整合包清单与自研模块注册
-├── modmind.modpack.lock.json      # 244 个 Mod 的精确哈希锁文件
+├── modmind.modpack.lock.json      # 245 个 Mod 的精确哈希锁文件
 ├── modules/                       # 4 个自研 NeoForge 1.21.1 模组完整源码
 │   ├── unbound_mega_api/          #   巨构公共 API 与跨模块协议
 │   ├── unbound_mega/              #   六大垂直巨构、环世界、量子电梯、轨道物流与天空渲染

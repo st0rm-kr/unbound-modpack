@@ -21,10 +21,12 @@
   - 装备与战斗大成：神化 + 通量神化 + 寂静装备 + 机素防护 + 百兵谱 + 灾变武器 + **永恒之门（Gateways to Eternity）** + **TaCZ 三大军械枪包**（Applied / Cyber / Create Armorer）+ 卓越战备 + 模块化傀儡。
   - 陆空载具与世界大修：Automobility、Immersive Aircraft + Man of Many Planes、Tectonic + Terralith + Incendium + Nullscape + When Dungeons Arise + Seven Seas + Lootr。
 
-### 🎨 画质与渲染升级
-- 迁移至 **Voxy（Roxy 1.21.1 社区版）** 超远视距 + **NVIDIA DLSS / 帧生成（MetalUpscaler）**。
+### 🎨 画质、中端机流畅默认档与 AMD 兼容升级
+- 迁移至 **Voxy（Roxy 1.21.1 社区版）** 超远视距 + **MetalUpscaler**（NVIDIA DLSS / AMD 自动回退 FSR，默认 `NATIVE_AA`）。
+- **默认画质调优为大众流畅档（防止中端机进服卡顿）**：默认关闭光影（`enableShaders=false`）、实渲染视距 10 区块 + 模拟距离 8 区块 + Voxy 远景 16 sections / 后台生成半径 20；`ComplementaryUnbound` 预设调整为平衡中档（高配玩家可在光影选项一键拉满 High/Ultra）。
+- **AMD 显卡专项兼容**：将 `Flywheel` 后端默认切换为 `flywheel:instancing` 彻底解决 A 卡机械动力与 Roxy 的 Indirect 渲染冲突，并预静默 Windows 下无意义的 `amd-hyperz` 启动弹窗。
 - 精简并深度适配 **4 款顶配光影**（`ComplementaryUnbound + EuphoriaPatches`、`Photon v1.4`、`Bliss Voxy`、`Solas V3.9`），实现太空巨构维度开启光影同时保留 Unbound 深空银河效果，零残影、零穿模。
-- 优化 **Physics Mod Pro** 默认配置：关闭方块破坏留一地碎屑的烦人物理并恢复原版清爽粒子，保留海浪、雪地脚印、体积烟雾、火焰特效与布料物理。
+- 优化 **Physics Mod Pro** 默认配置：关闭方块破坏碎屑以及高 GPU 负载的海浪、体积烟雾与火焰 VFX，保留轻量的物品/披风/旗帜/藤蔓/雪地脚印物理，高配玩家可在设置中随时开启。
 
 ### 🛠️ 关键缺陷修复
 - 修复 **无垠日志** 5 个旧失效任务 ID，并补齐全包所有玩法 Mod 的任务指引（升级至 v15，227 节点，0 无效 ID）。

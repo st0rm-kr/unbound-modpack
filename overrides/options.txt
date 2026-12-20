@@ -1,5 +1,12 @@
 version:3955
 lang:zh_cn
+renderDistance:10
+simulationDistance:8
+entityDistanceScaling:0.75
+particles:1
+maxFps:120
+enableVsync:false
+mipmapLevels:4
 resourcePacks:["mod/crittersandcompanions:resourcepacks/friendlyart","vanilla","mod_resources","moonlight:merged_pack","mod/culturaldelights:resourcepacks/supplementaries","continuity:default","continuity:glass_pane_culling_fix","file/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip","file/SPBR_Legacy-261218.zip","file/Create_Ultra_2.8.zip","file/FreshAnimations_v1.11.2_1.20+.zip","high_contrast","file/Enhanced_Boss_Bars_1.6.zip","file/Unique_Dark_2.10.1.zip","file/Icons_v1.14.zip","naturalist:custom_spawn_eggs"]
 incompatibleResourcePacks:[]
 key_ftbultimine.change_shape.next:key.keyboard.right.bracket

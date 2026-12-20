@@ -81,7 +81,7 @@ dlss_frame_generation_factor = 2
 	#  ULTRA_PERFORMANCE  33%
 	#  CUSTOM            - use 'custom_scale' below
 	#Allowed Values: NATIVE_AA, ULTRA_QUALITY, QUALITY, BALANCED, PERFORMANCE, ULTRA_PERFORMANCE, CUSTOM
-	preset = "CUSTOM"
+	preset = "NATIVE_AA"
 	#Fraction of native resolution used when preset = CUSTOM.
 	#Below about 0.6 the image starts to visibly break up on thin geometry
 	#such as fences and leaves.
