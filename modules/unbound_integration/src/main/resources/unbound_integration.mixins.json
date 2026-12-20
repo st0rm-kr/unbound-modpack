@@ -15,6 +15,6 @@
     "JournalSearchMixin", "JournalResultMixin", "JournalScreenMixin", "JournalMemoryMixin",
     "SecuritySeaBoatRendererMixin", "LrtacticalIdleAnimationMixin", "MetalUpscalerStencilCompatMixin",
     "IrisPipelineVoxyCompatMixin", "DiegesisBookSearchMixin", "HandsOnVanillaBookSearchMixin",
-    "HandsOnDelightBookSearchMixin"],
+    "HandsOnDelightBookSearchMixin", "HandsOnJeiBookmarkLayoutMixin"],
   "injectors": {"defaultRequire": 1}
 }

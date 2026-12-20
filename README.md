@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.1.1-blueviolet?style=for-the-badge" alt="Version 0.1.1" />
+  <img src="https://img.shields.io/badge/Version-0.1.2-blueviolet?style=for-the-badge" alt="Version 0.1.2" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -37,7 +37,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.1.1`**，整合包仍在持续打磨与内容扩展中！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.1.2`**，整合包仍在持续打磨与内容扩展中！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
@@ -213,7 +213,7 @@
 
 ### 安装步骤（`.mrpack`）
 
-1. 前往本仓库的 **Releases** 页面下载最新 **`0.1.1`** 的 `unbound.mrpack` 整合包文件；
+1. 前往本仓库的 **Releases** 页面下载最新 **`0.1.2`** 的 `unbound.mrpack` 整合包文件；
 2. 打开支持 Modrinth `.mrpack` 格式的启动器（推荐 **PCL2**、**HMCL**、**Modrinth App** 或 **Prism Launcher**）；
 3. 直接将 `unbound.mrpack` 拖入启动器窗口，等待自动安装依赖并补全资源；
 4. 在启动器设置中将游戏内存调整为 **8 GB ~ 12 GB**，选择 **Java 21**，点击启动即可！
