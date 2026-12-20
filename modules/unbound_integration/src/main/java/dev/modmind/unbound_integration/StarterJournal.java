@@ -10,18 +10,39 @@ import net.minecraft.world.item.ItemStack;
 
 final class StarterJournal {
     private static final String GRANTED = PackJournal.PREFIX + "starter_journal_granted";
+    private static final String BACKPACK_GRANTED = PackJournal.PREFIX + "starter_backpack_granted";
+    private static final ResourceLocation STARTER_BACKPACK = ResourceLocation.parse("sophisticatedbackpacks:backpack");
 
     static void grant(ServerPlayer player) {
         var inventory = player.getInventory();
         var journal = BuiltInRegistries.ITEM.get(ResourceLocation.parse(PackJournal.ITEM));
-        if (!claim(player.getPersistentData(), () -> {
+        if (claim(player.getPersistentData(), () -> {
             for (int slot = 0; slot < inventory.getContainerSize(); slot++) {
                 if (inventory.getItem(slot).is(journal)) return true;
             }
             return false;
-        })) return;
+        })) {
+            var stack = new ItemStack(journal, 1);
+            if (!inventory.add(stack)) player.drop(stack, false);
+        }
 
-        var stack = new ItemStack(journal, 1);
+        grantStarterBackpack(player);
+    }
+
+    private static void grantStarterBackpack(ServerPlayer player) {
+        if (!BuiltInRegistries.ITEM.containsKey(STARTER_BACKPACK)) return;
+        var root = player.getPersistentData();
+        var persisted = root.getCompound(Player.PERSISTED_NBT_TAG);
+        if (persisted.getBoolean(BACKPACK_GRANTED)) return;
+        persisted.putBoolean(BACKPACK_GRANTED, true);
+        root.put(Player.PERSISTED_NBT_TAG, persisted);
+
+        var backpack = BuiltInRegistries.ITEM.get(STARTER_BACKPACK);
+        var inventory = player.getInventory();
+        for (int slot = 0; slot < inventory.getContainerSize(); slot++) {
+            if (inventory.getItem(slot).is(backpack)) return;
+        }
+        var stack = new ItemStack(backpack, 1);
         if (!inventory.add(stack)) player.drop(stack, false);
     }
 
