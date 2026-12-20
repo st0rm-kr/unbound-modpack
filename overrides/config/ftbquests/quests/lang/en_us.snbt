@@ -43,14 +43,17 @@
 		"• &eK 键说明&r：Iris 光影切换热键已清空，避免与 Unbound 飞船上下船快捷键（K）冲突！"
 	]
 	task.4010030100000000.title: "阅读并了解"
-	quest.3010040000000000.title: "联机小队、圈地与区块常载"
-	quest.3010040000000000.quest_subtitle: "FTB Teams + FTB Chunks 联机无忧"
+	quest.3010040000000000.title: "联机小队、圈地与实用指令（/back /home /tpa）"
+	quest.3010040000000000.quest_subtitle: "FTB Teams + Chunks + Essentials 联机无忧"
 	quest.3010040000000000.quest_desc: [
-		"多人联机或单人挂机自动化，第一步建议用好 FTB 套件："
+		"多人联机或单人自动化，第一步用好 FTB 全家桶与内置指令："
 		""
-		"• &eFTB Teams（背包左上角）&r：创建或加入联机小队，共享圈地权限与队伍协作。"
-		"• &eFTB Chunks 圈地&r：在背包左上角点开区块地图，&a左键点击&r圈地防爆防熊（含苦力怕防炸）。"
-		"• &e区块强制加载（Chunk Load）&r：&aShift + 左键&r已认领的区块，即可让机械动力产线、AE2 终端、刷怪农场在你离开或跨维度时依然持续运转！"
+		"• &e常用传送指令（FTB Essentials）&r："
+		"  - &a/back&r：秒回上一次死亡或传送前的位置（冷却 5 秒）"
+		"  - &a/sethome <名称>&r / &a/home <名称>&r：每人最多可设 &e5 个家&r（冷却 3 秒）"
+		"  - &a/tpa <玩家>&r / &a/tpahere <玩家>&r / &a/tpaccept&r：联机队友互传"
+		"  - &a/spawn&r（回出生点）、&a/warp&r（公共地标）、&a/rtp&r（随机传送探图，冷却 60 秒）"
+		"• &eFTB Teams \\& Chunks（背包左上角）&r：建队协作、&a左键&r圈地防爆、&aShift+左键&r强制加载区块让产线离线/跨维照常运转！"
 	]
 	task.4010040100000000.title: "阅读并了解"
 	quest.3010050000000000.title: "画质调节、四大光影与 AMD/中端机适配"

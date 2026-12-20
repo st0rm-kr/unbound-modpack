@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-245-ff69b4?style=for-the-badge" alt="245 Mods" />
+  <img src="https://img.shields.io/badge/Mods-246-ff69b4?style=for-the-badge" alt="246 Mods" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-4-ff7f50?style=for-the-badge" alt="4 Self-Authored Mods" />
 </p>
@@ -169,7 +169,7 @@
 
 ## 🧩 核心模组生态
 
-> 全包共精选 **245 个 Mod**（含 4 个自研模组），完整版本锁定清单见 [`modmind.modpack.lock.json`](modmind.modpack.lock.json)。
+> 全包共精选 **246 个 Mod**（含 4 个自研模组），完整版本锁定清单见 [`modmind.modpack.lock.json`](modmind.modpack.lock.json)。
 
 ### 🚀 星际航天与自研模组
 - **Unbound** — 观星测绘、火箭登月、星舰船坞、太阳系与跨星系深空航行
@@ -241,7 +241,7 @@ unbound/
 ├── CHANGELOG.md                   # 版本更新日志
 ├── modmind.project.json           # 项目元信息
 ├── modmind.pack.json              # 整合包清单与自研模块注册
-├── modmind.modpack.lock.json      # 245 个 Mod 的精确哈希锁文件
+├── modmind.modpack.lock.json      # 246 个 Mod 的精确哈希锁文件
 ├── modules/                       # 4 个自研 NeoForge 1.21.1 模组完整源码
 │   ├── unbound_mega_api/          #   巨构公共 API 与跨模块协议
 │   ├── unbound_mega/              #   六大垂直巨构、环世界、量子电梯、轨道物流与天空渲染

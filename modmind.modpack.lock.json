@@ -6129,6 +6129,36 @@
                      "aliases":  [
 
                                  ]
+                 },
+                 {
+                     "provider":  "curseforge",
+                     "projectId":  "410811",
+                     "versionId":  "8442866",
+                     "versionName":  "[NEOFORGE][1.21.1] FTB Essentials 2101.1.10",
+                     "fileName":  "ftb-essentials-neoforge-2101.1.10.jar",
+                     "sha256":  "a61de1b883ec9d6d652276f453e8e60b18bd315fef8c62f21d6545260d526587",
+                     "size":  217288,
+                     "side":  "both",
+                     "sources":  [
+                                     "https://edge.forgecdn.net/files/8442/866/ftb-essentials-neoforge-2101.1.10.jar"
+                                 ],
+                     "installedAt":  "2026-12-20T14:53:32.791Z",
+                     "dependencies":  [
+                                          {
+                                              "provider":  "curseforge",
+                                              "projectId":  "404465",
+                                              "kind":  "required"
+                                          },
+                                          {
+                                              "provider":  "curseforge",
+                                              "projectId":  "419699",
+                                              "kind":  "required"
+                                          }
+                                      ],
+                     "publishedAt":  "2026-07-16T08:24:21.593Z",
+                     "aliases":  [
+
+                                 ]
                  }
              ]
 }

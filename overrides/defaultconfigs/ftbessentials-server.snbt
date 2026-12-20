@@ -1,0 +1,45 @@
+{
+	teleportation: {
+		back: {
+			cooldown: 5
+			enabled: true
+			max: 15
+			only_on_death: false
+			warmup: 0
+		}
+		home: {
+			cooldown: 3
+			enabled: true
+			max: 5
+			warmup: 0
+		}
+		playerspawn: {
+			cooldown: 3
+			enabled: true
+			warmup: 0
+		}
+		rtp: {
+			cooldown: 60
+			enabled: true
+			max_distance: 25000
+			max_tries: 100
+			min_distance: 500
+			warmup: 0
+		}
+		spawn: {
+			cooldown: 3
+			enabled: true
+			warmup: 0
+		}
+		tpa: {
+			cooldown: 3
+			enabled: true
+			warmup: 0
+		}
+		warp: {
+			cooldown: 3
+			enabled: true
+			warmup: 0
+		}
+	}
+}
