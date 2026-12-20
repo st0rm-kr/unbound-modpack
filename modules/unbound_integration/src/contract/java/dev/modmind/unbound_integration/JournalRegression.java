@@ -55,7 +55,7 @@ public final class JournalRegression {
     public static void main(String[] args) throws Exception {
         starterJournal();
         GuideBook book = PackJournal.catalog();
-        require(book.chapters().size()==22 && book.nodes().size()==226, "catalog size");
+        require(book.chapters().size()==22 && book.nodes().size()==227, "catalog size");
         frontier();
         var completed=new HashSet<String>();
         var trade=Set.of("prologue.market","harvest.ship","harvest.order");
@@ -117,7 +117,7 @@ public final class JournalRegression {
         person.tracked="gears.iron";
         var saved=GuideData.load(data.save(new CompoundTag(),null),null);
         var view=new GuideProgress(saved,actor).evaluate(book,token);
-        require(view.nodes().size()==226 && view.nodes().stream().allMatch(Progress::achieved),"unreachable nodes");
+        require(view.nodes().size()==227 && view.nodes().stream().allMatch(Progress::achieved),"unreachable nodes");
         require(chapters(view,false).size()==22,"completed chapters");
         require(view.find(PackJournal.WELCOME).claimed() && view.tracked().equals("gears.iron"),"persistence");
         require(!new GuideProgress(saved,UUID.randomUUID()).evaluate(book,token).find("gears.iron").achieved(),"personal");
@@ -134,6 +134,6 @@ public final class JournalRegression {
                 .matches(decoded),"stale claim");
         var report=Path.of(args[0]);
         Files.createDirectories(report.getParent());
-        Files.writeString(report,"PASS starter journal first login, relog, respawn, existing owner, frontier registration, optional items, progressive/all/tracked chapters, scroll bounds, shipping stats, legacy payout migration, zero dangling prerequisites, 22 chapters, 226 reachable nodes, hidden goals, personal progress, claim once, NBT reload, tracking, "+parts.size()+" packet parts round trip, stale claim rejected\n");
+        Files.writeString(report,"PASS starter journal first login, relog, respawn, existing owner, frontier registration, optional items, progressive/all/tracked chapters, scroll bounds, shipping stats, legacy payout migration, zero dangling prerequisites, 22 chapters, 227 reachable nodes, hidden goals, personal progress, claim once, NBT reload, tracking, "+parts.size()+" packet parts round trip, stale claim rejected\n");
     }
 }

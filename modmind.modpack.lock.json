@@ -2,7 +2,7 @@
   "version": 1,
   "minecraftVersion": "1.21.1",
   "loader": "neoforge",
-  "generatedAt": "2026-12-20T11:12:50.229Z",
+  "generatedAt": "2026-12-20T12:56:58.285Z",
   "mods": [
     {
       "provider": "modrinth",
@@ -5107,6 +5107,54 @@
       ],
       "installedAt": "2026-12-13T14:53:53.421Z",
       "publishedAt": "2026-11-15T11:16:19.133Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "378609",
+      "versionId": "8769956",
+      "versionName": "[NeoForge] Tom's Storage 1.21-2.4.2",
+      "fileName": "toms_storage-1.21-2.4.2.jar",
+      "sha256": "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d",
+      "size": 856803,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/8769/956/toms_storage-1.21-2.4.2.jar"
+      ],
+      "installedAt": "2026-12-20T12:56:58.274Z",
+      "dependencies": [
+        {
+          "provider": "curseforge",
+          "projectId": "310111",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "580555",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "388800",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "619320",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "309927",
+          "kind": "optional"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "238222",
+          "kind": "optional"
+        }
+      ],
+      "publishedAt": "2026-08-30T14:31:33.467Z",
       "aliases": []
     },
     {

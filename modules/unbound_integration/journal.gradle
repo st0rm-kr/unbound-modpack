@@ -22,7 +22,7 @@ def journalResources = { task, File catalog ->
         assert Arrays.equals(source.bytes, catalog.bytes) : 'Journal and U37 guide must match'
         def guide = new groovy.json.JsonSlurper().parse(catalog, 'UTF-8')
         assert guide.chapters && guide.nodes
-        assert guide.chapters.size() == 22 && guide.nodes.size() == 226
+        assert guide.chapters.size() == 22 && guide.nodes.size() == 227
         ['zh_cn','en_us'].each { locale ->
             def path = "assets/unbound_integration/lang/${locale}.json"
             def lang = new groovy.json.JsonSlurper().parse(file("src/main/resources/${path}"), 'UTF-8')

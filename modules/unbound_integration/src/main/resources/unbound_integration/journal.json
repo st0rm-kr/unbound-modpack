@@ -1,5 +1,5 @@
 {
-    "version":  14,
+    "version":  15,
     "chapters":  [
                      {
                          "id":  "prologue",
@@ -9612,6 +9612,60 @@
                                     {
                                         "type":  "jei",
                                         "id":  "create_biotech:creeper_blast_chamber"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "home.toms_storage",
+                      "chapter":  "home",
+                      "title":  "休闲轻量仓储：汤姆的简易存储（Tom\u0027s Simple Storage）",
+                      "description":  "无需通电、不占频道、不用烧硬盘的前期与休闲党终极仓储！把「存储连接器」贴到精妙存储控制器或功能性存储抽屉控制器上，再装上「合成终端」，立刻获得全屋统一检索（支持拼音首字母）与 JEI 一键合成，奖励直接送你随身「无线终端」。小贴士：大宗原料建议进抽屉墙，避免塞入几百件复杂 NBT 装备拖慢开启速度；后期需要全自动下单与跨星取物时再自然升级到 AE2！",
+                      "icon":  "toms_storage:crafting_terminal",
+                      "x":  420,
+                      "y":  -96,
+                      "scope":  "personal",
+                      "category":  "side",
+                      "milestone":  false,
+                      "hidden":  false,
+                      "reveal":  [
+
+                                 ],
+                      "requires":  [
+                                       "home.drawers"
+                                   ],
+                      "mode":  "all",
+                      "goals":  [
+                                    {
+                                        "type":  "item",
+                                        "id":  "toms_storage:inventory_connector",
+                                        "count":  1
+                                    },
+                                    {
+                                        "type":  "item",
+                                        "id":  "toms_storage:crafting_terminal",
+                                        "count":  1
+                                    }
+                                ],
+                      "rewards":  [
+                                      {
+                                          "type":  "item",
+                                          "id":  "toms_storage:wireless_terminal",
+                                          "amount":  1
+                                      },
+                                      {
+                                          "type":  "item",
+                                          "id":  "toms_storage:trim",
+                                          "amount":  4
+                                      }
+                                  ],
+                      "links":  [
+                                    {
+                                        "type":  "jei",
+                                        "id":  "toms_storage:inventory_connector"
+                                    },
+                                    {
+                                        "type":  "jei",
+                                        "id":  "toms_storage:crafting_terminal"
                                     }
                                 ]
                   }

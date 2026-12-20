@@ -15,8 +15,8 @@
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-243-ff69b4?style=for-the-badge" alt="243 Mods" />
-  <img src="https://img.shields.io/badge/Quests-226%20Nodes-00bfff?style=for-the-badge" alt="226 Quest Nodes" />
+  <img src="https://img.shields.io/badge/Mods-244-ff69b4?style=for-the-badge" alt="244 Mods" />
+  <img src="https://img.shields.io/badge/Quests-227%20Nodes-00bfff?style=for-the-badge" alt="227 Quest Nodes" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-4-ff7f50?style=for-the-badge" alt="4 Self-Authored Mods" />
 </p>
 
@@ -76,7 +76,7 @@
 2. **六座独一无二的硬科幻多层巨构** — 告别千篇一律的方块盒子！每座巨构（近地双环星港、戴森聚能塔、虫洞裂隙锚塔、恒星奇点熔炉、地幔穿刺钻井、轨道采集港）均拥有专属垂直分区（指挥区、生活区、观景区、能源/钻探核心、开放式星舰停机坪），支持全服联机协同共建。
 3. **宜居环世界维度 & 星舰自由起降** — 原创无刷怪干扰的超级宜居环世界维度，完整接入 Unbound 航天体系：驾驶星舰冲出天穹即可直入太阳系，在深空中回望环绕恒星的宏伟巨环，随时自由泊回。
 4. **自研量子磁悬浮电梯** — 专为多层空间站与垂直基地打造：垂直对齐自动组网（±128 格），站立按空格/潜行丝滑升降，右键弹出极简数字楼层盘一键直达，附带平滑升降动画与专属光效 HUD。
-5. **星图式「无垠日志」全包引导（22 章节 · 226 节点）** — 自研星盘任务系统，覆盖全包 243 个模组的主线、支线、彩蛋与全服巨构进度追踪，内置 JEI 配方直达与拼音首字母搜索。
+5. **星图式「无垠日志」全包引导（22 章节 · 227 节点）** — 自研星盘任务系统，覆盖全包 244 个模组的主线、支线、彩蛋与全服巨构进度追踪，内置 JEI 配方直达与拼音首字母搜索。
 6. **极致画质管线（Voxy 超远视距 + 四大深空适配光影 + DLSS）** — 独家打通 **Iris 光影 + Voxy 超远 LOD 视距 + Unbound 深空宇宙天空 + NVIDIA DLSS / 帧生成** 协同渲染，在太空站也能开光影欣赏璀璨银河与戴森球，无残影无穿模。
 7. **完整科技 × 战斗 × 生活闭环** — 机械动力 6.0 全家桶（含生物科技、蒸汽铁轨、工厂物流、附魔工业）、AE2 + ExtendedAE + Powah + Flux Networks、神化 + 寂静装备 + 46 格超大饰品墙、TaCZ + 三大科幻/蒸汽/赛博枪包、永恒之门波次挑战、末世劫/莫兹/毁灭巨兽全套 Boss 与十余款美食乐事拓展。
 
@@ -150,7 +150,7 @@
     </td>
     <td align="center" width="50%">
       <img src="docs/readme/journal_overview.png" alt="无垠日志星盘界面" />
-      <br /><b>📖 无垠日志 v14（22 章节 · 226 节点）</b><br />
+      <br /><b>📖 无垠日志 v15（22 章节 · 227 节点）</b><br />
       <sub>星盘路线 + 全服巨构进度双标签 · 支持 JEI 联动与左上角实时追踪</sub>
     </td>
   </tr>
@@ -161,7 +161,7 @@
 ## 🧭 无垠日志任务系统
 
 进服即赠 **「无垠日志」** 与 **「星辰日志」** 双书：
-- **22 大章节 · 226 个精心编排的任务节点**，涵盖从原木起步到终极战甲的完整游玩周期；
+- **22 大章节 · 227 个精心编排的任务节点**，涵盖从原木起步到终极战甲的完整游玩周期；
 - **内置全服「巨构」进度页**：实时查看六大巨构建造期数、缺料清单、进入方式与全服贡献碑铭前五名；
 - **全包中文体验**：内置 **JECharacters 拼音首字母搜索**、完整中文本地化及自研汉化补丁，按需点击任意节点即可一键跳转 JEI 配方或固定在屏幕左上角追踪。
 
@@ -169,7 +169,7 @@
 
 ## 🧩 核心模组生态
 
-> 全包共精选 **243 个 Mod**（含 4 个自研模组），完整版本锁定清单见 [`modmind.modpack.lock.json`](modmind.modpack.lock.json)。
+> 全包共精选 **244 个 Mod**（含 4 个自研模组），完整版本锁定清单见 [`modmind.modpack.lock.json`](modmind.modpack.lock.json)。
 
 ### 🚀 星际航天与自研模组
 - **Unbound** — 观星测绘、火箭登月、星舰船坞、太阳系与跨星系深空航行
@@ -180,7 +180,7 @@
 
 ### ⚙️ 机械动力与工业科技
 - **机械动力生态**：`Create 6.0`、`Create: Steam 'n' Rails`（蒸汽与铁轨）、`Create: Biotech`（生物科技）、`Create: Enchantment Industry`（附魔工业）、`Create: Dragons Plus`、`Create: Connected`、`Create Factory Logistics`、`Create: Integrated Farming`、`Create Encased`、`Create: Interiors`、`Create Crafts & Additions`、`Create: Cyber Goggles`、`Create Big Cannons`、`Apokinetics`（神化动力学）
-- **数字物流与能源**：`Applied Energistics 2`、`ExtendedAE`、`AE2WTLib`（无线通用终端）、`Powah`、`Flux Networks`、`Functional Storage`、`Sophisticated Backpacks / Storage`、`Pipez`、`Cobblegen Galore`、`Hostile Neural Networks`、`SecurityCraft`
+- **数字物流与能源**：`Applied Energistics 2`、`ExtendedAE`、`AE2WTLib`（无线通用终端）、`Tom's Simple Storage`（汤姆的简易存储 · 休闲零门槛过渡仓储）、`Powah`、`Flux Networks`、`Functional Storage`、`Sophisticated Backpacks / Storage`、`Pipez`、`Cobblegen Galore`、`Hostile Neural Networks`、`SecurityCraft`
 
 ### ⚔️ 装备锻造、现代枪械与 Boss 悬赏
 - **装备与养成**：`Apotheosis`（神化）、`Apothic Enchanting / Spawners / Flux`（通量神化）、`Silent Gear`（寂静装备）、`Simply Swords` + `Simply Cataclysm`、`Protection Pixel`（机素防护动力甲）、`Relics` + `Artifacts` + `RAR-Compat` + `More Curios Slots`（46 格超大饰品墙）、`Modular Golems`、`Better Combat`、`ParCool!`
@@ -240,12 +240,12 @@ unbound/
 ├── CHANGELOG.md                   # 版本更新日志
 ├── modmind.project.json           # 项目元信息
 ├── modmind.pack.json              # 整合包清单与自研模块注册
-├── modmind.modpack.lock.json      # 243 个 Mod 的精确哈希锁文件
+├── modmind.modpack.lock.json      # 244 个 Mod 的精确哈希锁文件
 ├── modules/                       # 4 个自研 NeoForge 1.21.1 模组完整源码
 │   ├── unbound_mega_api/          #   巨构公共 API 与跨模块协议
 │   ├── unbound_mega/              #   六大垂直巨构、环世界、量子电梯、轨道物流与天空渲染
 │   ├── unbound_equipment/         #   宇航服模块改装台与终极战甲体系
-│   └── unbound_integration/       #   无垠日志引擎(v14)、46格饰品、Voxy/DLSS/C2ME 兼容补丁与汉化
+│   └── unbound_integration/       #   无垠日志引擎(v15)、46格饰品、Voxy/DLSS/C2ME 兼容补丁与汉化
 ├── overrides/                     # 整合包覆写文件
 │   ├── config/                    #   全包调优配置（Physics / Voxy / Iris / 无垠日志等）
 │   ├── kubejs/                    #   联动魔改脚本
