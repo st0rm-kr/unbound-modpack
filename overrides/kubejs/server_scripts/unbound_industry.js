@@ -22,4 +22,7 @@ ServerEvents.recipes(event => {
       event.shaped(Item.of(row.output, row.count), row.pattern, row.key).id(id)
     }
   })
+
+  // 机械动力鼓风机烟熏（Bulk Smoking，兼容原版烟熏炉）：腐肉 → 皮革
+  event.smoking('minecraft:leather', 'minecraft:rotten_flesh').id('unbound:industry/smoke_rotten_flesh_to_leather')
 })
