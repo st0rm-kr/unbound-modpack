@@ -61,19 +61,18 @@ public final class VoxyRenderGuard {
         return false;
     }
 
-    public static void tick(Minecraft game) {
+    public static void onLevelChange(Level level) {
         ensureInit();
         if (!available) return;
-        var level = game.level;
-        if (level == null) {
+        if (level == null || !shouldSuppress(level.dimension())) {
             restore();
-            return;
-        }
-        if (shouldSuppress(level.dimension())) {
-            suppress();
         } else {
-            restore();
+            suppress();
         }
+    }
+
+    public static void tick(Minecraft game) {
+        onLevelChange(game.level);
     }
 
     private static void suppress() {

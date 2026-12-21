@@ -3,6 +3,6 @@
   "minVersion": "0.8",
   "package": "dev.modmind.unbound_mega.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["StationsMixin"],
-  "client": ["SlotPosition", "ShipTargetsMixin", "StationSkyMixin", "SpaceZoomMixin", "SystemMapMixin", "SpaceEyeMixin", "DeckSkyMixin", "RenderCompatMixin", "SpaceSkyColorMixin", "RingworldSpaceBodyMixin"]
+  "mixins": ["StationsMixin", "RingworldSpaceMapMixin", "RingworldAddonWorldsMixin"],
+  "client": ["SlotPosition", "ShipTargetsMixin", "StationSkyMixin", "SpaceZoomMixin", "SystemMapMixin", "SpaceEyeMixin", "DeckSkyMixin", "RenderCompatMixin", "SpaceSkyColorMixin", "RingworldSpaceBodyMixin", "RingworldConcealMixin", "VoxyLevelGuardMixin"]
 }

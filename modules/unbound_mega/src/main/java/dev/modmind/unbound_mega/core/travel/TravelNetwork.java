@@ -134,6 +134,12 @@ public final class TravelNetwork {
         if (body==null || (!anySpace && entity.level().dimension()!=DIMENSION && body.space()!=entity.level().dimension()) || (domain
                 ? !body.space().location().toString().equals("unbound:solar_system")
                 : !orbit.spaceDimension().equals(body.space().location()))) return null;
+        if (type.equals("ringworld")) {
+            return new Site(body.space().location().toString(), body.center(), body.radius(),
+                    dev.modmind.unbound_mega.compat.unbound.MegaAddon.RINGWORLD_ORBIT_RADIUS, 0,
+                    dev.modmind.unbound_mega.compat.unbound.MegaAddon.RINGWORLD_BODY_RADIUS + 60.0,
+                    body.center().add(dev.modmind.unbound_mega.compat.unbound.MegaAddon.RINGWORLD_GATEWAY_POS));
+        }
         boolean mid=ENGINE.state().projects().stream().anyMatch(p -> p.id().equals(def.id()) && p.orbitRole().name().equals("MID_ORBIT"));
         double radius=Orbit.radius(type,orbit.orbitRadius(),body.radius(),mid);
         double dock = switch(type) {
@@ -153,7 +159,9 @@ public final class TravelNetwork {
         var ring=new CompoundTag();
         ring.putString("id",def.id().toString());
         ring.putString("spaceDim",site.space);
-        ring.putString("nameKey",def.id().toLanguageKey("mega"));
+        ring.putString("nameKey", def.type().getPath().equals("ringworld")
+                ? "dimension.unbound_mega.ringworld"
+                : def.id().toLanguageKey("mega"));
         ring.putString("type",def.type().getPath());
         ring.putInt("stage",stage);
         ring.putBoolean("dockable",dockable(def));
@@ -177,38 +185,6 @@ public final class TravelNetwork {
         return ring;
     }
 
-    private static CompoundTag encodeRingworldHalo(UnboundPort port) {
-        var sun = port.findBody(ResourceLocation.parse("unbound:sun")).orElse(null);
-        if (sun == null) return null;
-        var pos = dev.modmind.unbound_mega.compat.unbound.MegaAddon.RINGWORLD_GATEWAY_POS;
-        double orbitR = dev.modmind.unbound_mega.compat.unbound.MegaAddon.RINGWORLD_ORBIT_RADIUS;
-        var ring = new CompoundTag();
-        ring.putString("id", "unbound_mega:ringworld");
-        ring.putString("spaceDim", sun.space().location().toString());
-        ring.putString("nameKey", "dimension.unbound_mega.ringworld");
-        ring.putString("type", "ringworld");
-        ring.putInt("stage", 3);
-        ring.putBoolean("dockable", true);
-        ring.putString("hostBody", "unbound:sun");
-        ring.putString("hostName", "body.unbound.sun");
-        ring.putLong("powerRate", 0);
-        ring.putInt("oreRate", 0);
-        ring.putInt("total", 3);
-        ring.putDouble("x", sun.center().x + pos.x);
-        ring.putDouble("y", sun.center().y + pos.y);
-        ring.putDouble("z", sun.center().z + pos.z);
-        ring.putDouble("bodyX", sun.center().x);
-        ring.putDouble("bodyY", sun.center().y);
-        ring.putDouble("bodyZ", sun.center().z);
-        ring.putDouble("bodyRadius", sun.radius());
-        ring.putDouble("radius", orbitR);
-        ring.putDouble("speed", 0);
-        ring.putDouble("dockRadius", dev.modmind.unbound_mega.compat.unbound.MegaAddon.RINGWORLD_BODY_RADIUS + 60.0);
-        ring.putLong("sails", 0);
-        ring.putLong("nodes", 0);
-        return ring;
-    }
-
     private static ListTag collectRings(ServerPlayer player, UnboundPort port, String spaceFilter) {
         var rings = new ListTag();
         for (var def : ENGINE.definitions()) {
@@ -219,10 +195,6 @@ public final class TravelNetwork {
             if (site==null) continue;
             if (spaceFilter!=null && !spaceFilter.equals(site.space)) continue;
             rings.add(encodeRing(player, def, site, stage));
-        }
-        var rw = encodeRingworldHalo(port);
-        if (rw != null && (spaceFilter == null || spaceFilter.equals(rw.getString("spaceDim")))) {
-            rings.add(rw);
         }
         return rings;
     }
@@ -252,6 +224,7 @@ public final class TravelNetwork {
         var dimension = player.level().dimension();
         var tag = new CompoundTag();
         tag.putString("world", dimension.location().toString());
+        tag.putBoolean("ringworldBuilt", dev.modmind.unbound_mega.core.realm.RingworldGate.isServerBuilt());
         tag.putBoolean("rift", ENGINE.definitions().stream().anyMatch(def -> def.type().getPath().equals("wormhole_tap")
                 && ENGINE.state().commissioned(def.id())));
         boolean drillReady = ENGINE.definitions().stream().anyMatch(def -> def.type().getPath().equals("mantle_drill")
@@ -355,13 +328,10 @@ public final class TravelNetwork {
                     closest = distance;
                     tag.remove("target");
                     tag.remove("unfinishedTarget");
-                    if (ring.getBoolean("dockable")) tag.putString("target",def.id().toString());
-                    else tag.put("unfinishedTarget",ring.copy());
+                    if (ring.getBoolean("dockable")) {
+                        if (!def.type().getPath().equals("ringworld")) tag.putString("target",def.id().toString());
+                    } else tag.put("unfinishedTarget",ring.copy());
                 }
-            }
-            var rw = encodeRingworldHalo(port);
-            if (rw != null && dimension.location().toString().equals(rw.getString("spaceDim"))) {
-                rings.add(rw);
             }
             tag.put("rings", rings);
         } else if (dimension == dev.modmind.unbound_mega.core.realm.RingworldZones.DIMENSION

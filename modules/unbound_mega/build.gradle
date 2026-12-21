@@ -26,9 +26,10 @@ java {
 // The pack owns both dependencies. Do not launch a sibling build or bundle either mod.
 def megaApi = file('../unbound_mega_api/build/libs/unbound_mega_api-0.1.0.jar')
 def unbound = file('../../mods/unbound-neoforge-1.21.1-0.18.2.jar')
-def apiDir = layout.buildDirectory.dir('compile-only/unbound-0.18.2')
+def apiDir = layout.buildDirectory.dir('compile-only/unbound-0.18.2-v2')
 def preparePublicApi = tasks.register('prepareUnboundPublicApi') {
     inputs.file(unbound)
+    inputs.property('filter', 'v2')
     outputs.dir(apiDir)
     doLast {
         def digest = MessageDigest.getInstance('SHA-256')
@@ -43,7 +44,7 @@ def preparePublicApi = tasks.register('prepareUnboundPublicApi') {
             def pack = outer.getEntry('META-INF/jarjar/unbound_pack.jar')
             new java.util.zip.ZipInputStream(outer.getInputStream(pack)).withCloseable { nested ->
                 for (def entry; (entry = nested.nextEntry) != null;) {
-                    if (entry.name ==~ /me\/moltea\/unbound\/(?:api|space|client\/(?:gui|passage|observe|space)|mc|compat\/viewer)\/[a-zA-Z0-9_\$\/]+\.class/) {
+                    if (entry.name ==~ /me\/moltea\/unbound\/(?:api|space|rocket|progress|client\/(?:gui|passage|observe|space)|mc|compat\/viewer)\/[a-zA-Z0-9_\$\/]+\.class/) {
                         def target = apiDir.get().file(entry.name).asFile
                         target.parentFile.mkdirs()
                         target.withOutputStream { out -> nested.transferTo(out) }

@@ -40,7 +40,8 @@ public final class UnboundNativeSpace {
         marks.clear();
         for(var entry:view.getList("rings",10)) {
             var t=(CompoundTag)entry;
-            if(t.getInt("stage")<1 || "ringworld".equals(t.getString("type"))) continue;
+            if(t.getInt("stage")<1) continue;
+            if("ringworld".equals(t.getString("type")) && t.getBoolean("dockable")) continue;
             var p=position(t);
             var body=SpaceMap.mark("mega",p.x,p.y,p.z,t.getDouble("dockRadius")*.55,name(t).getString());
             metadata.put(body.id(),t);
@@ -48,12 +49,17 @@ public final class UnboundNativeSpace {
         }
     }
     public static List<SpaceMap.Body> candidates(ClientLevel level,List<SpaceMap.Body> original) {
-        if(level==null || !matches(level.dimension())) return original;
+        if(level==null) return original;
+        boolean ringworldBuilt = dev.modmind.unbound_mega.core.realm.RingworldGate.isClientBuilt();
+        var filtered = new ArrayList<SpaceMap.Body>(original.size() + marks.size());
+        for (var b : original) {
+            if (!ringworldBuilt && MegaAddon.isRingworldBody(b.id(), b.center())) continue;
+            filtered.add(b);
+        }
+        if(!matches(level.dimension())) return filtered;
         refresh();
-        if(marks.isEmpty()) return original;
-        var result=new ArrayList<>(original);
-        result.addAll(marks);
-        return result;
+        if(!marks.isEmpty()) filtered.addAll(marks);
+        return filtered;
     }
     public static SpaceMap.Body hover(SpaceMap.Body best) {
         var game=Minecraft.getInstance();

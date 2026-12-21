@@ -223,6 +223,7 @@ public final class MegaServer {
         return switch (def.type().getPath()) {
             case "dyson_ring" -> OrbitRole.EQUATORIAL_DYSON;
             case "stellar_forge" -> OrbitRole.POLAR_FORGE;
+            case "ringworld" -> OrbitRole.HABITABLE_RING;
             case "mantle_drill" -> OrbitRole.MANTLE_PIERCE;
             case "wormhole_tap" -> OrbitRole.RIFT_SIPHON;
             default -> OrbitRole.LOW_ORBIT;

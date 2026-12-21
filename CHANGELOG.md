@@ -4,6 +4,17 @@
 
 ---
 
+## [0.1.5] - 2026-12-21
+
+### 🛠️ 修复与体验优化
+- **环世界巨构全链路建造门禁与指挥台立项**：
+  - 彻底移除环世界 3D 巨环模型的无条件渲染逻辑（`encodeRingworldHalo`），新增 `RingworldGate` 与 `RingworldSpaceMapMixin` / `RingworldAddonWorldsMixin` / `RingworldConcealMixin`，确保**所有巨构（含环世界）在建造前在宇宙中完全不存在、不可见、不可选、不可降落**；
+  - 将环世界接入全息指挥台（选择太阳 → **宜居环轨** → 正式立项启动工程），通过质量投射器分 3 阶段运送建材施工（阶段 1~2 在太阳系逐步搭建骨架，阶段 3 竣工后开放星图标记与飞船天穹自由起降）。
+- **彻底修复从太空降落行星时 Voxy 光影 `vxModelView` 编译报错**：新增 `VoxyLevelGuardMixin`，在 `Minecraft.setLevel` / `updateLevelInEngines` 头部（优先级 500，早于 Iris 维度管线重建）同步恢复 `VoxyConfig.enableRendering`，根除从太空切入金星/火星/主世界等行星时 `Solas Shader V3.9` / `Complementary` / `Bliss` 报 `undefined variable "vxModelView"` 并降级远景管线的问题。
+- **补全烹饪与食材全量中文汉化**：在 `overrides/kubejs/assets/*/lang/zh_cn.json` 中补全 200+ 条未汉化菜肴、厨具与水产/肉类食材条目，覆盖 `Hybrid Delights`（全量 96 项）、`Ocean's Delight`、`My Nether's Delight`、`Cultural Delights`（补「水煮茄子」并修正「蔬菜寿司」笔误）、`Hands-On Fishing`、`Hearth & Harvest`、`L_Ender's Delight`、`Naturalist Feast`、`Hybrid Aquatic` 与 `Naturalist` 食材。
+
+---
+
 ## [0.1.4] - 2026-12-21
 
 ### 🛠️ 修复与体验优化
