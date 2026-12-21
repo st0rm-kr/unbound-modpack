@@ -26,7 +26,7 @@ public final class HolotableScreen extends Screen {
     private boolean overview;
     private double deadline;
     private double orbitTime, lastFrame=Double.NaN, orbitRate=1;
-    private static final List<String> TYPES=List.of("dyson_ring","stellar_forge","orbital_hub","orbital_harvester","mantle_drill","wormhole_tap");
+    private static final List<String> TYPES=List.of("dyson_ring","stellar_forge","ringworld","orbital_hub","orbital_harvester","mantle_drill","wormhole_tap");
 
     public HolotableScreen(CosmosSyncPayload packet) {
         super(Component.translatable("block.unbound_mega.command_holotable"));

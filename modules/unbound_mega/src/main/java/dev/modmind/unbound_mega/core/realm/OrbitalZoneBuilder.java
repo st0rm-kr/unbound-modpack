@@ -54,6 +54,7 @@ public final class OrbitalZoneBuilder {
         String feature = switch (def.type().getPath()) {
             case "dyson_ring" -> "戴森电网";
             case "stellar_forge" -> "恒星锻造";
+            case "ringworld" -> done ? "环世界维度开放着陆" : "环带骨架施工";
             case "orbital_hub" -> done ? "轨道停靠" : "太空电梯";
             default -> done ? "自动采矿" : "太空电梯";
         };
@@ -171,7 +172,9 @@ public final class OrbitalZoneBuilder {
         var world = server.getLevel(DIMENSION);
         if (world == null) return;
         var needed = new java.util.HashSet<net.minecraft.world.level.ChunkPos>();
-        for (var def : engine.definitions()) if (engine.state().commissioned(def.id()) && engine.state().view(def.id()).currentStage()>0) {
+        for (var def : engine.definitions()) if (engine.state().commissioned(def.id())
+                && engine.state().view(def.id()).currentStage()>0
+                && !"ringworld".equals(def.type().getPath())) {
             var core = center(def);
             var c = new net.minecraft.world.level.ChunkPos(core);
             for (int x=-1;x<=1;x++) for (int z=-1;z<=1;z++) needed.add(new net.minecraft.world.level.ChunkPos(c.x+x,c.z+z));
@@ -194,7 +197,7 @@ public final class OrbitalZoneBuilder {
                     announce(world, def, stage + 1);
             }
             var core = center(def);
-            if (engine.state().view(def.id()).currentStage() > 0 && (world.hasChunkAt(core)
+            if (!"ringworld".equals(def.type().getPath()) && engine.state().view(def.id()).currentStage() > 0 && (world.hasChunkAt(core)
                     || world.players().stream().anyMatch(player -> contains(def,player.blockPosition())))) {
                 pressurize(world, def);
             } else if (pressurized.remove(core)) port.releasePressurizedSphere(world, core);
@@ -225,6 +228,7 @@ public final class OrbitalZoneBuilder {
             "sun/ring","sun/frame","sun/dome","forge/constraint","forge/chamber","forge/sanctum");
 
     private boolean retrofit(ServerLevel world, MegastructureDef def, int stage) {
+        if ("ringworld".equals(def.type().getPath())) return true;
         if (stage == 0 || !station(def, 0)) return true;
         var core = center(def);
         int slot = def.zone().slotIndex();
@@ -358,6 +362,7 @@ public final class OrbitalZoneBuilder {
     }
 
     private boolean assemble(ServerLevel world, MegastructureDef def, int stage) {
+        if ("ringworld".equals(def.type().getPath())) return true;
         boolean bundled = station(def, stage);
         var layout = StationLayout.forDef(def);
         var templateId = bundled ? layout.template() : def.stages().get(stage).structure();

@@ -188,6 +188,7 @@
   "terminal.unbound_mega.MID_ORBIT": "Mid",
   "terminal.unbound_mega.EQUATORIAL_DYSON": "Equator",
   "terminal.unbound_mega.POLAR_FORGE": "Polar",
+  "terminal.unbound_mega.HABITABLE_RING": "Habitable Ring",
   "terminal.unbound_mega.MANTLE_PIERCE": "Mantle",
   "terminal.unbound_mega.RIFT_SIPHON": "Rift",
   "terminal.unbound_mega.dyson_ring": "Feeds sail and node power into the server grid",

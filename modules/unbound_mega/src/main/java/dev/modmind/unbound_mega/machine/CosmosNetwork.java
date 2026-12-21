@@ -274,6 +274,10 @@ public final class CosmosNetwork {
                 }
             }
         }
+        var rwPreview = new CompoundTag();
+        for (var req : dev.modmind.unbound_mega.core.Projects.ringworldCosts().getFirst())
+            rwPreview.putLong(req.item().toString(), req.count());
+        preview.put("ringworld", rwPreview);
         data.put("preview",preview);
         if (ENGINE.state().focusedProject()!=null) data.putString("focus",ENGINE.state().focusedProject().toString());
         var reading = ENGINE.generation();

@@ -16,14 +16,17 @@ class BlueprintComplianceTest {
     private static final Set<String> ORBITAL = Set.of("orbital_hub", "orbital_harvester");
     private static final Map<OrbitRole, Set<String>> PLANETARY = Map.of(LOW_ORBIT, ORBITAL, MID_ORBIT, ORBITAL);
     private static final Map<TargetKind, Map<OrbitRole, Set<String>>> EXPECTED = Map.of(
-            STAR, Map.of(EQUATORIAL_DYSON, Set.of("dyson_ring"), POLAR_FORGE, Set.of("stellar_forge")),
+            STAR, Map.of(
+                    EQUATORIAL_DYSON, Set.of("dyson_ring"),
+                    POLAR_FORGE, Set.of("stellar_forge"),
+                    HABITABLE_RING, Set.of("ringworld")),
             PLANET, PLANETARY, MOON, PLANETARY, GAS_GIANT, PLANETARY, EXOPLANET, PLANETARY,
             VENT_DOMAIN, Map.of(MANTLE_PIERCE, Set.of("mantle_drill")),
             RIFT_DOMAIN, Map.of(RIFT_SIPHON, Set.of("wormhole_tap")));
 
     @Test
     void everyTargetOrbitAndBlueprint() {
-        var paths = List.of("dyson_ring", "stellar_forge", "orbital_hub", "orbital_harvester",
+        var paths = List.of("dyson_ring", "stellar_forge", "ringworld", "orbital_hub", "orbital_harvester",
                 "mantle_drill", "wormhole_tap", "unknown", "dyson_control_hub", "mantle_pierce_drill");
         for (var kind : TargetKind.values()) {
             for (var role : OrbitRole.values()) {
