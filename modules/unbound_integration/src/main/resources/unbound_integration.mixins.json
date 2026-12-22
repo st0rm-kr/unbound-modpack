@@ -17,6 +17,6 @@
     "SecuritySeaBoatRendererMixin", "LrtacticalIdleAnimationMixin", "MetalUpscalerStencilCompatMixin",
     "IrisPipelineVoxyCompatMixin", "DiegesisBookSearchMixin", "HandsOnVanillaBookSearchMixin",
     "HandsOnDelightBookSearchMixin", "HandsOnJeiBookmarkLayoutMixin",
-    "HandsOnRecipeBookStateMixin"],
+    "HandsOnRecipeBookStateMixin", "FramedDoubleBlockModelMixin"],
   "injectors": {"defaultRequire": 1}
 }
