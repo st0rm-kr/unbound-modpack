@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "pocketbosses:item/dormant_boss_core",
+    "layer1": "pocketbosses:item/dormant_boss_core_tint"
+  }
+}

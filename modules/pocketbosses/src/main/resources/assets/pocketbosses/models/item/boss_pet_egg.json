@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "pocketbosses:item/boss_pet_egg",
+    "layer1": "pocketbosses:item/boss_pet_egg_tint"
+  }
+}

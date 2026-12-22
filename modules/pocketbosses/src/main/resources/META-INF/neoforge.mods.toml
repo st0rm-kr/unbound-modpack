@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="pocketbosses"
+version="${version}"
+displayName="Pocket Bosses"
+description='''Collect miniature bosses, fight alongside them and wake fallen companions with a golden apple. Includes a dynamic field guide and data-driven support for extra bosses.'''
+
+[[dependencies.pocketbosses]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pocketbosses]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,28 @@
+{
+  "parent": "pocketbosses:root",
+  "display": {
+    "icon": {
+      "id": "pocketbosses:boss_pet_egg"
+    },
+    "title": {
+      "translate": "boss.pocketbosses.ur_ghast"
+    },
+    "description": {
+      "translate": "advancement.pocketbosses.collect",
+      "with": [
+        {
+          "translate": "boss.pocketbosses.ur_ghast"
+        }
+      ]
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
