@@ -9,7 +9,8 @@
     "VoxyWorldGenCleanupMixin",
     "SolCarrotConfigMixin",
     "SolCarrotProgressInfoMixin",
-    "SolCarrotMaxHealthMixin"
+    "SolCarrotMaxHealthMixin",
+    "RecipeUnifierMixin"
   ],
   "client": ["JournalBox", "JournalChapterMixin", "JournalFrameMixin",
     "JournalSearchMixin", "JournalResultMixin", "JournalScreenMixin", "JournalMemoryMixin",

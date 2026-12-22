@@ -1,5 +1,6 @@
 package dev.modmind.unbound_integration;
 
+import dev.modmind.unbound_integration.unify.UnifyDropLootModifier;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
@@ -14,6 +15,7 @@ public final class ModMindEntry {
         IEventBus game = NeoForge.EVENT_BUS;
         FrontierTab.register(modBus);
         JournalItem.register(modBus, game);
+        UnifyDropLootModifier.register(modBus);
         modBus.addListener(GuideNetwork::register);
         GuideServer.register(game);
         game.addListener((RegisterCommandsEvent event) ->
