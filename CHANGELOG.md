@@ -4,6 +4,18 @@
 
 ---
 
+## [0.2.2] - 2026-12-23
+
+### 🛠️ 修复客户端物品渲染崩溃与缺失贴图
+- **彻底修复 `FramedBlocks` 全部双拼方块在 JEI/合成/背包中的客户端渲染崩溃（`ER OR` / `渲染原料时崩溃`）**：
+  - 根因：`FramedDoubleBlockModel.getModels()` 在客户端资源重载早期（`ModelManager`/`BlockModelShaper` 缓存尚未填充前）被图形/CTM 模组提前触发，永久缓存了 `Tuple(null, null)`，导致 `Framed Divided Slab`、`Framed Double Slab/Stairs/Panel/Slope` 等 40+ 个双拼架构方块在 JEI 合成预览、Camo 涂装预览与背包渲染时全部抛出 `NullPointerException`。
+  - 修复：在 `unbound_integration` 新增客户端 Mixin `FramedDoubleBlockModelMixin`，拦截 `FramedDoubleBlockModel.getModels()`——清理过早缓存的空值元组、仅在双半模型均解析完成后才写入缓存，并在资源重载早期提供基于 `originalModel` 的安全非缓存回退；实机验收 JEI 零 `ER OR`、零 `ErrorUtil` 报错。
+- **补全 4 道巨构御膳 KubeJS 物品贴图外观**：
+  - 排查全包自研模组与 KubeJS 资源，定位 4 道巨构御膳贴图（`zero_g_starfruit_tart`、`magma_truffle_ramen`、`void_frostberry_elixir`、`dyson_corona_banquet`）原为 125 字节全透明空白 PNG（0 个可见像素）。
+  - 参照现有 8 款外星美食的 16×16 像素艺术风格重绘全部 4 张高精度贴图，实机验收背包、手持与 JEI 均清晰显示。
+
+---
+
 ## [0.2.1] - 2026-12-23
 
 ### 🛠️ 全包重复物品统一与配方全通用
