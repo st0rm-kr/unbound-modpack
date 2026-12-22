@@ -220,6 +220,45 @@ public class PocketBossGameTests {
         });
     }
 
+    @GameTest(template="ritual_test",timeoutTicks=64)
+    public static void ultimateVfxLifecycle(GameTestHelper h) {
+        var owner=participant(h,"PBVfx",3,1);
+        owner.setYRot(0);
+        owner.setXRot(0);
+        var pet=companion(h,owner,Signature.WARDEN,1);
+        PlayerCodexData.of(owner).select(pet);
+        h.setBlock(3,3,4,Blocks.STONE);
+        var origin=owner.getEyePosition();
+        var type=ModMindEntry.SKILL_VFX.get();
+        Network.castUltimate(owner);
+        owner.setYRot(90);
+        Network.castUltimate(owner); // Cooldown must suppress a second effect.
+        h.assertTrue(h.getEntities(type).isEmpty(),"VFX before wind-up");
+        h.runAfterDelay(8,() -> {
+            var effects=h.getEntities(type);
+            h.assertTrue(effects.size()==1,"expected one cast entity, got "+effects.size());
+            var fx=effects.getFirst();
+            var target=origin.add(0,0,2.5);
+            h.assertTrue(fx.style()==Signature.WARDEN && fx.position().distanceTo(origin)<.001
+                && fx.localPath().end().add(origin).distanceTo(target)<.001,"cast origin or clipped aim drifted");
+            h.assertTrue(!fx.isPickable() && !fx.isPushable() && !fx.save(new CompoundTag())
+                && fx.getBoundingBoxForCulling().contains(target.add(0,12,0))
+                && fx.shouldRenderAtSqrDistance(64*64),"collision, persistence or culling");
+            int remaining=fx.duration()-fx.tickCount;
+            h.assertTrue(fx.duration()==VfxProfile.of(Signature.WARDEN).duration() && remaining>16,"bad lifetime");
+            h.runAfterDelay(remaining-1,() -> {
+                h.assertTrue(fx.tickCount==fx.duration()-1 && fx.isAlive()
+                    && h.getEntities(type).equals(List.of(fx)),"early disappearance or duplicate");
+            });
+            h.runAfterDelay(remaining,() -> {
+                h.assertTrue(fx.isRemoved() && h.getLevel().getEntity(fx.getUUID())==null
+                    && h.getEntities(type).isEmpty(),"skill_vfx leaked after its final tick");
+                owner.discard();
+                h.succeed();
+            });
+        });
+    }
+
     private static final InteractionHand HAND=InteractionHand.MAIN_HAND;
 
     @GameTest(template="ritual_test")

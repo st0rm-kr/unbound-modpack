@@ -36,6 +36,10 @@ public final class ModMindEntry {
     public static final Supplier<EntityType<PocketBossEntity>> PET = ENTITIES.register("pocket_boss",
         () -> EntityType.Builder.of(PocketBossEntity::new,MobCategory.CREATURE).sized(.67f,.86f)
             .clientTrackingRange(10).build(id("pocket_boss").toString()));
+    public static final Supplier<EntityType<PocketBossVfxEntity>> SKILL_VFX = ENTITIES.register("skill_vfx",
+        () -> EntityType.Builder.<PocketBossVfxEntity>of(PocketBossVfxEntity::new,MobCategory.MISC)
+            .sized(.1f,.1f).noSave().noSummon().fireImmune().clientTrackingRange(64).updateInterval(20)
+            .build(id("skill_vfx").toString()));
     public static final DeferredItem<BossPetEggItem> EGG = ITEMS.register("boss_pet_egg",
         () -> new BossPetEggItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<DormantBossCoreItem> CORE = ITEMS.register("dormant_boss_core",

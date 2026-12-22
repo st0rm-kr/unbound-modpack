@@ -19,6 +19,7 @@ public final class ClientEvents {
     @SubscribeEvent public static void keys(RegisterKeyMappingsEvent e) { e.register(CAST); e.register(BOOK); }
     @SubscribeEvent public static void renderers(EntityRenderersEvent.RegisterRenderers e) {
         e.registerEntityRenderer(ModMindEntry.PET.get(),PocketBossRenderer::new);
+        e.registerEntityRenderer(ModMindEntry.SKILL_VFX.get(),PocketBossVfxRenderer::new);
     }
     @SubscribeEvent public static void colors(RegisterColorHandlersEvent.Item e) {
         e.register((stack,layer) -> {

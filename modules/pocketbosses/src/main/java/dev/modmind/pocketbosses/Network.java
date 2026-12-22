@@ -30,17 +30,19 @@ public final class Network {
         public Type<Book> type() { return TYPE; }
     }
     public static Book clientBook=new Book(List.of(),new PlayerCodexData());
+    static void castUltimate(ServerPlayer owner) {
+        var data=PlayerCodexData.of(owner);
+        var pet=following(owner,data,24);
+        if (data.cosmeticsOnly || pet==null || pet.cooldown()>0) {
+            owner.displayClientMessage(Component.translatable("msg.pocketbosses."+(data.cosmeticsOnly?"cosmetic":
+                pet==null?"missing":"cooldown"),pet==null?0:(pet.cooldown()+19)/20),true);
+        } else Skills.use(pet,owner,PetSkillSlot.ULTIMATE_PRIMARY);
+    }
+
     public static void register(RegisterPayloadHandlersEvent e) {
         var registrar=e.registrar("1");
-        registrar.playToServer(CastUltimatePayload.TYPE,StreamCodec.unit(new CastUltimatePayload()),(payload,ctx) -> {
-            ServerPlayer owner=(ServerPlayer)ctx.player();
-            var data=PlayerCodexData.of(owner);
-            var pet=following(owner,data,24);
-            if (data.cosmeticsOnly || pet==null || pet.cooldown()>0) {
-                owner.displayClientMessage(Component.translatable("msg.pocketbosses."+(data.cosmeticsOnly?"cosmetic":
-                    pet==null?"missing":"cooldown"),pet==null?0:(pet.cooldown()+19)/20),true);
-            } else Skills.use(pet,owner,PetSkillSlot.ULTIMATE_PRIMARY);
-        });
+        registrar.playToServer(CastUltimatePayload.TYPE,StreamCodec.unit(new CastUltimatePayload()),
+            (payload,ctx) -> castUltimate((ServerPlayer)ctx.player()));
         registrar.playToServer(Choice.TYPE,ByteBufCodecs.stringUtf8(256).map(Choice::new,Choice::action),(payload,ctx) -> {
             ServerPlayer owner=(ServerPlayer)ctx.player();
             var data=PlayerCodexData.of(owner);

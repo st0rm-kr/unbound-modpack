@@ -82,6 +82,8 @@ public final class Skills {
     static final class Cast {
         private final Signature s;
         private final Vec3 origin, aim, end, side;
+        private final SkillPath path;
+        private final float yaw, pitch, height, drop;
         private final Set<UUID> struck=new HashSet<>();
         private final DustParticleOptions dust;
         private int age;
@@ -91,8 +93,9 @@ public final class Skills {
             var level=owner.serverLevel();
             origin=owner.getEyePosition();
             aim=owner.getLookAngle();
-            var cross=aim.cross(new Vec3(0,1,0));
-            side=cross.lengthSqr()<.001?new Vec3(1,0,0):cross.normalize();
+            yaw=owner.getYRot();
+            pitch=owner.getXRot();
+            height=owner.getEyeHeight();
             double reach=switch(s.pattern) { case ARC,RING -> 5; case CONE,WAVE -> 10; default -> 20; };
             Vec3 stop=level.clip(new ClipContext(origin,origin.add(aim.scale(reach)),ClipContext.Block.COLLIDER,
                     ClipContext.Fluid.NONE,owner)).getLocation();
@@ -101,6 +104,12 @@ public final class Skills {
                     stop=target.getBoundingBox().inflate(.55).clip(origin,stop).orElse(stop);
             }
             end=stop;
+            path=SkillPath.of(origin,end,aim);
+            side=path.side();
+            // Only decals project to the floor. Strike coordinates remain exactly on the locked path.
+            var ground=level.clip(new ClipContext(end.add(0,.02,0),end.add(0,-4,0),
+                ClipContext.Block.COLLIDER,ClipContext.Fluid.NONE,owner));
+            drop=ground.getType()==HitResult.Type.MISS?0:(float)Math.max(0,end.y-ground.getLocation().y);
             dust=new DustParticleOptions(Vec3.fromRGB24(s.color).toVector3f(),1.2f);
             pet.playSound(SoundEvents.AMETHYST_BLOCK_RESONATE,.55f,1.6f);
         }
@@ -114,12 +123,14 @@ public final class Skills {
             var level=owner.serverLevel();
             int t=age++-4;
             if (t<0) { emit(level,pet.getEyePosition().add(0,-t*.12,0),2); return true; }
-            if (t==0) level.playSound(null,pet.blockPosition(),BuiltInRegistries.SOUND_EVENT.getOptional(s.sound)
-                .orElse(SoundEvents.PLAYER_ATTACK_STRONG),SoundSource.PLAYERS,.8f,1.1f+s.ordinal()*.014f);
+            if (t==0) {
+                PocketBossVfxEntity.spawn(level,s,path,yaw,pitch,height,drop);
+                level.playSound(null,pet.blockPosition(),BuiltInRegistries.SOUND_EVENT.getOptional(s.sound)
+                    .orElse(SoundEvents.PLAYER_ATTACK_STRONG),SoundSource.PLAYERS,.8f,1.1f+s.ordinal()*.014f);
+            }
             candidates=level.getEntitiesOfClass(LivingEntity.class,new AABB(origin,end).inflate(6),
                 enemy -> !struck.contains(enemy.getUUID()) && valid(pet,enemy));
-            double f=(t+1)/12d;
-            Vec3 point=origin.lerp(end,f);
+            double f=(t+1)/(double)SkillPath.TRAVEL;
             switch(s.pattern) {
                 case BEAM -> {
                     if (s==WARDEN && t==0) level.sendParticles(ParticleTypes.SONIC_BOOM,
@@ -132,14 +143,14 @@ public final class Skills {
                 }
                 case VOLLEY -> {
                     for (int i=-1;i<=1;i++) {
-                        Vec3 bolt=point.add(side.scale(i*Math.sin(f*Math.PI)*2)).add(0,Math.sin(f*Math.PI)*.5,0);
+                        Vec3 bolt=path.volley(f,i);
                         emit(level,bolt,4);
                         hitSegment(level,pet,bolt,1);
                     }
                 }
                 case CONE,WAVE -> {
                     for (int i=-3;i<=3;i++) {
-                        Vec3 front=point.add(side.scale(i*(s.pattern==CONE?f:.62))).add(0,s.pattern==WAVE?-.85:0,0);
+                        Vec3 front=path.front(f,i,s.pattern==CONE);
                         emit(level,front,2);
                         hit(level,pet,front,1.15);
                     }
@@ -149,7 +160,7 @@ public final class Skills {
                         double angle=i*Math.PI/12;
                         Vec3 v=new Vec3(Math.cos(angle),0,Math.sin(angle));
                         if (s.pattern==ARC && v.dot(aim)<.14) continue;
-                        Vec3 spot=origin.add(v.scale(5*f)).add(0,-.7+.35*Math.cos(angle*2),0);
+                        Vec3 spot=path.sweep(f,angle);
                         emit(level,spot,1);
                         hit(level,pet,spot,1.05);
                     }
@@ -157,9 +168,9 @@ public final class Skills {
                 case METEOR,STORM -> {
                     int rays=s.pattern==METEOR?1:5;
                     for (int i=0;i<rays;i++) {
-                        var base=i==0?end:end.add(Math.cos(i*1.57)*2,0,Math.sin(i*1.57)*2);
+                        var base=path.storm(i);
                         emit(level,base.add(0,8*(1-f),0),5);
-                        if (t==11) { hit(level,pet,base,rays==1?4:2.3); emit(level,base,15); }
+                        if (t==SkillPath.TRAVEL-1) { hit(level,pet,base,rays==1?4:2.3); emit(level,base,15); }
                     }
                 }
                 case PULL,BLOOM -> {
@@ -171,7 +182,16 @@ public final class Skills {
                     if (t==3) hit(level,pet,end,4.2);
                 }
             }
-            return t<11;
+            if (t==(s.pattern==BEAM?0:s.pattern==PULL || s.pattern==BLOOM?3:SkillPath.TRAVEL-1)) {
+                var contact=s.pattern==RING?origin.add(0,-height+.1,0):s.pattern==ARC?
+                    path.sweep(1,Math.atan2(aim.z,aim.x)):end;
+                var sound=s.freezesWater()?SoundEvents.GLASS_BREAK:s.impact==Impact.BURN?
+                    SoundEvents.FIRECHARGE_USE:SoundEvents.AMETHYST_BLOCK_CHIME;
+                level.playSound(null,contact.x,contact.y,contact.z,sound,SoundSource.PLAYERS,.55f,.78f);
+                level.sendParticles(dust,contact.x,contact.y,contact.z,16,.42,.28,.42,.04);
+                level.sendParticles(ParticleTypes.END_ROD,contact.x,contact.y,contact.z,6,.18,.12,.18,.055);
+            }
+            return t<SkillPath.TRAVEL-1;
         }
         private void emit(ServerLevel level,Vec3 v,int n) {
             level.sendParticles(dust,v.x,v.y,v.z,n,.09,.09,.09,0);
