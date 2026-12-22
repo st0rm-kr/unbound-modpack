@@ -2,7 +2,7 @@
   "version": 1,
   "minecraftVersion": "1.21.1",
   "loader": "neoforge",
-  "generatedAt": "2026-12-22T05:53:27.447Z",
+  "generatedAt": "2026-12-22T17:47:06.281Z",
   "mods": [
     {
       "provider": "modrinth",
@@ -535,6 +535,22 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "ZugnklTp",
+      "versionId": "BdnWrv5w",
+      "versionName": "1.21.1-NeoForge-1.0.7",
+      "fileName": "bakeries-1.21.1-NeoForge-1.0.7.jar",
+      "sha256": "34712f6d39a1655ad108f6d15765f544d761fd40ac452a1e52bdf3d75d02de62",
+      "size": 3060025,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/ZugnklTp/versions/BdnWrv5w/bakeries-1.21.1-NeoForge-1.0.7.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.382Z",
+      "publishedAt": "2026-11-16T12:57:17.995Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "MBAkmtvl",
       "versionId": "b9HO7oBA",
       "versionName": "21.0.68+neoforge-1.21.1",
@@ -686,6 +702,22 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "VsM5EDoI",
+      "versionId": "mXKFxfXV",
+      "versionName": "8.2.5",
+      "fileName": "blueprint-1.21.1-8.2.5.jar",
+      "sha256": "2828d25a79d2ce20b7cf30e9466ec072f25c2cb778577882af3132d290695e22",
+      "size": 1253479,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/VsM5EDoI/versions/mXKFxfXV/blueprint-1.21.1-8.2.5.jar"
+      ],
+      "installedAt": "2026-12-22T17:36:36.933Z",
+      "publishedAt": "2026-12-15T14:38:30.499Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "NK39zBp2",
       "versionId": "xONakKZi",
       "versionName": "6.3.1+1.21.1-neoforge",
@@ -758,6 +790,29 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "YgrSDjlb",
+      "versionId": "S8WJQLG4",
+      "versionName": "3.1.2",
+      "fileName": "bountifulfares-neoforge-1.21.1-3.1.2.jar",
+      "sha256": "21a4b12198f88d315effdb955777c3cc404afc05a11d6995ecfd20e622a6d5b4",
+      "size": 8320345,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/YgrSDjlb/versions/S8WJQLG4/bountifulfares-neoforge-1.21.1-3.1.2.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:07.629Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "bgDhVmqz",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-12-11T04:11:15.301Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "hIu9KJTT",
       "versionId": "MbcR48Ou",
       "versionName": "4.5.0+1.21.1-neoforge",
@@ -802,6 +857,22 @@
       ],
       "installedAt": "2026-12-18T18:15:09.932Z",
       "publishedAt": "2026-05-13T11:25:22.213Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "MT2Xm0ih",
+      "versionId": "zv719GLo",
+      "versionName": "2.6.5",
+      "fileName": "butchercraft-2.6.5.jar",
+      "sha256": "04012924618c2321355de5c4ffb2fe40870a3bc31148ca83329a8705cbcb3f29",
+      "size": 1981194,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/MT2Xm0ih/versions/zv719GLo/butchercraft-2.6.5.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.250Z",
+      "publishedAt": "2026-03-18T19:50:12.985Z",
       "aliases": []
     },
     {
@@ -896,6 +967,22 @@
       ],
       "installedAt": "2026-12-17T14:21:10.121Z",
       "publishedAt": "2026-12-14T14:06:35.873Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "pvcsfne4",
+      "versionId": "N8hZwT7r",
+      "versionName": "1.0.6-neoforge-1.21.1",
+      "fileName": "chefsdelight-1.0.6.jar",
+      "sha256": "e89ccae883669019178c4c157489dff68382e6f9001b8067f1cee06b5b8b4ba2",
+      "size": 98747,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/pvcsfne4/versions/N8hZwT7r/chefsdelight-1.0.6.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:02.083Z",
+      "publishedAt": "2026-10-03T04:44:11.761Z",
       "aliases": []
     },
     {
@@ -1088,6 +1175,34 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "uxLAKWU8",
+      "versionId": "IyuE10ak",
+      "versionName": "1.1.8-1.21.1",
+      "fileName": "corn_delight-1.1.8-1.21.1.jar",
+      "sha256": "11d0b14d31e25a1ba84e14f005008aeedbd9d059843b6e5ec6017c54ae8523ff",
+      "size": 163806,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/uxLAKWU8/versions/IyuE10ak/corn_delight-1.1.8-1.21.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:29:01.307Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "ntMyNH8c",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2025-06-17T19:15:30.704Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "rLLJ1OZM",
       "versionId": "H2YXCYUY",
       "versionName": "1.21.0-1.3.8",
@@ -1216,6 +1331,22 @@
         }
       ],
       "publishedAt": "2026-08-21T05:52:55.594Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "9rlXSyLg",
+      "versionId": "8x7j76JV",
+      "versionName": "26.07.01-1.21-neoforge",
+      "fileName": "cratedelight-26.07.01-1.21-neoforge.jar",
+      "sha256": "a530f387b2fc973dc730e07b516fd6d01cd9917979525ee507c62bea06d433b2",
+      "size": 202120,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/9rlXSyLg/versions/8x7j76JV/cratedelight-26.07.01-1.21-neoforge.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:02.176Z",
+      "publishedAt": "2026-07-01T05:23:28.769Z",
       "aliases": []
     },
     {
@@ -1365,6 +1496,35 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "XM0ifg8q",
+      "versionId": "dz4k9N24",
+      "versionName": "1.4.1",
+      "fileName": "create_ratatouille-1.21.1-1.4.1.jar",
+      "sha256": "3041ed0735e79422baad67a837dfd25dd42395e4921fe57c54fc1b40a8c83e97",
+      "size": 953233,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/XM0ifg8q/versions/dz4k9N24/create_ratatouille-1.21.1-1.4.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.582Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "LNytGWDc",
+          "versionId": "UjX6dr61",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-11-28T20:57:39.989Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "LNytGWDc",
       "versionId": "UjX6dr61",
       "versionName": "6.0.10+mc1.21.1",
@@ -1377,6 +1537,54 @@
       ],
       "installedAt": "2026-12-13T15:10:07.918Z",
       "publishedAt": "2026-04-21T22:20:03.579Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "btq68HMO",
+      "versionId": "qZxkZR8W",
+      "versionName": "2.6.2b",
+      "fileName": "create-central-kitchen-2.6.2b.jar",
+      "sha256": "5b9ad4df5b53a6c2450f52dfacd58ad51d77ca5ca562547aeec7601c9f9ec192",
+      "size": 511818,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/btq68HMO/versions/qZxkZR8W/create-central-kitchen-2.6.2b.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.421Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "foa4fGIH",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "LNytGWDc",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "AsUUCoXX",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "dzb1a5WV",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "8EEEXOzj",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "YttyNOFA",
+          "kind": "optional"
+        }
+      ],
+      "publishedAt": "2026-10-09T04:14:43.183Z",
       "aliases": []
     },
     {
@@ -1497,6 +1705,29 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "O3hKBfwC",
+      "versionId": "5CZzXBed",
+      "versionName": "1.4.3",
+      "fileName": "createcafe-1.4.3.jar",
+      "sha256": "ee8b0f78812d6a97aab0c1416ee599a538ebeac8456b1e494d06a48fbe9eff14",
+      "size": 390889,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/O3hKBfwC/versions/5CZzXBed/createcafe-1.4.3.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.482Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "LNytGWDc",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-01-05T03:56:58.212Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "dzb1a5WV",
       "versionId": "b0u9vk8C",
       "versionName": "1.11.9",
@@ -1516,6 +1747,22 @@
         }
       ],
       "publishedAt": "2026-09-17T01:16:15.484Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "ZjAeukl9",
+      "versionId": "2fjPxg1H",
+      "versionName": "1.2.0-1.21.1",
+      "fileName": "creategearsandtavern-1.2.0-1.21.1.jar",
+      "sha256": "357e0d456130b7d4ab863e844565809a660a9d1de87432a04817cab745989aa2",
+      "size": 160470,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/ZjAeukl9/versions/2fjPxg1H/creategearsandtavern-1.2.0-1.21.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:00.620Z",
+      "publishedAt": "2026-11-15T07:40:02.696Z",
       "aliases": []
     },
     {
@@ -1588,6 +1835,59 @@
         }
       ],
       "publishedAt": "2026-12-09T17:47:29.974Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "gOQjCAAD",
+      "versionId": "DpZmrxOK",
+      "versionName": "1.2.11",
+      "fileName": "cuisinedelight-1.2.11.jar",
+      "sha256": "cb010dfcccb775c291530b52855a60408c4693d846d8da97e3d7f140dd04f819",
+      "size": 904001,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/gOQjCAAD/versions/DpZmrxOK/cuisinedelight-1.2.11.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:00.276Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "qMxbM4BQ",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "DGiq4ZSW",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "d6cSefpO",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "2cMuAZAp",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "yHN0njMr",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "Vv0RM7WN",
+          "kind": "optional"
+        }
+      ],
+      "publishedAt": "2026-12-09T07:35:30.077Z",
       "aliases": []
     },
     {
@@ -1684,6 +1984,29 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "rmDY6fYt",
+      "versionId": "wCR4QGbG",
+      "versionName": "26.05.18-1.21-neoforge",
+      "fileName": "delightlib-26.05.18-1.21-neoforge.jar",
+      "sha256": "12cec5fe907a23a975898948352868d5cbcf5fd5cab7aad415750becdcc7c5c4",
+      "size": 59438,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/rmDY6fYt/versions/wCR4QGbG/delightlib-26.05.18-1.21-neoforge.jar"
+      ],
+      "installedAt": "2026-12-22T17:47:05.837Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-05-19T00:32:08.145Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "Si9Uim4y",
       "versionId": "qePsyQOP",
       "versionName": "5.0.2",
@@ -1716,6 +2039,22 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "yXepZhp8",
+      "versionId": "xiS3GrrW",
+      "versionName": "1.7.0",
+      "fileName": "displaydelight-1.7.0.jar",
+      "sha256": "4a77575139aa2fd1e1887243461e4f5cf1a532ac0a3a4d3a80c469d07a6df55c",
+      "size": 1144367,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/yXepZhp8/versions/xiS3GrrW/displaydelight-1.7.0.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:02.258Z",
+      "publishedAt": "2026-06-13T17:02:48.919Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "ALwD0eAW",
       "versionId": "yMGHX8qo",
       "versionName": "1.6.4",
@@ -1728,6 +2067,29 @@
       ],
       "installedAt": "2026-12-20T05:17:20.759Z",
       "publishedAt": "2026-09-09T06:14:30.511Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "DqKMBArS",
+      "versionId": "WScarfgZ",
+      "versionName": "1.21.1-1.4.1",
+      "fileName": "DumplingsDelightRewrapped-1.21.1-1.4.1.jar",
+      "sha256": "e9f512ebc644d4071d2817d38772a21617279a33b85560f9c84e948df69cea39",
+      "size": 323563,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/DqKMBArS/versions/WScarfgZ/DumplingsDelightRewrapped-1.21.1-1.4.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:00.110Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-05-15T09:02:33.912Z",
       "aliases": []
     },
     {
@@ -1913,6 +2275,22 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "e9V6wFcR",
+      "versionId": "RTRYPIJp",
+      "versionName": "0.1.4-neoforge",
+      "fileName": "expandeddelight-0.1.4.jar",
+      "sha256": "35e9f833432a7a7d25c24e85289a6f58e2cbe2e1cf43b9c0cfef7d5752d04394",
+      "size": 547554,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/e9V6wFcR/versions/RTRYPIJp/expandeddelight-0.1.4.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:03.510Z",
+      "publishedAt": "2026-01-10T12:20:12.400Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "RV1qfVQ8",
       "versionId": "hIJ2Ev1Q",
       "versionName": "1.21.1-3.4.0-neoforge",
@@ -2028,11 +2406,11 @@
       "fileName": "FarmersDelight-1.21.1-1.3.4.jar",
       "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
       "size": 3160490,
-      "side": "both",
+      "side": "unknown",
       "sources": [
         "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar"
       ],
-      "installedAt": "2026-12-13T13:35:47.728Z",
+      "installedAt": "2026-12-22T17:29:01.174Z",
       "publishedAt": "2026-08-29T23:21:15.190Z",
       "aliases": []
     },
@@ -2192,6 +2570,69 @@
         }
       ],
       "publishedAt": "2026-12-15T08:23:26.629Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "g6sbyCTu",
+      "versionId": "ShFcCgXD",
+      "versionName": "1.2.14+2",
+      "fileName": "fruitsdelight-1.2.14+2.jar",
+      "sha256": "d232020cd52323d90b4611b2e919ae64f5f10031bc0c428a26ea8a5de30149c7",
+      "size": 1929472,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/g6sbyCTu/versions/ShFcCgXD/fruitsdelight-1.2.14%2B2.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:00.577Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "gOQjCAAD",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "8oi3bsk5",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "iUheEnjm",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "SsIkH9rZ",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "e0bNACJD",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "U6BUTZ7K",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "LNytGWDc",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "HXF82T3G",
+          "kind": "optional"
+        }
+      ],
+      "publishedAt": "2026-11-24T08:44:19.545Z",
       "aliases": []
     },
     {
@@ -2436,6 +2877,22 @@
         }
       ],
       "publishedAt": "2026-10-26T00:35:58.371Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "ON1wRFKI",
+      "versionId": "7KZYQ8NV",
+      "versionName": "2.3.04",
+      "fileName": "gan_delight_reborn-2.3.04-neoforge-1.21.1.jar",
+      "sha256": "34846574753ae787c0fbbf6914660a393e62b42b83e596f02530eebd105a95d1",
+      "size": 2255504,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/ON1wRFKI/versions/7KZYQ8NV/gan_delight_reborn-2.3.04-neoforge-1.21.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:07.431Z",
+      "publishedAt": "2025-10-15T12:12:25.662Z",
       "aliases": []
     },
     {
@@ -2936,6 +3393,22 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "3WqFZ7vw",
+      "versionId": "ltU8uWgl",
+      "versionName": "1.21.1-neoforge-1.0.10",
+      "fileName": "immortalers_delight-1.21.1-neoforge-1.0.10.jar",
+      "sha256": "b6e5bf7d9eb4471cadc6e27ff356859c8dc98d5fca68a7c3c4a5417ad449a4a2",
+      "size": 3213540,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/3WqFZ7vw/versions/ltU8uWgl/immortalers_delight-1.21.1-neoforge-1.0.10.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:07.398Z",
+      "publishedAt": "2026-09-02T09:15:01.161Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "ZVzW5oNS",
       "versionId": "7mVvV9Th",
       "versionName": "5.4.4",
@@ -3179,6 +3652,84 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "cuIIkdlx",
+      "versionId": "KLD8lOTr",
+      "versionName": "1.2.1-neoforge+1.21.1",
+      "fileName": "kaleidoscope_chinesefood-1.2.1-neoforge+1.21.1.jar",
+      "sha256": "77b84d42680d0c35f04543ddaa09e13be61cbc0b86f9e9190c291c70201a490e",
+      "size": 5090669,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/cuIIkdlx/versions/KLD8lOTr/kaleidoscope_chinesefood-1.2.1-neoforge%2B1.21.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:03.175Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "v17FatAc",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-12-05T08:40:48.898Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "ePVLCraM",
+      "versionId": "viaz1oGJ",
+      "versionName": "1.2.1-neoforge+1.21.1",
+      "fileName": "kaleidoscope_world_liquor-1.2.1-neoforge+1.21.1.jar",
+      "sha256": "7bc1ec821b3c29cf6b2173eb58ca3c531a57a0c91efedf112c638b7524f3af67",
+      "size": 2713157,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/ePVLCraM/versions/viaz1oGJ/kaleidoscope_world_liquor-1.2.1-neoforge%2B1.21.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.136Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "r9RZvhiJ",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-12-18T07:31:53.899Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "v17FatAc",
+      "versionId": "COtTVhOl",
+      "versionName": "1.7.0-neoforge+mc1.21.1",
+      "fileName": "kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
+      "sha256": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
+      "size": 3696498,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/v17FatAc/versions/COtTVhOl/kaleidoscopecookery-1.7.0-neoforge%2Bmc1.21.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:05.906Z",
+      "publishedAt": "2026-11-24T09:52:55.105Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "r9RZvhiJ",
+      "versionId": "W9ILsQt7",
+      "versionName": "1.2.0-neoforge+mc1.21.1",
+      "fileName": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+      "sha256": "03f35e1e614953b22cd1f5e34345613f3a6a283bf1b1c99659b57d58970edeff",
+      "size": 1708047,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/r9RZvhiJ/versions/W9ILsQt7/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:00.870Z",
+      "publishedAt": "2026-07-01T07:53:14.919Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "J81TRJWm",
       "versionId": "stJDU839",
       "versionName": "1.9.9-1.21-neoforge",
@@ -3374,6 +3925,240 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "oNB5jhlA",
+      "versionId": "DCBD28KS",
+      "versionName": "2.1.12",
+      "fileName": "letsdo-bakery-neoforge-2.1.12.jar",
+      "sha256": "d7d433ff15b8cd1d721d67d3c51f07b1b6ba9e366db75387573e14b1729b7231",
+      "size": 1087926,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/oNB5jhlA/versions/DCBD28KS/letsdo-bakery-neoforge-2.1.12.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:04.623Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "lhGA9TYQ",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "HJetCzWo",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "fUmGbGfK",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-11-22T07:53:19.986Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "GyKzAh3l",
+      "versionId": "U1NOTEFX",
+      "versionName": "2.1.7",
+      "fileName": "letsdo-beachparty-neoforge-2.1.7.jar",
+      "sha256": "8832077488168f09c66cde1487f021e29fc9bf3460ed90e0501539e79e4b41b1",
+      "size": 7843285,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/GyKzAh3l/versions/U1NOTEFX/letsdo-beachparty-neoforge-2.1.7.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:07.531Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "vvuO3ImH",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "lhGA9TYQ",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "fUmGbGfK",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "jtmvUHXj",
+          "kind": "optional"
+        }
+      ],
+      "publishedAt": "2026-12-13T17:29:33.070Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "qwbArkQk",
+      "versionId": "QRGqhTOF",
+      "versionName": "2.1.17",
+      "fileName": "letsdo-candlelight-neoforge-2.1.17.jar",
+      "sha256": "a183fbe01d753de56fa0ca260829f64bdac68c34e4932b6e2947938825c46345",
+      "size": 2499459,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/qwbArkQk/versions/QRGqhTOF/letsdo-candlelight-neoforge-2.1.17.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:05.950Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "lhGA9TYQ",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "fUmGbGfK",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "HJetCzWo",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-12-08T11:41:44.970Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "HJetCzWo",
+      "versionId": "QP6C55fF",
+      "versionName": "1.1.31",
+      "fileName": "letsdo-farm_and_charm-neoforge-1.1.31.jar",
+      "sha256": "69a101a24a4bf1230197bda31ad179b25c09a49968b680f7b6ec381fa3b0b7e8",
+      "size": 2881634,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/HJetCzWo/versions/QP6C55fF/letsdo-farm_and_charm-neoforge-1.1.31.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:04.192Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "lhGA9TYQ",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "fUmGbGfK",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-12-08T06:52:18.815319Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "fUmGbGfK",
+      "versionId": "eJNr3phb",
+      "versionName": "1.1.0-neoforge",
+      "fileName": "letsdo-foundation-neoforge-1.1.0.jar",
+      "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+      "size": 784047,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:08.530Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "lhGA9TYQ",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-11-21T16:48:42.280Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "Eh11TaTm",
+      "versionId": "kGYbyn9P",
+      "versionName": "1.1.4",
+      "fileName": "letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "sha256": "c84a3479d520e7a3da3f87272176ac9f3b2308ccc81cac3c51a4aac81c91406a",
+      "size": 760078,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/Eh11TaTm/versions/kGYbyn9P/letsdo-herbalbrews-neoforge-1.1.4.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:06.444Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "lhGA9TYQ",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-09-19T05:44:54.942Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "ra7o6Sl7",
+      "versionId": "wlCmd5YJ",
+      "versionName": "1.4.13",
+      "fileName": "letsdo-meadow-neoforge-1.4.13.jar",
+      "sha256": "76be6881cdd99b47121248cc6f575078b210529b1b517da51df2eebfe311c7e8",
+      "size": 2297420,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/ra7o6Sl7/versions/wlCmd5YJ/letsdo-meadow-neoforge-1.4.13.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:06.513Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "lhGA9TYQ",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "fUmGbGfK",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-12-20T23:43:59.305Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "1DWmBJVA",
+      "versionId": "UG2rQTsV",
+      "versionName": "1.5.7",
+      "fileName": "letsdo-vinery-neoforge-1.5.7.jar",
+      "sha256": "00b84c5a8b4521dbb0410544c8e5739da228fe1786ccfd5b3d267bbe0a8dfc2e",
+      "size": 2103881,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/1DWmBJVA/versions/UG2rQTsV/letsdo-vinery-neoforge-1.5.7.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:05.243Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "lhGA9TYQ",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "fUmGbGfK",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-12-22T08:23:53.781Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "onSQdWhM",
       "versionId": "BGe4KMlE",
       "versionName": "neoforge-1.21.1-6.6.3",
@@ -3445,6 +4230,22 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "bN3xUWdo",
+      "versionId": "CohX6yP1",
+      "versionName": "1.8.2",
+      "fileName": "lodestone-1.21.1-1.8.2.jar",
+      "sha256": "cc961af6a77391628378c1c838e521415fa895062b13def493d27234ca527f3e",
+      "size": 818829,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/bN3xUWdo/versions/CohX6yP1/lodestone-1.21.1-1.8.2.jar"
+      ],
+      "installedAt": "2026-12-22T17:47:06.264Z",
+      "publishedAt": "2026-01-12T01:39:43.145Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "EltpO5cN",
       "versionId": "ptToQiRD",
       "versionName": "1.21.1-1.11.38.128",
@@ -3480,6 +4281,22 @@
         }
       ],
       "publishedAt": "2026-11-15T11:49:23.840Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "VOh1tIxx",
+      "versionId": "WB10ysC1",
+      "versionName": "1.21.1-1.0.7",
+      "fileName": "luncheon-meat-s-delight-1.0.7-neoforge-1.21.1.jar",
+      "sha256": "011094d71f59bcc44858c96aa3ae0ad7b368eb9327e233c056340ed049e88d0e",
+      "size": 236013,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/VOh1tIxx/versions/WB10ysC1/luncheon-meat-s-delight-1.0.7-neoforge-1.21.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.960Z",
+      "publishedAt": "2026-11-30T03:28:37.139Z",
       "aliases": []
     },
     {
@@ -3567,6 +4384,34 @@
       ],
       "installedAt": "2026-12-17T14:42:07.378Z",
       "publishedAt": "2026-12-14T13:04:54.927Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "qMxbM4BQ",
+      "versionId": "YUHbwbgQ",
+      "versionName": "1.4.5",
+      "fileName": "minersdelight-1.21.1-1.4.5.jar",
+      "sha256": "616881ef219807f24962a461afa1fe10eab7989099779b4650bbceca48213344",
+      "size": 390203,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/qMxbM4BQ/versions/YUHbwbgQ/minersdelight-1.21.1-1.4.5.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.832Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "bN3xUWdo",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-04-29T18:11:06.051Z",
       "aliases": []
     },
     {
@@ -3720,6 +4565,34 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "znHQQtuU",
+      "versionId": "DpW4EgJo",
+      "versionName": "26.05.20a-1.21-neoforge",
+      "fileName": "moredelight-26.05.20a-1.21-neoforge.jar",
+      "sha256": "7b261107157f8fc3273bf75707dbf4b32e3f7d4c1ca116f4bad8b45984ccd83a",
+      "size": 141933,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/znHQQtuU/versions/DpW4EgJo/moredelight-26.05.20a-1.21-neoforge.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:02.998Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "rmDY6fYt",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-05-21T17:58:25.911Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "aC3cM3Vq",
       "versionId": "9I21YYxf",
       "versionName": "1.21-2.26.1-neoforge",
@@ -3759,6 +4632,22 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "YFaX5cuh",
+      "versionId": "p2yZKdzw",
+      "versionName": "Neoforge-1.21.1+0.1.0",
+      "fileName": "muffins_ovenapi-neoforge-1.21.1+0.1.0.jar",
+      "sha256": "b866d323c0a7bff361398a4980c754e038c45505944e476226da50563915f480",
+      "size": 117113,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/YFaX5cuh/versions/p2yZKdzw/muffins_ovenapi-neoforge-1.21.1%2B0.1.0.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:08.532Z",
+      "publishedAt": "2026-10-30T02:46:41.439Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "O53VhQoZ",
       "versionId": "SGFJBL5q",
       "versionName": "1.10.4.1",
@@ -3778,6 +4667,22 @@
         }
       ],
       "publishedAt": "2026-09-11T00:10:31.538Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "ntMyNH8c",
+      "versionId": "UZbuAxuL",
+      "versionName": "1.3.16-1.21.1",
+      "fileName": "mysterious_mountain_lib-1.3.16-1.21.1.jar",
+      "sha256": "6010a3ba353a3f88343630bc053250105df49b331dfcdd254810fbb46ef7f8a4",
+      "size": 293541,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/ntMyNH8c/versions/UZbuAxuL/mysterious_mountain_lib-1.3.16-1.21.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:36:36.686Z",
+      "publishedAt": "2026-11-16T02:58:50.287Z",
       "aliases": []
     },
     {
@@ -3810,6 +4715,77 @@
       ],
       "installedAt": "2026-12-17T14:17:52.051Z",
       "publishedAt": "2026-04-08T01:47:47.219Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "InYMuiQt",
+      "versionId": "RQ5qgaUC",
+      "versionName": "6.0.1",
+      "fileName": "neapolitan-1.21.1-6.0.1.jar",
+      "sha256": "82e104afc49887134fb0f74e6b3d3bc827fe1f88ea3d14836c2701218a1071d9",
+      "size": 4966177,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/InYMuiQt/versions/RQ5qgaUC/neapolitan-1.21.1-6.0.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.071Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "VsM5EDoI",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2025-10-18T03:47:07.666Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "qPfNr476",
+      "versionId": "VivvjN5p",
+      "versionName": "1.5.3",
+      "fileName": "neoforge-dungeonsdelight-1.21.1-1.5.2.jar",
+      "sha256": "d3c2e2ab54d840d314528fcb21b97f171559cb39efe9d56c233045fe0262b041",
+      "size": 7079620,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/qPfNr476/versions/VivvjN5p/neoforge-dungeonsdelight-1.21.1-1.5.2.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:03.011Z",
+      "publishedAt": "2026-11-14T17:34:16.457Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "mk0Htq87",
+      "versionId": "tk5EQpUG",
+      "versionName": "5.0.7",
+      "fileName": "neoforge-runiclib-1.21.1-5.0.7.jar",
+      "sha256": "a6ce49f1025b257437ab4ed88551faa78fe22b863dfa18897c712a1ebba2af86",
+      "size": 175793,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/mk0Htq87/versions/tk5EQpUG/neoforge-runiclib-1.21.1-5.0.7.jar"
+      ],
+      "installedAt": "2026-12-22T17:29:00.334Z",
+      "publishedAt": "2026-06-02T22:23:24.279Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "bgDhVmqz",
+      "versionId": "tkZxhDrY",
+      "versionName": "1.2.3",
+      "fileName": "nexuslib-neoforge-1.21.1-1.2.3.jar",
+      "sha256": "8f9ca0f283b845c0d6d62103ecf31cf59e0509ce2d2f25b56a99d58bdfc0ef14",
+      "size": 182964,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/bgDhVmqz/versions/tkZxhDrY/nexuslib-neoforge-1.21.1-1.2.3.jar"
+      ],
+      "installedAt": "2026-12-22T17:29:00.766Z",
+      "publishedAt": "2026-12-18T03:07:48.584Z",
       "aliases": []
     },
     {
@@ -4500,6 +5476,29 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "foa4fGIH",
+      "versionId": "sAaG4pSA",
+      "versionName": "1.7.1",
+      "fileName": "rusticdelight-neoforge-1.21-1.7.1.jar",
+      "sha256": "ad3d796132984a8d06184d7c9543d6f8b87df4dac33a5dd9b8f124e95afe6801",
+      "size": 1031957,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/foa4fGIH/versions/sAaG4pSA/rusticdelight-neoforge-1.21-1.7.1.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:03.213Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-07-31T19:30:00.914Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "fuuu3xnx",
       "versionId": "iEE85X0w",
       "versionName": "1.0.2",
@@ -4694,6 +5693,44 @@
       ],
       "installedAt": "2026-12-17T14:20:26.656Z",
       "publishedAt": "2026-12-09T20:44:31.382Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "GmjmRQ0A",
+      "versionId": "D6mQaFRW",
+      "versionName": "4.3.4",
+      "fileName": "sliceanddice-4.3.4-neoforge.jar",
+      "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201",
+      "size": 1356389,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:02.553Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "LNytGWDc",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "JWGBpFUP",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "ordsPcFz",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-09-20T09:52:46.741Z",
       "aliases": []
     },
     {
@@ -5183,6 +6220,39 @@
       "aliases": []
     },
     {
+      "provider": "modrinth",
+      "projectId": "ckesjTu7",
+      "versionId": "tp0Aa9bm",
+      "versionName": "neoforge-1.21.1+2.0.3",
+      "fileName": "ThaisDelight-neoforge-1.21.1+2.0.3.jar",
+      "sha256": "b685a7027cc06c3a9d90a1b4963e699fde1613964b54b59fc7afcd3bba5e97f4",
+      "size": 1727989,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/ckesjTu7/versions/tp0Aa9bm/ThaisDelight-neoforge-1.21.1%2B2.0.3.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:06.237Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "9s6osm5g",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "YFaX5cuh",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-11-27T06:52:34.281Z",
+      "aliases": []
+    },
+    {
       "provider": "curseforge",
       "projectId": "287342",
       "versionId": "9627555",
@@ -5349,6 +6419,49 @@
       "aliases": []
     },
     {
+      "provider": "modrinth",
+      "projectId": "PYjpoAys",
+      "versionId": "t5FZh6iF",
+      "versionName": "neoforge-1.21.1-0.4.16",
+      "fileName": "ubesdelight-neoforge-1.21.1-0.4.16.jar",
+      "sha256": "37cbfc2dd141f98ea3dede5720f5f93278ee3c791f18c37f5bdc813ae222b276",
+      "size": 962089,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/PYjpoAys/versions/t5FZh6iF/ubesdelight-neoforge-1.21.1-0.4.16.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:06.090Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "fRiHVvU7",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "nfn13YXA",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "codAaoxh",
+          "kind": "embedded"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "u6dRKJwZ",
+          "kind": "optional"
+        }
+      ],
+      "publishedAt": "2026-12-22T01:15:29.218Z",
+      "aliases": []
+    },
+    {
       "provider": "curseforge",
       "projectId": "1750057",
       "versionId": "10265851",
@@ -5404,6 +6517,29 @@
         }
       ],
       "publishedAt": "2026-12-13T02:47:57.693Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "Kyb56Y3G",
+      "versionId": "w8hjwAkG",
+      "versionName": "0.3.3",
+      "fileName": "vintagedelight-kots-0.3.3.jar",
+      "sha256": "7f8389a772c321a5ee9303dada66a86922fdc7472d4ab0febf970d1bb57fb3a9",
+      "size": 1294752,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/Kyb56Y3G/versions/w8hjwAkG/vintagedelight-kots-0.3.3.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:01.906Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-10-28T08:49:55.194Z",
       "aliases": []
     },
     {
@@ -5628,6 +6764,59 @@
       ],
       "installedAt": "2026-12-17T15:28:03.495Z",
       "publishedAt": "2026-01-09T16:34:35.988Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "uJT3ahxz",
+      "versionId": "vu5Xy9Dk",
+      "versionName": "3.0.8",
+      "fileName": "youkaishomecoming-3.0.8.jar",
+      "sha256": "1364a94d5ff4cce18284c8a824626623a629b62056eb557aaf89779f6f4da752",
+      "size": 2543939,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/uJT3ahxz/versions/vu5Xy9Dk/youkaishomecoming-3.0.8.jar"
+      ],
+      "installedAt": "2026-12-22T17:23:00.466Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "iUheEnjm",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "R0bDWFAW",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "g6sbyCTu",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "R2OftAxM",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "JtSnhtNJ",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "e0bNACJD",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "SsIkH9rZ",
+          "kind": "optional"
+        }
+      ],
+      "publishedAt": "2025-05-03T17:13:15.976Z",
       "aliases": []
     },
     {

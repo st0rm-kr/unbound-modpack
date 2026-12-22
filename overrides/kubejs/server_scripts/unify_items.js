@@ -1,233 +1,130 @@
-// UNBOUND · 全包重复原料/作物/海鲜/金属统一（标签互通 + 旧存档 1:1 转换）
-// 与 unbound_integration 中 ItemUnification.java 保持严格一致。
-// 保留 15 组同名成品菜肴/饮品，不影响 Spice of Life: Carrot Edition 吃新食物叠血上限。
-
+﻿// UNBOUND · 全包 295 Mod 重复原料/作物/水果/乳品/海鲜/肉类/金属统一（由 ItemUnification.java 同步生成）
+// 严格遵循铁律：保留所有原 Mod 配方与获取途径，统一输入为共享标签、输出指向唯一标准产物。
 const UNIFY_GROUPS = [
-  // ===== 1. 烘焙与核心烹饪原料 =====
-  {
-    tags: ['c:doughs/wheat', 'c:doughs', 'c:foods/dough', 'c:foods/doughs', 'c:foods/wheat_dough'],
-    canonical: 'farmersdelight:wheat_dough',
-    duplicates: ['create:dough', 'refurbished_furniture:dough']
-  },
-  {
-    tags: ['c:flours/wheat', 'c:flours', 'c:foods/flour', 'c:foods/wheat_flour', 'c:flour/wheat'],
-    canonical: 'create:wheat_flour',
-    duplicates: ['hearthandharvest:flour', 'refurbished_furniture:wheat_flour']
-  },
-  {
-    tags: ['c:salts', 'c:dusts/salt', 'c:foods/salt', 'c:salt'],
-    canonical: 'hearthandharvest:salt',
-    duplicates: ['culturaldelights:salt', 'hybrid_delights:salt', 'refurbished_furniture:sea_salt']
-  },
-  {
-    tags: ['c:storage_blocks/salt'],
-    canonical: 'hearthandharvest:salt_block',
-    duplicates: ['culturaldelights:salt_block']
-  },
-  {
-    tags: ['c:foods/butter', 'c:butter', 'c:butters'],
-    canonical: 'hearthandharvest:butter',
-    duplicates: ['culturaldelights:butter', 'create_biotech:butter']
-  },
-  {
-    tags: ['c:foods/cheese', 'c:cheese', 'c:cheeses', 'c:foods/cheeses'],
-    canonical: 'hearthandharvest:cheese_slice',
-    duplicates: ['culturaldelights:cheese_wedge', 'refurbished_furniture:cheese'],
-    tagOnly: ['brewinandchewin:flaxen_cheese_wedge']
-  },
-  {
-    tags: ['c:foods/cheese_wheel'],
-    canonical: 'hearthandharvest:cheese_wheel',
-    duplicates: ['culturaldelights:cheese_wheel']
-  },
-  {
-    tags: ['c:foods/cooking_oil', 'c:cooking_oil', 'c:cooking_oils'],
-    canonical: 'hearthandharvest:cooking_oil',
-    duplicates: ['culturaldelights:cooking_oil']
-  },
-  {
-    tags: ['c:foods/chocolate', 'c:chocolates', 'c:chocolate'],
-    canonical: 'create:bar_of_chocolate',
-    duplicates: ['hearthandharvest:chocolate_bar']
-  },
-  {
-    tags: ['c:foods/brine'],
-    canonical: 'hearthandharvest:brine_bottle',
-    duplicates: ['hybrid_delights:brine_bottle']
-  },
-  {
-    tags: ['c:buckets/brine'],
-    canonical: 'hearthandharvest:brine_bucket',
-    duplicates: ['hybrid_aquatic:brine_bucket']
-  },
-  {
-    tags: ['c:foods/pepper_powder'],
-    canonical: 'mynethersdelight:pepper_powder',
-    duplicates: ['barbequesdelight:pepper_powder']
-  },
-  {
-    tags: ['c:foods/bread_slice', 'c:bread_slices', 'c:foods/bread_slices'],
-    canonical: 'mynethersdelight:slices_of_bread',
-    duplicates: ['refurbished_furniture:bread_slice']
-  },
-
-  // ===== 2. 作物与种子（玉米统一至 Cultural Delights）=====
-  {
-    tags: ['c:crops/corn', 'c:vegetables/corn', 'c:grains/corn', 'c:foods/corn', 'c:corn'],
-    canonical: 'culturaldelights:corn_cob',
-    duplicates: ['hearthandharvest:corn']
-  },
-  {
-    tags: ['c:seeds/corn'],
-    canonical: 'culturaldelights:corn_kernels',
-    duplicates: ['hearthandharvest:corn_kernels']
-  },
-  {
-    tags: ['c:foods/tortilla', 'c:tortillas'],
-    tagOnly: ['culturaldelights:tortilla', 'hearthandharvest:tortilla']
-  },
-  {
-    tags: ['c:seeds/flax'],
-    tagOnly: ['supplementaries:flax_seeds', 'silentgear:flax_seeds']
-  },
-  {
-    tags: ['c:ropes'],
-    tagOnly: ['farmersdelight:rope', 'supplementaries:rope']
-  },
-
-  // ===== 3. 海鲜与肉类原料 =====
-  {
-    tags: ['c:foods/raw_crab'],
-    canonical: 'crabbersdelight:crab',
-    duplicates: ['hybrid_aquatic:raw_crab', 'naturalist:crab', 'naturalist:crab_meat']
-  },
-  {
-    tags: ['c:foods/cooked_crab'],
-    canonical: 'crabbersdelight:cooked_crab',
-    duplicates: ['hybrid_aquatic:cooked_crab', 'naturalist:cooked_crab_meat']
-  },
-  {
-    tags: ['c:foods/raw_shrimp'],
-    canonical: 'crabbersdelight:shrimp',
-    duplicates: ['hybrid_aquatic:raw_shrimp']
-  },
-  {
-    tags: ['c:foods/cooked_shrimp'],
-    canonical: 'crabbersdelight:cooked_shrimp',
-    duplicates: ['hybrid_aquatic:cooked_shrimp']
-  },
-  {
-    tags: ['c:foods/clam'],
-    tagOnly: ['crabbersdelight:clam', 'crittersandcompanions:clam']
-  },
-  {
-    tags: ['c:foods/raw_clam'],
-    canonical: 'crabbersdelight:raw_clam_meat',
-    duplicates: ['naturalist:clam_meat']
-  },
-  {
-    tags: ['c:foods/cooked_clam'],
-    canonical: 'crabbersdelight:cooked_clam_meat',
-    duplicates: ['naturalist:cooked_clam_meat', 'hybrid_aquatic:cooked_clam']
-  },
-  {
-    tags: ['c:foods/raw_pufferfish_slice'],
-    canonical: 'crabbersdelight:pufferfish_slice',
-    duplicates: ['hybrid_delights:pufferfish_slice']
-  },
-  {
-    tags: ['c:foods/cooked_pufferfish_slice'],
-    canonical: 'crabbersdelight:cooked_pufferfish_slice',
-    duplicates: ['hybrid_delights:cooked_pufferfish_slice']
-  },
-  {
-    tags: ['c:foods/raw_squid'],
-    canonical: 'crabbersdelight:raw_squid_tentacles',
-    duplicates: ['hybrid_aquatic:raw_tentacle'],
-    tagOnly: ['culturaldelights:squid']
-  },
-  {
-    tags: ['c:foods/cooked_squid'],
-    canonical: 'crabbersdelight:cooked_squid_tentacles',
-    duplicates: ['hybrid_aquatic:cooked_tentacle'],
-    tagOnly: ['culturaldelights:cooked_squid']
-  },
-  {
-    tags: ['c:foods/calamari'],
-    tagOnly: ['culturaldelights:raw_calamari', 'oceansdelight:squid_rings']
-  },
-  {
-    tags: ['c:foods/cooked_lobster'],
-    tagOnly: ['hybrid_aquatic:cooked_lobster', 'crabbersdelight:cooked_clawster']
-  },
-  {
-    tags: ['c:foods/raw_sausage'],
-    canonical: 'hearthandharvest:raw_sausage',
-    duplicates: ['culturaldelights:raw_sausage']
-  },
-  {
-    tags: ['c:foods/cooked_sausage'],
-    canonical: 'hearthandharvest:cooked_sausage',
-    duplicates: ['culturaldelights:cooked_sausage']
-  },
-  {
-    tags: ['c:foods/jerky'],
-    canonical: 'hearthandharvest:jerky',
-    duplicates: ['brewinandchewin:jerky']
-  },
-  {
-    tags: ['c:gems/pearl', 'c:pearls'],
-    canonical: 'hybrid_aquatic:pearl',
-    duplicates: ['crabbersdelight:pearl', 'crittersandcompanions:pearl']
-  },
-  {
-    tags: ['c:storage_blocks/pearl'],
-    canonical: 'hybrid_aquatic:pearl_block',
-    duplicates: ['crabbersdelight:pearl_block']
-  },
-  {
-    tags: ['c:foods/anglerfish'],
-    tagOnly: ['hybrid_aquatic:anglerfish', 'naturalist:anglerfish']
-  },
-  {
-    tags: ['c:foods/piranha'],
-    tagOnly: ['hybrid_aquatic:piranha', 'naturalist:piranha']
-  },
-  {
-    tags: ['c:foods/blobfish'],
-    tagOnly: ['hybrid_aquatic:blobfish', 'naturalist:blobfish']
-  },
-
-  // ===== 4. 工业金属、板材与棒材 =====
-  {
-    tags: ['c:plates/zinc', 'c:plates'],
-    canonical: 'createaddition:zinc_sheet',
-    duplicates: ['create_biotech:zinc_sheet', 'createcasing:zinc_sheet']
-  },
-  {
-    tags: ['c:plates/copper', 'c:plates'],
-    canonical: 'create:copper_sheet',
-    duplicates: ['superbwarfare:copper_plate']
-  },
-  {
-    tags: ['c:ingots/steel', 'c:ingots'],
-    canonical: 'superbwarfare:steel_ingot',
-    duplicates: ['createbigcannons:steel_ingot']
-  },
-  {
-    tags: ['c:storage_blocks/steel', 'c:storage_blocks'],
-    canonical: 'superbwarfare:steel_block',
-    duplicates: ['createbigcannons:steel_block']
-  },
-  {
-    tags: ['c:ingots/bronze', 'c:ingots'],
-    canonical: 'createbigcannons:bronze_ingot',
-    duplicates: ['silentgear:bronze_ingot']
-  },
-  {
-    tags: ['c:rods/iron', 'c:rods'],
-    tagOnly: ['createaddition:iron_rod', 'silentgear:iron_rod']
-  }
+  { tags: ['c:doughs/wheat', 'c:doughs', 'c:foods/dough', 'c:foods/doughs', 'c:foods/wheat_dough'], canonical: 'farmersdelight:wheat_dough', duplicates: ['create:dough', 'refurbished_furniture:dough', 'bakery:dough', 'farm_and_charm:dough'] },
+  { tags: ['c:doughs/sweet'], canonical: 'bakery:sweet_dough', duplicates: ['bakeries:sweet_dough'] },
+  { tags: ['c:flours/wheat', 'c:flours', 'c:foods/flour', 'c:foods/wheat_flour', 'c:flour/wheat'], canonical: 'create:wheat_flour', duplicates: ['hearthandharvest:flour', 'refurbished_furniture:wheat_flour', 'bakeries:flour', 'bountifulfares:flour', 'farm_and_charm:flour', 'gan_delight_reborn:flour', 'kaleidoscope_cookery:flour'] },
+  { tags: ['c:salts', 'c:dusts/salt', 'c:foods/salt', 'c:salt'], canonical: 'hearthandharvest:salt', duplicates: ['culturaldelights:salt', 'hybrid_delights:salt', 'refurbished_furniture:sea_salt', 'bakeries:salt', 'expandeddelight:salt', 'gan_delight_reborn:salt', 'kaleidoscope_chinesefood:salt', 'ratatouille:salt', 'vintagedelight:salt', 'vintagedelight:salt_dust', 'meadow:alpine_salt'] },
+  { tags: ['c:storage_blocks/salt'], canonical: 'hearthandharvest:salt_block', duplicates: ['culturaldelights:salt_block', 'vintagedelight:salt_block'] },
+  { tags: ['c:buckets/salt'], canonical: 'vintagedelight:salt_bucket', duplicates: ['kaleidoscope_chinesefood:salt_bucket'] },
+  { tags: ['c:foods/butter', 'c:butter', 'c:butters'], canonical: 'hearthandharvest:butter', duplicates: ['culturaldelights:butter', 'create_biotech:butter', 'farm_and_charm:butter', 'youkaishomecoming:butter', 'bakeries:butter_cube'] },
+  { tags: ['c:foods/cheese', 'c:cheese', 'c:cheeses', 'c:foods/cheeses'], canonical: 'hearthandharvest:cheese_slice', duplicates: ['culturaldelights:cheese_wedge', 'refurbished_furniture:cheese', 'expandeddelight:cheese_slice', 'meadow:cheese_slice', 'vintagedelight:cheese_slice', 'bakeries:cheese_cube'] },
+  { tags: ['c:foods/cheese_wheel'], canonical: 'hearthandharvest:cheese_wheel', duplicates: ['culturaldelights:cheese_wheel', 'expandeddelight:cheese_wheel', 'meadow:cheese_wheel', 'vintagedelight:cheese_wheel'] },
+  { tags: ['c:foods/goat_cheese'], canonical: 'hearthandharvest:goat_cheese_slice', duplicates: ['expandeddelight:goat_cheese_slice', 'meadow:goat_cheese_slice'] },
+  { tags: ['c:foods/goat_cheese_wheel'], canonical: 'hearthandharvest:goat_cheese_wheel', duplicates: ['expandeddelight:goat_cheese_wheel', 'meadow:goat_cheese_wheel'] },
+  { tags: ['c:foods/milk_bottle', 'c:drinks/milk', 'c:milk/milk_bottle'], canonical: 'farmersdelight:milk_bottle', duplicates: ['neapolitan:milk_bottle'] },
+  { tags: ['c:foods/goat_milk_bottle'], canonical: 'hearthandharvest:goat_milk_bottle', duplicates: ['expandeddelight:goat_milk_bottle'] },
+  { tags: ['c:foods/cooking_oil', 'c:cooking_oil', 'c:cooking_oils', 'c:oils'], canonical: 'hearthandharvest:cooking_oil', duplicates: ['culturaldelights:cooking_oil', 'rusticdelight:cooking_oil', 'hybrid_delights:sunflower_oil', 'bakeries:olive_oil'] },
+  { tags: ['c:foods/vinegar', 'c:vinegar', 'c:vinegars'], canonical: 'culturaldelights:vinegar', duplicates: ['dumplings_delight:vinegar', 'gan_delight_reborn:vinegar', 'kaleidoscope_tavern:vinegar', 'vintagedelight:vinegar_bottle'] },
+  { tags: ['c:foods/soy_sauce', 'c:soy_sauce'], canonical: 'youkaishomecoming:soy_sauce_bottle', duplicates: ['gan_delight_reborn:soy_sauce'] },
+  { tags: ['c:foods/fish_sauce'], canonical: 'ubesdelight:fish_sauce_bottle', duplicates: ['muffins_thaidelight:fish_sauce_bottle'] },
+  { tags: ['c:foods/chocolate', 'c:chocolates', 'c:chocolate'], canonical: 'create:bar_of_chocolate', duplicates: ['hearthandharvest:chocolate_bar', 'neapolitan:chocolate_bar'] },
+  { tags: ['c:foods/cocoa_powder'], canonical: 'ratatouille:cocoa_powder', duplicates: ['bakeries:cocoa_powder'] },
+  { tags: ['c:foods/batter'], canonical: 'hearthandharvest:batter', duplicates: ['rusticdelight:batter'] },
+  { tags: ['c:foods/cake_base'], canonical: 'createaddition:cake_base', duplicates: ['bakeries:cake_base', 'ratatouille:cake_base'] },
+  { tags: ['c:foods/yeast'], canonical: 'farm_and_charm:yeast', duplicates: ['gan_delight_reborn:yeast'] },
+  { tags: ['c:foods/ice_cubes'], canonical: 'neapolitan:ice_cubes', duplicates: ['bakeries:ice_cubes'] },
+  { tags: ['c:foods/peanut_butter'], canonical: 'hearthandharvest:peanut_butter', duplicates: ['expandeddelight:peanut_butter'] },
+  { tags: ['c:foods/cinnamon'], canonical: 'culturaldelights:cinnamon', duplicates: ['expandeddelight:cinnamon'] },
+  { tags: ['c:foods/tofu', 'c:tofu'], canonical: 'youkaishomecoming:tofu', duplicates: ['culturaldelights:tofu', 'gan_delight_reborn:tofu'] },
+  { tags: ['c:foods/brine'], canonical: 'hearthandharvest:brine_bottle', duplicates: ['hybrid_delights:brine_bottle'] },
+  { tags: ['c:buckets/brine'], canonical: 'hearthandharvest:brine_bucket', duplicates: ['hybrid_aquatic:brine_bucket'] },
+  { tags: ['c:foods/pepper_powder'], canonical: 'mynethersdelight:pepper_powder', duplicates: ['barbequesdelight:pepper_powder'] },
+  { tags: ['c:foods/bread_slice', 'c:bread_slices', 'c:foods/bread_slices'], canonical: 'mynethersdelight:slices_of_bread', duplicates: ['refurbished_furniture:bread_slice', 'moredelight:bread_slice'] },
+  { tags: ['c:foods/raw_pasta'], canonical: 'farmersdelight:raw_pasta', duplicates: ['farm_and_charm:raw_pasta'] },
+  { tags: ['c:foods/cooked_rice'], canonical: 'farmersdelight:cooked_rice', duplicates: ['kaleidoscope_cookery:cooked_rice'] },
+  { tags: ['c:foods/fried_egg'], canonical: 'farmersdelight:fried_egg', duplicates: ['cuisinedelight:fried_egg', 'kaleidoscope_cookery:fried_egg', 'bountifulfares:cooked_egg', 'naturalist:cooked_egg'] },
+  { tags: ['c:foods/salted_egg'], canonical: 'kaleidoscope_chinesefood:salted_egg', duplicates: ['gan_delight_reborn:salted_egg'] },
+  { tags: ['c:foods/century_egg'], canonical: 'kaleidoscope_chinesefood:century_egg', duplicates: ['vintagedelight:century_egg'] },
+  { tags: ['c:foods/water_cup'], canonical: 'minersdelight:water_cup', duplicates: ['bountifulfares:water_cup'] },
+  { tags: ['c:crops/corn', 'c:vegetables/corn', 'c:grains/corn', 'c:foods/corn', 'c:corn', 'c:crops/maize'], canonical: 'culturaldelights:corn_cob', duplicates: ['hearthandharvest:corn', 'corn_delight:corn', 'farm_and_charm:corn', 'bountifulfares:maize'] },
+  { tags: ['c:seeds/corn', 'c:seeds/maize'], canonical: 'culturaldelights:corn_kernels', duplicates: ['hearthandharvest:corn_kernels', 'corn_delight:corn_seeds', 'farm_and_charm:kernels', 'bountifulfares:maize_seeds'] },
+  { tags: ['c:crops/tomato', 'c:vegetables/tomato', 'c:foods/tomato', 'c:tomatoes'], canonical: 'farmersdelight:tomato', duplicates: ['bakeries:tomato', 'farm_and_charm:tomato', 'kaleidoscope_cookery:tomato'] },
+  { tags: ['c:seeds/tomato'], canonical: 'farmersdelight:tomato_seeds', duplicates: ['farm_and_charm:tomato_seeds', 'kaleidoscope_cookery:tomato_seed'] },
+  { tags: ['c:foods/rotten_tomato'], canonical: 'farmersdelight:rotten_tomato', duplicates: ['farm_and_charm:rotten_tomato'] },
+  { tags: ['c:crops/onion', 'c:vegetables/onion', 'c:foods/onion', 'c:onions'], canonical: 'farmersdelight:onion', duplicates: ['farm_and_charm:onion'] },
+  { tags: ['c:crops/rice', 'c:grains/rice', 'c:rice'], canonical: 'farmersdelight:rice', duplicates: ['kaleidoscope_cookery:rice'] },
+  { tags: ['c:crops/rice_panicle'], canonical: 'farmersdelight:rice_panicle', duplicates: ['kaleidoscope_cookery:rice_panicle'] },
+  { tags: ['c:crops/cucumber', 'c:vegetables/cucumber', 'c:foods/cucumber'], canonical: 'culturaldelights:cucumber', duplicates: ['vintagedelight:cucumber', 'gan_delight_reborn:cucumber'] },
+  { tags: ['c:seeds/cucumber'], canonical: 'culturaldelights:cucumber_seeds', duplicates: ['vintagedelight:cucumber_seeds'] },
+  { tags: ['c:crops/eggplant', 'c:vegetables/eggplant', 'c:foods/eggplant'], canonical: 'culturaldelights:eggplant', duplicates: ['dumplings_delight:eggplant', 'kaleidoscope_chinesefood:eggplant'] },
+  { tags: ['c:seeds/eggplant'], canonical: 'culturaldelights:eggplant_seeds', duplicates: ['dumplings_delight:eggplant_seeds', 'kaleidoscope_chinesefood:eggplant_seed'] },
+  { tags: ['c:crops/lettuce', 'c:vegetables/lettuce', 'c:salad_ingredients'], canonical: 'kaleidoscope_cookery:lettuce', duplicates: ['farm_and_charm:lettuce'] },
+  { tags: ['c:seeds/lettuce'], canonical: 'kaleidoscope_cookery:lettuce_seed', duplicates: ['farm_and_charm:lettuce_seeds'] },
+  { tags: ['c:crops/celery'], canonical: 'dumplings_delight:celery', duplicates: ['gan_delight_reborn:celery'] },
+  { tags: ['c:crops/garlic', 'c:vegetables/garlic', 'c:foods/garlic'], canonical: 'dumplings_delight:garlic', duplicates: ['ubesdelight:garlic', 'gan_delight_reborn:garlic'] },
+  { tags: ['c:crops/ginger', 'c:vegetables/ginger', 'c:foods/ginger'], canonical: 'ubesdelight:ginger', duplicates: ['culturaldelights:ginger', 'gan_delight_reborn:ginger'] },
+  { tags: ['c:crops/chili_pepper', 'c:vegetables/chili', 'c:foods/chili', 'c:crops/chili', 'c:crops/pepper'], canonical: 'kaleidoscope_cookery:red_chili', duplicates: ['expandeddelight:chili_pepper'] },
+  { tags: ['c:seeds/chili_pepper'], canonical: 'kaleidoscope_cookery:chili_seed', duplicates: ['expandeddelight:chili_pepper_seeds'] },
+  { tags: ['c:crops/green_onion', 'c:vegetables/green_onion', 'c:crops/scallion'], canonical: 'dumplings_delight:greenonion', duplicates: ['gan_delight_reborn:scallion'] },
+  { tags: ['c:crops/peanut', 'c:nuts/peanut', 'c:foods/peanut'], canonical: 'hearthandharvest:peanut', duplicates: ['expandeddelight:peanut', 'vintagedelight:peanut', 'gan_delight_reborn:peanut'] },
+  { tags: ['c:crops/oat', 'c:grains/oat', 'c:oats'], canonical: 'vintagedelight:oat', duplicates: ['farm_and_charm:oat'] },
+  { tags: ['c:seeds/oat'], canonical: 'vintagedelight:oat_seeds', duplicates: ['farm_and_charm:oat_seeds'] },
+  { tags: ['c:crops/taro'], canonical: 'bakeries:taro', duplicates: ['gan_delight_reborn:taro'] },
+  { tags: ['c:foods/cooked_taro'], canonical: 'bakeries:cooked_taro', duplicates: ['gan_delight_reborn:cooked_taro'] },
+  { tags: ['c:crops/cotton'], canonical: 'hearthandharvest:cotton', duplicates: ['rusticdelight:cotton_boll'] },
+  { tags: ['c:seeds/cotton'], canonical: 'hearthandharvest:cotton_seeds', duplicates: ['rusticdelight:cotton_seeds'] },
+  { tags: ['c:fruits/coconut', 'c:crops/coconut', 'c:foods/coconut'], canonical: 'crabbersdelight:coconut', duplicates: ['beachparty:coconut', 'bountifulfares:coconut', 'muffins_thaidelight:coconut'] },
+  { tags: ['c:foods/coconut_milk'], canonical: 'bountifulfares:coconut_milk_bottle', duplicates: ['muffins_thaidelight:coconut_milk_bottle', 'crabbersdelight:coconut_milk'] },
+  { tags: ['c:fruits/lemon', 'c:crops/lemon', 'c:foods/lemon'], canonical: 'fruitsdelight:lemon', duplicates: ['bountifulfares:lemon', 'culturaldelights:lemon'] },
+  { tags: ['c:fruits/orange', 'c:crops/orange', 'c:foods/orange'], canonical: 'fruitsdelight:orange', duplicates: ['bountifulfares:orange'] },
+  { tags: ['c:fruits/mango', 'c:crops/mango', 'c:foods/mango'], canonical: 'fruitsdelight:mango', duplicates: ['muffins_thaidelight:mango'] },
+  { tags: ['c:fruits/durian', 'c:crops/durian', 'c:foods/durian'], canonical: 'fruitsdelight:durian', duplicates: ['muffins_thaidelight:durian'] },
+  { tags: ['c:fruits/cherry', 'c:crops/cherry', 'c:foods/cherry'], canonical: 'vinery:cherry', duplicates: ['hearthandharvest:cherry'] },
+  { tags: ['c:fruits/blueberry', 'c:crops/blueberry', 'c:foods/blueberry', 'c:berries/blueberry'], canonical: 'fruitsdelight:blueberry', duplicates: ['hearthandharvest:blueberries'] },
+  { tags: ['c:fruits/cranberry', 'c:crops/cranberry', 'c:foods/cranberry', 'c:berries/cranberry'], canonical: 'fruitsdelight:cranberry', duplicates: ['expandeddelight:cranberries'] },
+  { tags: ['c:fruits/strawberry', 'c:crops/strawberry', 'c:foods/strawberry', 'c:berries/strawberry'], canonical: 'neapolitan:strawberries', duplicates: ['farm_and_charm:strawberry'] },
+  { tags: ['c:seeds/strawberry'], canonical: 'neapolitan:strawberry_pips', duplicates: ['farm_and_charm:strawberry_seeds'] },
+  { tags: ['c:fruits/red_grape', 'c:crops/grape', 'c:fruits/grape', 'c:foods/grape'], canonical: 'vinery:red_grape', duplicates: ['hearthandharvest:red_grapes', 'kaleidoscope_tavern:grape'] },
+  { tags: ['c:crops/coffee_beans', 'c:coffee_beans', 'c:foods/coffee_beans'], canonical: 'farmersrespite:coffee_beans', duplicates: ['createcafe:coffee_beans', 'herbalbrews:coffee_beans', 'rusticdelight:coffee_beans', 'youkaishomecoming:coffee_beans'] },
+  { tags: ['c:crops/coffee_berries'], canonical: 'farmersrespite:coffee_berries', duplicates: ['youkaishomecoming:coffee_berries'] },
+  { tags: ['c:foods/roasted_coffee_beans'], canonical: 'rusticdelight:roasted_coffee_beans', duplicates: ['createcafe:roasted_coffee_beans'] },
+  { tags: ['c:seeds/tea'], canonical: 'farmersrespite:tea_seeds', duplicates: ['youkaishomecoming:tea_seeds'] },
+  { tags: ['c:foods/raw_bacon', 'c:foods/raw_pork', 'c:foods/bacon'], canonical: 'farmersdelight:bacon', duplicates: ['farm_and_charm:bacon', 'gan_delight_reborn:bacon'] },
+  { tags: ['c:foods/cooked_bacon'], canonical: 'farmersdelight:cooked_bacon', duplicates: ['farm_and_charm:cooked_bacon'] },
+  { tags: ['c:foods/minced_beef'], canonical: 'farmersdelight:minced_beef', duplicates: ['farm_and_charm:minced_beef'] },
+  { tags: ['c:foods/raw_sausage'], canonical: 'hearthandharvest:raw_sausage', duplicates: ['culturaldelights:raw_sausage', 'ratatouille:raw_sausage', 'butchercraft:sausage'] },
+  { tags: ['c:foods/cooked_sausage'], canonical: 'hearthandharvest:cooked_sausage', duplicates: ['culturaldelights:cooked_sausage', 'butchercraft:cooked_sausage', 'ratatouille:sausage'] },
+  { tags: ['c:foods/jerky'], canonical: 'hearthandharvest:jerky', duplicates: ['brewinandchewin:jerky'] },
+  { tags: ['c:foods/cooked_duck'], canonical: 'naturalist:cooked_duck', duplicates: ['gan_delight_reborn:cooked_duck'] },
+  { tags: ['c:foods/fat'], canonical: 'butchercraft:fat', duplicates: ['naturalist:fat'] },
+  { tags: ['c:foods/tripe'], canonical: 'butchercraft:tripe', duplicates: ['gan_delight_reborn:tripe'] },
+  { tags: ['c:foods/raw_crab'], canonical: 'crabbersdelight:crab', duplicates: ['hybrid_aquatic:raw_crab', 'naturalist:crab', 'naturalist:crab_meat'] },
+  { tags: ['c:foods/cooked_crab'], canonical: 'crabbersdelight:cooked_crab', duplicates: ['hybrid_aquatic:cooked_crab', 'naturalist:cooked_crab_meat'] },
+  { tags: ['c:foods/raw_shrimp'], canonical: 'crabbersdelight:shrimp', duplicates: ['hybrid_aquatic:raw_shrimp', 'gan_delight_reborn:shrimp'] },
+  { tags: ['c:foods/cooked_shrimp'], canonical: 'crabbersdelight:cooked_shrimp', duplicates: ['hybrid_aquatic:cooked_shrimp'] },
+  { tags: ['c:foods/raw_clam'], canonical: 'crabbersdelight:raw_clam_meat', duplicates: ['naturalist:clam_meat'] },
+  { tags: ['c:foods/cooked_clam'], canonical: 'crabbersdelight:cooked_clam_meat', duplicates: ['naturalist:cooked_clam_meat', 'hybrid_aquatic:cooked_clam'] },
+  { tags: ['c:foods/raw_pufferfish_slice'], canonical: 'crabbersdelight:pufferfish_slice', duplicates: ['hybrid_delights:pufferfish_slice'] },
+  { tags: ['c:foods/cooked_pufferfish_slice'], canonical: 'crabbersdelight:cooked_pufferfish_slice', duplicates: ['hybrid_delights:cooked_pufferfish_slice'] },
+  { tags: ['c:foods/raw_squid'], canonical: 'crabbersdelight:raw_squid_tentacles', duplicates: ['hybrid_aquatic:raw_tentacle', 'oceansdelight:tentacles', 'minersdelight:tentacles'] },
+  { tags: ['c:foods/cooked_squid'], canonical: 'crabbersdelight:cooked_squid_tentacles', duplicates: ['hybrid_aquatic:cooked_tentacle'] },
+  { tags: ['c:foods/calamari'], canonical: 'culturaldelights:raw_calamari', duplicates: ['rusticdelight:calamari', 'dumplings_delight:calamari'] },
+  { tags: ['c:foods/cooked_calamari'], canonical: 'culturaldelights:cooked_calamari', duplicates: ['rusticdelight:cooked_calamari'] },
+  { tags: ['c:gems/pearl', 'c:pearls'], canonical: 'hybrid_aquatic:pearl', duplicates: ['crabbersdelight:pearl', 'crittersandcompanions:pearl'] },
+  { tags: ['c:storage_blocks/pearl'], canonical: 'hybrid_aquatic:pearl_block', duplicates: ['crabbersdelight:pearl_block'] },
+  { tags: ['c:plates/zinc', 'c:plates'], canonical: 'createaddition:zinc_sheet', duplicates: ['create_biotech:zinc_sheet', 'createcasing:zinc_sheet'] },
+  { tags: ['c:plates/copper', 'c:plates'], canonical: 'create:copper_sheet', duplicates: ['superbwarfare:copper_plate'] },
+  { tags: ['c:ingots/steel', 'c:ingots'], canonical: 'superbwarfare:steel_ingot', duplicates: ['createbigcannons:steel_ingot'] },
+  { tags: ['c:storage_blocks/steel', 'c:storage_blocks'], canonical: 'superbwarfare:steel_block', duplicates: ['createbigcannons:steel_block'] },
+  { tags: ['c:ingots/bronze', 'c:ingots'], canonical: 'createbigcannons:bronze_ingot', duplicates: ['silentgear:bronze_ingot'] },
+  { tags: ['c:foods/cheese', 'c:cheese', 'c:cheeses', 'c:foods/cheeses'], tagOnly: ['brewinandchewin:flaxen_cheese_wedge'] },
+  { tags: ['c:foods/tortilla', 'c:tortillas'], tagOnly: ['culturaldelights:tortilla', 'hearthandharvest:tortilla', 'corn_delight:tortilla'] },
+  { tags: ['c:crops/chili_pepper', 'c:vegetables/chili', 'c:foods/chili', 'c:crops/chili', 'c:crops/pepper'], tagOnly: ['kaleidoscope_cookery:green_chili'] },
+  { tags: ['c:seeds/flax'], tagOnly: ['supplementaries:flax_seeds', 'silentgear:flax_seeds'] },
+  { tags: ['c:ropes'], tagOnly: ['farmersdelight:rope', 'supplementaries:rope', 'farm_and_charm:rope'] },
+  { tags: ['c:foods/clam'], tagOnly: ['crabbersdelight:clam', 'crittersandcompanions:clam', 'hybrid_aquatic:clam'] },
+  { tags: ['c:foods/raw_squid'], tagOnly: ['culturaldelights:squid', 'minersdelight:squid'] },
+  { tags: ['c:foods/glow_squid'], tagOnly: ['culturaldelights:glow_squid', 'minersdelight:glow_squid'] },
+  { tags: ['c:foods/cooked_squid'], tagOnly: ['culturaldelights:cooked_squid'] },
+  { tags: ['c:foods/calamari'], tagOnly: ['oceansdelight:squid_rings'] },
+  { tags: ['c:foods/cooked_lobster'], tagOnly: ['hybrid_aquatic:cooked_lobster', 'crabbersdelight:cooked_clawster'] },
+  { tags: ['c:foods/anglerfish'], tagOnly: ['hybrid_aquatic:anglerfish', 'naturalist:anglerfish'] },
+  { tags: ['c:foods/piranha'], tagOnly: ['hybrid_aquatic:piranha', 'naturalist:piranha'] },
+  { tags: ['c:foods/blobfish'], tagOnly: ['hybrid_aquatic:blobfish', 'naturalist:blobfish'] },
+  { tags: ['c:rods/iron', 'c:rods'], tagOnly: ['createaddition:iron_rod', 'silentgear:iron_rod'] },
+  { tags: ['c:leather_scraps'], tagOnly: ['butchercraft:leather_scrap', 'silentgear:leather_scrap'] },
+  { tags: ['c:sinews'], tagOnly: ['butchercraft:sinew', 'silentgear:sinew'] },
 ]
 
 ServerEvents.tags('item', event => {
@@ -236,7 +133,6 @@ ServerEvents.tags('item', event => {
     if (group.canonical && Item.exists(group.canonical)) allItems.push(group.canonical)
     if (group.duplicates) group.duplicates.forEach(id => { if (Item.exists(id)) allItems.push(id) })
     if (group.tagOnly) group.tagOnly.forEach(id => { if (Item.exists(id)) allItems.push(id) })
-
     group.tags.forEach(tag => {
       allItems.forEach(id => event.add(tag, id))
     })
@@ -244,7 +140,7 @@ ServerEvents.tags('item', event => {
 })
 
 ServerEvents.recipes(event => {
-  // 旧存档兼容：任意已废弃的重复物品可直接 1:1 无序合成转换为标准物品
+  // 旧存档兼容：任意已合并的旧版重复物品均可 1:1 无序转换为唯一标准产物
   UNIFY_GROUPS.forEach(group => {
     if (!group.canonical || !group.duplicates || !Item.exists(group.canonical)) return
     group.duplicates.forEach(dup => {

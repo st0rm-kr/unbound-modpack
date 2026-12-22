@@ -11,6 +11,9 @@ description='''无垠日志 · 个人路线、奖励、追踪与全服巨构概�
 [[mixins]]
 config="unbound_integration.mixins.json"
 
+[[mixins]]
+config="unbound_compat.mixins.json"
+
 [[dependencies.unbound_integration]]
 modId="neoforge"
 type="required"

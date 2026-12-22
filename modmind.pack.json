@@ -119,6 +119,12 @@
       "addedAt": "2026-12-17T14:19:08.866Z"
     },
     {
+      "fileName": "bakeries-1.21.1-NeoForge-1.0.7.jar",
+      "sha256": "34712f6d39a1655ad108f6d15765f544d761fd40ac452a1e52bdf3d75d02de62",
+      "size": 3060025,
+      "addedAt": "2026-12-22T17:23:08.764Z"
+    },
+    {
       "fileName": "balm-neoforge-1.21.1-21.0.68.jar",
       "sha256": "41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5",
       "size": 786009,
@@ -161,6 +167,12 @@
       "addedAt": "2026-12-18T14:12:41.583Z"
     },
     {
+      "fileName": "blueprint-1.21.1-8.2.5.jar",
+      "sha256": "2828d25a79d2ce20b7cf30e9466ec072f25c2cb778577882af3132d290695e22",
+      "size": 1253479,
+      "addedAt": "2026-12-22T17:36:36.973Z"
+    },
+    {
       "fileName": "blur-neoforge-6.3.1+1.21.1.jar",
       "sha256": "292f8a8f7bd29589634b574a9e61f9a08f4ed9417d39f32f5b55b2ac6c22156b",
       "size": 211164,
@@ -179,6 +191,12 @@
       "addedAt": "2026-12-17T14:15:27.506Z"
     },
     {
+      "fileName": "bountifulfares-neoforge-1.21.1-3.1.2.jar",
+      "sha256": "21a4b12198f88d315effdb955777c3cc404afc05a11d6995ecfd20e622a6d5b4",
+      "size": 8320345,
+      "addedAt": "2026-12-22T17:23:08.776Z"
+    },
+    {
       "fileName": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
       "sha256": "9f6581823c2449dde4ac1e9b4f5a7cc226c42e058e656741ab392f714f443971",
       "size": 1575450,
@@ -195,6 +213,12 @@
       "sha256": "63155a951c6abc2dc76a9259fdbf721edeaa840890d1ec2813b76c25b282f4e7",
       "size": 112797,
       "addedAt": "2026-12-18T18:15:09.960Z"
+    },
+    {
+      "fileName": "butchercraft-2.6.5.jar",
+      "sha256": "04012924618c2321355de5c4ffb2fe40870a3bc31148ca83329a8705cbcb3f29",
+      "size": 1981194,
+      "addedAt": "2026-12-22T17:23:08.757Z"
     },
     {
       "fileName": "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
@@ -225,6 +249,12 @@
       "sha256": "37fcbec5dc8de45334e8d6d743413d088e422edc86fbebfd8529a128388fe42d",
       "size": 1060695,
       "addedAt": "2026-12-17T14:21:16.379Z"
+    },
+    {
+      "fileName": "chefsdelight-1.0.6.jar",
+      "sha256": "e89ccae883669019178c4c157489dff68382e6f9001b8067f1cee06b5b8b4ba2",
+      "size": 98747,
+      "addedAt": "2026-12-22T17:23:08.731Z"
     },
     {
       "fileName": "cloth-config-15.0.166-neoforge.jar",
@@ -275,6 +305,12 @@
       "addedAt": "2026-12-22T05:53:27.471Z"
     },
     {
+      "fileName": "corn_delight-1.1.8-1.21.1.jar",
+      "sha256": "11d0b14d31e25a1ba84e14f005008aeedbd9d059843b6e5ec6017c54ae8523ff",
+      "size": 163806,
+      "addedAt": "2026-12-22T17:29:01.352Z"
+    },
+    {
       "fileName": "coroutil-neoforge-1.21.0-1.3.8.jar",
       "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826",
       "size": 63981,
@@ -311,6 +347,12 @@
       "addedAt": "2026-12-17T14:22:20.759Z"
     },
     {
+      "fileName": "cratedelight-26.07.01-1.21-neoforge.jar",
+      "sha256": "a530f387b2fc973dc730e07b516fd6d01cd9917979525ee507c62bea06d433b2",
+      "size": 202120,
+      "addedAt": "2026-12-22T17:23:08.734Z"
+    },
+    {
       "fileName": "Create Encased-1.21.1-1.10.1-fix1.jar",
       "sha256": "4dc71dd8620465d89b9914761c5d133e246d1eeadd8d648cba53e094982f0f28",
       "size": 3396620,
@@ -341,10 +383,22 @@
       "addedAt": "2026-12-16T16:59:48.616Z"
     },
     {
+      "fileName": "create_ratatouille-1.21.1-1.4.1.jar",
+      "sha256": "3041ed0735e79422baad67a837dfd25dd42395e4921fe57c54fc1b40a8c83e97",
+      "size": 953233,
+      "addedAt": "2026-12-22T17:23:08.745Z"
+    },
+    {
       "fileName": "create-1.21.1-6.0.10.jar",
       "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
       "size": 19123767,
       "addedAt": "2026-12-13T15:10:07.952Z"
+    },
+    {
+      "fileName": "create-central-kitchen-2.6.2b.jar",
+      "sha256": "5b9ad4df5b53a6c2450f52dfacd58ad51d77ca5ca562547aeec7601c9f9ec192",
+      "size": 511818,
+      "addedAt": "2026-12-22T17:23:08.738Z"
     },
     {
       "fileName": "create-enchantment-industry-2.4.2.jar",
@@ -377,10 +431,22 @@
       "addedAt": "2026-12-19T05:14:48.348Z"
     },
     {
+      "fileName": "createcafe-1.4.3.jar",
+      "sha256": "ee8b0f78812d6a97aab0c1416ee599a538ebeac8456b1e494d06a48fbe9eff14",
+      "size": 390889,
+      "addedAt": "2026-12-22T17:23:08.736Z"
+    },
+    {
       "fileName": "CreateDragonsPlus-1.11.9.jar",
       "sha256": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a",
       "size": 1085674,
       "addedAt": "2026-12-16T17:48:08.214Z"
+    },
+    {
+      "fileName": "creategearsandtavern-1.2.0-1.21.1.jar",
+      "sha256": "357e0d456130b7d4ab863e844565809a660a9d1de87432a04817cab745989aa2",
+      "size": 160470,
+      "addedAt": "2026-12-22T17:23:08.732Z"
     },
     {
       "fileName": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
@@ -401,6 +467,12 @@
       "addedAt": "2026-12-17T15:28:03.572Z"
     },
     {
+      "fileName": "cuisinedelight-1.2.11.jar",
+      "sha256": "cb010dfcccb775c291530b52855a60408c4693d846d8da97e3d7f140dd04f819",
+      "size": 904001,
+      "addedAt": "2026-12-22T17:23:08.744Z"
+    },
+    {
       "fileName": "culturaldelights-1.21.1-0.19.8.jar",
       "sha256": "3d9a370d90faa6d9e9437f6aefd87158fa8890ef60a16037b565fe3d4f2e77fc",
       "size": 1004043,
@@ -419,6 +491,12 @@
       "addedAt": "2026-12-17T14:15:27.507Z"
     },
     {
+      "fileName": "delightlib-26.05.18-1.21-neoforge.jar",
+      "sha256": "12cec5fe907a23a975898948352868d5cbcf5fd5cab7aad415750becdcc7c5c4",
+      "size": 59438,
+      "addedAt": "2026-12-22T17:47:06.306Z"
+    },
+    {
       "fileName": "DetailArmorBarReconstructed-5.0.2+1.21.1-neoforge.jar",
       "sha256": "53f3de151a266e17937bdde0d08c7c27b9db4c6bde3a36754f54b224f0feebf1",
       "size": 98043,
@@ -431,10 +509,22 @@
       "addedAt": "2026-12-17T15:29:15.886Z"
     },
     {
+      "fileName": "displaydelight-1.7.0.jar",
+      "sha256": "4a77575139aa2fd1e1887243461e4f5cf1a532ac0a3a4d3a80c469d07a6df55c",
+      "size": 1144367,
+      "addedAt": "2026-12-22T17:23:08.748Z"
+    },
+    {
       "fileName": "dndlns_automobility_hitboxes_fix-1.6.4-neoforge-1.21.1.jar",
       "sha256": "062252f1d152b5fc38740557f34133ed12970020f57e7c683c7763e50b55345c",
       "size": 50701,
       "addedAt": "2026-12-20T05:17:38.213Z"
+    },
+    {
+      "fileName": "DumplingsDelightRewrapped-1.21.1-1.4.1.jar",
+      "sha256": "e9f512ebc644d4071d2817d38772a21617279a33b85560f9c84e948df69cea39",
+      "size": 323563,
+      "addedAt": "2026-12-22T17:23:08.735Z"
     },
     {
       "fileName": "DungeonsArise-1.21.1-2.1.68-release.jar",
@@ -497,6 +587,12 @@
       "addedAt": "2026-12-17T14:20:29.165Z"
     },
     {
+      "fileName": "expandeddelight-0.1.4.jar",
+      "sha256": "35e9f833432a7a7d25c24e85289a6f58e2cbe2e1cf43b9c0cfef7d5752d04394",
+      "size": 547554,
+      "addedAt": "2026-12-22T17:23:08.740Z"
+    },
+    {
       "fileName": "ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
       "sha256": "71e7b47bd88c9c210d7c06fe5276736fc2e225e869778216537d584e6d1faf24",
       "size": 174668,
@@ -530,7 +626,7 @@
       "fileName": "FarmersDelight-1.21.1-1.3.4.jar",
       "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
       "size": 3160490,
-      "addedAt": "2026-12-13T13:35:47.741Z"
+      "addedAt": "2026-12-22T17:29:01.354Z"
     },
     {
       "fileName": "farmersrespite-1.21.1-3.0.1.jar",
@@ -573,6 +669,12 @@
       "sha256": "b7bcbe77c02e6458e458ff6b767d8069bff3cea9fbe56dfdb3f9ec04c99bbe3b",
       "size": 5294990,
       "addedAt": "2026-12-17T15:28:52.933Z"
+    },
+    {
+      "fileName": "fruitsdelight-1.2.14+2.jar",
+      "sha256": "d232020cd52323d90b4611b2e919ae64f5f10031bc0c428a26ea8a5de30149c7",
+      "size": 1929472,
+      "addedAt": "2026-12-22T17:23:08.757Z"
     },
     {
       "fileName": "ftb-chunks-neoforge-2101.1.25.jar",
@@ -621,6 +723,12 @@
       "sha256": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
       "size": 2392720,
       "addedAt": "2026-12-17T14:42:10.252Z"
+    },
+    {
+      "fileName": "gan_delight_reborn-2.3.04-neoforge-1.21.1.jar",
+      "sha256": "34846574753ae787c0fbbf6914660a393e62b42b83e596f02530eebd105a95d1",
+      "size": 2255504,
+      "addedAt": "2026-12-22T17:23:08.760Z"
     },
     {
       "fileName": "GatewaysToEternity-1.21.1-5.1.0.jar",
@@ -731,6 +839,12 @@
       "addedAt": "2026-12-19T05:14:48.344Z"
     },
     {
+      "fileName": "immortalers_delight-1.21.1-neoforge-1.0.10.jar",
+      "sha256": "b6e5bf7d9eb4471cadc6e27ff356859c8dc98d5fca68a7c3c4a5417ad449a4a2",
+      "size": 3213540,
+      "addedAt": "2026-12-22T17:23:08.765Z"
+    },
+    {
       "fileName": "Incendium_1.21.x_v5.4.4.jar",
       "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4",
       "size": 4267528,
@@ -797,6 +911,30 @@
       "addedAt": "2026-12-17T14:21:16.378Z"
     },
     {
+      "fileName": "kaleidoscope_chinesefood-1.2.1-neoforge+1.21.1.jar",
+      "sha256": "77b84d42680d0c35f04543ddaa09e13be61cbc0b86f9e9190c291c70201a490e",
+      "size": 5090669,
+      "addedAt": "2026-12-22T17:23:08.771Z"
+    },
+    {
+      "fileName": "kaleidoscope_world_liquor-1.2.1-neoforge+1.21.1.jar",
+      "sha256": "7bc1ec821b3c29cf6b2173eb58ca3c531a57a0c91efedf112c638b7524f3af67",
+      "size": 2713157,
+      "addedAt": "2026-12-22T17:23:08.762Z"
+    },
+    {
+      "fileName": "kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
+      "sha256": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
+      "size": 3696498,
+      "addedAt": "2026-12-22T17:23:08.767Z"
+    },
+    {
+      "fileName": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+      "sha256": "03f35e1e614953b22cd1f5e34345613f3a6a283bf1b1c99659b57d58970edeff",
+      "size": 1708047,
+      "addedAt": "2026-12-22T17:23:08.754Z"
+    },
+    {
       "fileName": "konkrete_neoforge_1.9.9_MC_1.21.jar",
       "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
       "size": 618842,
@@ -845,6 +983,54 @@
       "addedAt": "2026-12-17T14:15:27.506Z"
     },
     {
+      "fileName": "letsdo-bakery-neoforge-2.1.12.jar",
+      "sha256": "d7d433ff15b8cd1d721d67d3c51f07b1b6ba9e366db75387573e14b1729b7231",
+      "size": 1087926,
+      "addedAt": "2026-12-22T17:23:08.747Z"
+    },
+    {
+      "fileName": "letsdo-beachparty-neoforge-2.1.7.jar",
+      "sha256": "8832077488168f09c66cde1487f021e29fc9bf3460ed90e0501539e79e4b41b1",
+      "size": 7843285,
+      "addedAt": "2026-12-22T17:23:08.776Z"
+    },
+    {
+      "fileName": "letsdo-candlelight-neoforge-2.1.17.jar",
+      "sha256": "a183fbe01d753de56fa0ca260829f64bdac68c34e4932b6e2947938825c46345",
+      "size": 2499459,
+      "addedAt": "2026-12-22T17:23:08.761Z"
+    },
+    {
+      "fileName": "letsdo-farm_and_charm-neoforge-1.1.31.jar",
+      "sha256": "69a101a24a4bf1230197bda31ad179b25c09a49968b680f7b6ec381fa3b0b7e8",
+      "size": 2881634,
+      "addedAt": "2026-12-22T17:23:08.763Z"
+    },
+    {
+      "fileName": "letsdo-foundation-neoforge-1.1.0.jar",
+      "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+      "size": 784047,
+      "addedAt": "2026-12-22T17:23:08.743Z"
+    },
+    {
+      "fileName": "letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "sha256": "c84a3479d520e7a3da3f87272176ac9f3b2308ccc81cac3c51a4aac81c91406a",
+      "size": 760078,
+      "addedAt": "2026-12-22T17:23:08.743Z"
+    },
+    {
+      "fileName": "letsdo-meadow-neoforge-1.4.13.jar",
+      "sha256": "76be6881cdd99b47121248cc6f575078b210529b1b517da51df2eebfe311c7e8",
+      "size": 2297420,
+      "addedAt": "2026-12-22T17:23:08.760Z"
+    },
+    {
+      "fileName": "letsdo-vinery-neoforge-1.5.7.jar",
+      "sha256": "00b84c5a8b4521dbb0410544c8e5739da228fe1786ccfd5b3d267bbe0a8dfc2e",
+      "size": 2103881,
+      "addedAt": "2026-12-22T17:23:08.759Z"
+    },
+    {
       "fileName": "libIPN-neoforge-1.21.1-6.6.3.jar",
       "sha256": "98f061ba69d31764fa10ab7810ca49062633e107a6b261ba3b66dc25ba5fef7b",
       "size": 626146,
@@ -869,6 +1055,12 @@
       "addedAt": "2026-12-17T14:42:10.249Z"
     },
     {
+      "fileName": "lodestone-1.21.1-1.8.2.jar",
+      "sha256": "cc961af6a77391628378c1c838e521415fa895062b13def493d27234ca527f3e",
+      "size": 818829,
+      "addedAt": "2026-12-22T17:47:06.307Z"
+    },
+    {
       "fileName": "lootr-neoforge-1.21.1-1.11.38.128.jar",
       "sha256": "88d46dc29d9f269ece5d1887113ae82bf5612200627adc80c7d504c64dcc404d",
       "size": 1177461,
@@ -879,6 +1071,12 @@
       "sha256": "cd827c46efe61d20fc1fb2aeda1072ecc3e78ca83a2b1ac1516d89863b4dae31",
       "size": 6622898,
       "addedAt": "2026-12-18T18:14:43.629Z"
+    },
+    {
+      "fileName": "luncheon-meat-s-delight-1.0.7-neoforge-1.21.1.jar",
+      "sha256": "011094d71f59bcc44858c96aa3ae0ad7b368eb9327e233c056340ed049e88d0e",
+      "size": 236013,
+      "addedAt": "2026-12-22T17:23:08.734Z"
     },
     {
       "fileName": "make_bubbles_pop-0.4.0-beta.2-neoforge-mc1.21-1.21.1.jar",
@@ -911,6 +1109,12 @@
       "addedAt": "2026-12-17T14:42:10.248Z"
     },
     {
+      "fileName": "minersdelight-1.21.1-1.4.5.jar",
+      "sha256": "616881ef219807f24962a461afa1fe10eab7989099779b4650bbceca48213344",
+      "size": 390203,
+      "addedAt": "2026-12-22T17:23:08.736Z"
+    },
+    {
       "fileName": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
       "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
       "size": 643128,
@@ -941,6 +1145,12 @@
       "addedAt": "2026-12-18T18:02:06.583Z"
     },
     {
+      "fileName": "moredelight-26.05.20a-1.21-neoforge.jar",
+      "sha256": "7b261107157f8fc3273bf75707dbf4b32e3f7d4c1ca116f4bad8b45984ccd83a",
+      "size": 141933,
+      "addedAt": "2026-12-22T17:23:08.733Z"
+    },
+    {
       "fileName": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
       "size": 73938,
@@ -953,10 +1163,22 @@
       "addedAt": "2026-12-18T14:12:41.599Z"
     },
     {
+      "fileName": "muffins_ovenapi-neoforge-1.21.1+0.1.0.jar",
+      "sha256": "b866d323c0a7bff361398a4980c754e038c45505944e476226da50563915f480",
+      "size": 117113,
+      "addedAt": "2026-12-22T17:23:08.732Z"
+    },
+    {
       "fileName": "MyNethersDelight-1.21.1-1.10.4.1.jar",
       "sha256": "4ad1462d5826e66569574cd0353dc8f7d10e54ac2a86fcb6350895861d0964e8",
       "size": 905059,
       "addedAt": "2026-12-17T15:28:52.928Z"
+    },
+    {
+      "fileName": "mysterious_mountain_lib-1.3.16-1.21.1.jar",
+      "sha256": "6010a3ba353a3f88343630bc053250105df49b331dfcdd254810fbb46ef7f8a4",
+      "size": 293541,
+      "addedAt": "2026-12-22T17:36:36.973Z"
     },
     {
       "fileName": "naturalist-2.0.7-neoforge-1.21.1.jar",
@@ -975,6 +1197,30 @@
       "sha256": "0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c",
       "size": 224657,
       "addedAt": "2026-12-17T14:17:56.482Z"
+    },
+    {
+      "fileName": "neapolitan-1.21.1-6.0.1.jar",
+      "sha256": "82e104afc49887134fb0f74e6b3d3bc827fe1f88ea3d14836c2701218a1071d9",
+      "size": 4966177,
+      "addedAt": "2026-12-22T17:23:08.770Z"
+    },
+    {
+      "fileName": "neoforge-dungeonsdelight-1.21.1-1.5.2.jar",
+      "sha256": "d3c2e2ab54d840d314528fcb21b97f171559cb39efe9d56c233045fe0262b041",
+      "size": 7079620,
+      "addedAt": "2026-12-22T17:23:08.774Z"
+    },
+    {
+      "fileName": "neoforge-runiclib-1.21.1-5.0.7.jar",
+      "sha256": "a6ce49f1025b257437ab4ed88551faa78fe22b863dfa18897c712a1ebba2af86",
+      "size": 175793,
+      "addedAt": "2026-12-22T17:29:01.352Z"
+    },
+    {
+      "fileName": "nexuslib-neoforge-1.21.1-1.2.3.jar",
+      "sha256": "8f9ca0f283b845c0d6d62103ecf31cf59e0509ce2d2f25b56a99d58bdfc0ef14",
+      "size": 182964,
+      "addedAt": "2026-12-22T17:29:01.352Z"
     },
     {
       "fileName": "noisium-neoforge-2.7.0+mc1.21-1.21.1.jar",
@@ -1175,6 +1421,12 @@
       "addedAt": "2026-12-19T12:37:23.253Z"
     },
     {
+      "fileName": "rusticdelight-neoforge-1.21-1.7.1.jar",
+      "sha256": "ad3d796132984a8d06184d7c9543d6f8b87df4dac33a5dd9b8f124e95afe6801",
+      "size": 1031957,
+      "addedAt": "2026-12-22T17:23:08.746Z"
+    },
+    {
       "fileName": "Searchables-neoforge-1.21.1-1.0.2.jar",
       "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
       "size": 77326,
@@ -1221,6 +1473,12 @@
       "sha256": "ba10444a9ad39e84976b731a1048ee97ab16f378a1a0e71f4a3f3f817f774bd8",
       "size": 1905793,
       "addedAt": "2026-12-17T14:20:29.163Z"
+    },
+    {
+      "fileName": "sliceanddice-4.3.4-neoforge.jar",
+      "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201",
+      "size": 1356389,
+      "addedAt": "2026-12-22T17:23:08.750Z"
     },
     {
       "fileName": "smoothswapping-0.9.3.2-1.21.1-neoforge.jar",
@@ -1337,6 +1595,12 @@
       "addedAt": "2026-12-17T14:19:08.817Z"
     },
     {
+      "fileName": "ThaisDelight-neoforge-1.21.1+2.0.3.jar",
+      "sha256": "b685a7027cc06c3a9d90a1b4963e699fde1613964b54b59fc7afcd3bba5e97f4",
+      "size": 1727989,
+      "addedAt": "2026-12-22T17:23:08.754Z"
+    },
+    {
       "fileName": "titanium-1.21-4.0.56.jar",
       "sha256": "1484deb188aa48ce52a321f1dbd08db6b8ae1e604a4bc3148cdf0db460f9bea7",
       "size": 613233,
@@ -1367,10 +1631,22 @@
       "addedAt": "2026-12-19T12:19:53.848Z"
     },
     {
+      "fileName": "ubesdelight-neoforge-1.21.1-0.4.16.jar",
+      "sha256": "37cbfc2dd141f98ea3dede5720f5f93278ee3c791f18c37f5bdc813ae222b276",
+      "size": 962089,
+      "addedAt": "2026-12-22T17:23:08.745Z"
+    },
+    {
       "fileName": "unbound-neoforge-1.21.1-0.18.2.jar",
       "sha256": "3275c013635a52e5797f7e71ca94f5f3715a6d0f5541dfae7ce63d28a2b2f117",
       "size": 39986925,
       "addedAt": "2026-12-13T12:07:01.644Z"
+    },
+    {
+      "fileName": "vintagedelight-kots-0.3.3.jar",
+      "sha256": "7f8389a772c321a5ee9303dada66a86922fdc7472d4ab0febf970d1bb57fb3a9",
+      "size": 1294752,
+      "addedAt": "2026-12-22T17:23:08.749Z"
     },
     {
       "fileName": "ViScriptShop-neoforge-1.21.1-1.2.5.jar",
@@ -1437,6 +1713,12 @@
       "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f",
       "size": 1118651,
       "addedAt": "2026-12-17T15:28:03.568Z"
+    },
+    {
+      "fileName": "youkaishomecoming-3.0.8.jar",
+      "sha256": "1364a94d5ff4cce18284c8a824626623a629b62056eb557aaf89779f6f4da752",
+      "size": 2543939,
+      "addedAt": "2026-12-22T17:23:08.761Z"
     },
     {
       "fileName": "YungsApi-1.21.1-NeoForge-5.1.9.jar",

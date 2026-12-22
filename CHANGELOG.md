@@ -4,6 +4,27 @@
 
 ---
 
+## [0.3.0] - 2026-12-23
+
+大型美食生态里程碑更新（`0.3.0` · **究极满汉全席版**），全面对齐并超越 `Create-Delight-Remake` 的美食体量，全包升级至 **295 个 Mod**，实机 Spice of Life 图鉴收录达 **2,817 种可食用食物**（不含 `Quality Food` 星级占格，另含料理乐事自由炒锅动态组合菜肴）。
+
+### 🍜 核心新增（39 款美食/烹饪/酿酒/烘焙/机械烹饪模组 + 6 款前置库）
+- **中华与东方料理大满贯**：`Kaleidoscope Cookery（森罗厨房 1.7.0）`、`KaleidoscopeChineseFood（森罗中餐 1.2.1）`、`Kaleidoscope Tavern（森罗酒馆 1.2.0）`、`Kaleidoscope World Liquor（森罗世界名酒 1.2.1）`、`Dumplings Delight Rewrapped（饺子乐事 1.4.1）`、`Youkai's Homecoming（妖怪们的归家 3.0.8）`、`Cuisine Delight（料理乐事自由炒锅 1.2.11）`、`[GD] Gan Delight Reborn（赣味乐事 2.3.04）`。
+- **水果 / 甜品 / 冰淇淋 / 奶茶 / 欧式庄园烘焙**：`Fruits Delight（水果乐事 1.2.14）`、`Neapolitan（那不勒斯风味 6.0.1）`、`Bakeries（专业烘焙坊 1.0.7）`、`Create Cafe（机械动力咖啡馆 1.4.3）`、`Bountiful Fares（丰饶佳肴 3.1.2）`、`Ube's Delight（紫薯乐事 0.4.16）`、`Muffin's Thai's Delight（泰式乐事 2.0.3）`、`Rustic Delight（田园乐事 1.7.1）`、`Expanded Delight（拓展乐事 0.1.4）`、`[Let's Do]` 全家桶（`Farm & Charm`、`Bakery`、`Vinery`、`Candlelight`、`HerbalBrews`、`Beachparty`、`Meadow`）。
+- **机械动力食品加工自动化**：`Create: Central Kitchen（中央厨房 2.6.2b）`、`Create: Ratatouille（料理鼠王 1.4.1）`、`Create Slice & Dice（切片切丁 4.3.4）`、`Create: Gears and Tavern（齿轮与酒馆 1.2.0）`。
+- **冒险 / 肉类 / 发酵 / 摆盘体验**：`Butchercraft（屠宰工艺 2.6.5）`、`Dungeon's Delight（地牢乐事 1.5.3）`、`Miner's Delight +（矿工乐事 1.4.5）`、`Vintage Delight（复古乐事 0.3.3）`、`Corn Delight（玉米乐事 1.1.8）`、`More Delight（更多乐事 26.05.20a）`、`Luncheon Meat's Delight（午餐肉乐事 1.0.7）`、`Immortalers Delight（长生乐事 1.0.10）`、`Display Delight（3D 摆盘 1.7.0）`、`Chef's Delight（厨师村民 1.0.6）`、`Crate Delight（箱装乐事 26.07.01）`。
+- **原创 KubeJS「中华街头名小吃」（16 款，配 16×16 像素图标与双语名称）**：**手工宽板面、安徽牛肉板面、武汉热干面、柳州螺蛳粉、西安腊汁肉夹馍、天津煎饼果子、上海鲜肉小笼包、重庆麻辣毛肚火锅、老北京冰糖葫芦、扬州炒饭、川味麻婆豆腐、宫保鸡丁、金汤酸菜鱼、广式叉烧包、铁板烤鱿鱼串、冰镇老北京酸梅汤**，全配方接入统一 `#c:...` 食材标签。
+
+### 🛠️ 跨模组深度兼容与全量同类物品统一
+- **严格执行「同类物品合并」铁律（扩展至 124 组 / 193 项重复原料）**：
+  - 自动统一 10 种盐、8 种面粉、5 种面团、5 种玉米与 4 种玉米粒、6 种黄油、6 种奶酪切片与 5 种奶酪轮、5 种咖啡豆、4 种番茄/花生/椰子/食用油、5 种醋，以及洋葱/水稻/大蒜/生姜/辣椒/茄子/黄瓜/生菜/芹菜/燕麦/芋头/草莓/蓝莓/蔓越莓/红葡萄/柠檬/橙子/芒果/榴莲/樱桃/豆腐/酱油/培根/香肠/鱿鱼/螃蟹/虾/金属板锭等全部重合原料。
+  - 实机统一 **1,200 个配方** 中的 **1,540 处输入** 与 **286 处输出**；所有 Mod 原有获取/种植/加工途径零删减，老存档均提供 `unbound_unify:` 1:1 转换配方。
+- **自研跨模组底层兼容补丁（`UnboundCompatMixinPlugin` / `unbound_compat.mixins.json`）**：
+  - `FarmersDelightModTagsCompatMixin`：恢复 `ModTags.CABBAGE_ROLL_INGREDIENTS` 静态字段，使 `Youkai's Homecoming 3.0.8` 完美兼容 `Farmer's Delight 1.3.4`。
+  - `BlockEntityTypeDeferredSetGuardMixin`：为 `Muffin's Thai's Delight` 的 `BlockEntityTypeMixin` 增加 `Placebo DeferredSet` 安全防护，确保与 `Apotheosis`、`Hostile Neural Networks` 零冲突启动。
+
+---
+
 ## [0.2.2] - 2026-12-23
 
 ### 🛠️ 修复客户端物品渲染崩溃与缺失贴图

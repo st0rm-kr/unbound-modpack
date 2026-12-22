@@ -11,11 +11,12 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.2.2-blueviolet?style=for-the-badge" alt="Version 0.2.2" />
+  <img src="https://img.shields.io/badge/Version-0.3.0-blueviolet?style=for-the-badge" alt="Version 0.3.0" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-248-ff69b4?style=for-the-badge" alt="248 Mods" />
+  <img src="https://img.shields.io/badge/Mods-295-ff69b4?style=for-the-badge" alt="295 Mods" />
+  <img src="https://img.shields.io/badge/Foods-2817%2B%20Dishes-ff8c00?style=for-the-badge" alt="2817+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
 </p>
@@ -37,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.2.2`**（修复 `FramedBlocks` 双拼方块 JEI 渲染崩溃并补全全部巨构御膳贴图；含全包重复物品统一、`Pocket Bosses · 口袋首领` 与懒人厨房）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.3.0`**（重磅实装 **究极满汉全席美食拓展**：295 个 Mod、**2,817 种可食用食物**、森罗中餐/妖怪归家/水果甜品/机械动力烹饪产线/16 款原创中华街头名小吃含安徽牛肉板面，并完成 124 组 / 1,200 配方全量同类原料统一）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
