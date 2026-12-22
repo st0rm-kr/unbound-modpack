@@ -11,13 +11,13 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.1.5-blueviolet?style=for-the-badge" alt="Version 0.1.5" />
+  <img src="https://img.shields.io/badge/Version-0.2.0-blueviolet?style=for-the-badge" alt="Version 0.2.0" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-246-ff69b4?style=for-the-badge" alt="246 Mods" />
+  <img src="https://img.shields.io/badge/Mods-248-ff69b4?style=for-the-badge" alt="248 Mods" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
-  <img src="https://img.shields.io/badge/Self--Authored%20Mods-4-ff7f50?style=for-the-badge" alt="4 Self-Authored Mods" />
+  <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.1.5`**，整合包仍在持续打磨与内容扩展中！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.2.0`**（重磅实装自研独立模组 **Pocket Bosses · 口袋首领** 与 **懒人厨房 Cooking for Blockheads**）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
@@ -53,6 +53,7 @@
 - [🏗️ 自研太空巨构与实机展示](#️-自研太空巨构与实机展示)
   - [六大硬科幻垂直轨道巨构](#六大硬科幻垂直轨道巨构)
   - [环世界 · 量子磁悬浮电梯 · Voxy 顶级光影](#环世界--量子磁悬浮电梯--voxy-顶级光影)
+  - [🐉 自研独立模组：Pocket Bosses（口袋首领）](#-自研独立模组pocket-bosses口袋首领)
 - [🧭 双轨引导：无垠日志 × FTB 模组百科](#-双轨引导无垠日志--ftb-模组百科)
 - [🧩 核心模组生态](#-核心模组生态)
   - [🚀 星际航天与自研模组](#-星际航天与自研模组)
@@ -72,7 +73,8 @@
 
 ## ✨ 核心特色
 
-1. **四大自研原创模组深度驱动** — 自主研发 `unbound_mega`、`unbound_equipment`、`unbound_integration`、`unbound_mega_api` 四个完整 NeoForge 模组，将原版 **Unbound** 星际航天体验与全包工业、巨构、装备与任务无缝融合。
+1. **五大自研原创模组深度驱动** — 自主研发 `unbound_mega`、`unbound_equipment`、`unbound_integration`、`unbound_mega_api` 与全新独立社区级模组 **`pocketbosses`（口袋首领）**，将原版 **Unbound** 星际航天体验与全包工业、巨构、萌宠、装备与任务无缝融合。
+2. **全新自研「Pocket Bosses · 口袋首领」萌宠与 3D 终极技体系** — 首次击败全包 24 种 Boss（支持拓展至 32 种 + 数据包自定义，按已安装 Mod 严格增量激活、零硬依赖）必掉专属宠物蛋，孵化 Q 版 3D 发光眼瞳小 Boss 随行助战：支持蹲下/跟随、冰系踏水成冰/火系攻击燃烧等特色被动、`V` 键释放 32 种独立 3D 几何发光大招、阵亡化为可丢弃昏迷物品，右键放地后用金苹果触发金色光柱浮空复活！
 2. **六座独一无二的硬科幻多层巨构** — 告别千篇一律的方块盒子！每座巨构（近地双环星港、戴森聚能塔、虫洞裂隙锚塔、恒星奇点熔炉、地幔穿刺钻井、轨道采集港）均拥有专属垂直分区（指挥区、生活区、观景区、能源/钻探核心、开放式星舰停机坪），支持全服联机协同共建。
 3. **宜居环世界维度 & 星舰自由起降** — 原创无刷怪干扰的超级宜居环世界维度，完整接入 Unbound 航天体系：驾驶星舰冲出天穹即可直入太阳系，在深空中回望环绕恒星的宏伟巨环，随时自由泊回。
 4. **自研量子磁悬浮电梯** — 专为多层空间站与垂直基地打造：垂直对齐自动组网（±128 格），站立按空格/潜行丝滑升降，右键弹出极简数字楼层盘一键直达，附带平滑升降动画与专属光效 HUD。
@@ -156,6 +158,37 @@
   </tr>
 </table>
 
+### 🐉 自研独立模组：Pocket Bosses（口袋首领）
+
+支持按已安装模组动态激活（UNBOUND 精确激活 24 只 Boss，零第三方硬依赖，亦已独立成库），内置 32 款 Q 版 3D 模型与 32 种专属 3D 技能特效：
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/readme/pocket_bosses_lineup.png" alt="Q版首领萌宠阵容" />
+      <br /><b>🐾 Q 版 3D 首领萌宠与夜间自发光眼瞳</b><br />
+      <sub>首杀必掉宠物蛋孵化驯服 · 右键切换坐下/跟随 · 冰系踏水成冰、火系攻击点燃</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/readme/pocket_bosses_codex.png" alt="首领图鉴" />
+      <br /><b>📘 首领图鉴（O 键 · 24 / 24 动态解锁）</b><br />
+      <sub>支持未解锁剪影模式、按来源 Mod 筛选、3D 旋转预览、主宠切换与仅外观开关</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/readme/pocket_bosses_vfx_lotus.png" alt="3D 终极技能特效" />
+      <br /><b>✨ 32 种专属 3D 终极技能特效（V 键施放）</b><br />
+      <sub>独立 3D 发光几何体（龙息法阵、焰魔炽盾斩、虚空碑阵、虚空之花莲花等）不破坏地形</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/readme/pocket_bosses_revival.png" alt="昏迷放地与金光浮空复活" />
+      <br /><b>🌟 昏迷放地 × 金苹果金光浮空复活</b><br />
+      <sub>零血掉落可自由丢弃的昏迷物品 · 右键放平躺地 · 金苹果召唤金光柱缓缓浮空苏醒</sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 🧭 双轨引导：无垠日志 × FTB 模组百科
@@ -169,11 +202,12 @@
 
 ## 🧩 核心模组生态
 
-> 全包共精选 **246 个 Mod**（含 4 个自研模组），完整版本锁定清单见 [`modmind.modpack.lock.json`](modmind.modpack.lock.json)。
+> 全包共精选 **248 个 Mod**（含 5 个自研模组），完整版本锁定清单见 [`modmind.modpack.lock.json`](modmind.modpack.lock.json)。
 
 ### 🚀 星际航天与自研模组
 - **Unbound** — 观星测绘、火箭登月、星舰船坞、太阳系与跨星系深空航行
 - **Dyson Cube Project（戴森方块计划）** — 发射太阳帆与戴森节点，捕获恒星能量
+- **Pocket Bosses（口袋首领 · 自研独立模组）** — 首杀 Boss 必掉 Q 版 3D 萌宠蛋、按已装 Mod 严格增量激活（内置 32 只精选 Boss + 数据包拓展）、冰/火等全套元素被动、`V` 键 32 种专属 3D 终极技能特效、可丢弃昏迷物品右键放地与金苹果金光浮空复活、预留完整养成/装备/食物 API
 - **Unbound Mega / API（自研）** — 六大垂直轨道巨构、宜居环世界维度、全息星图指挥沙盘、太空电梯、质量投射器、轨道空投物流、行星物流穿梭坪、量子磁悬浮电梯、轨道战术呼叫终端
 - **Unbound Equipment（自研）** — 恒星扫描仪、装备改装台、护目镜/热盾/相移/矢量飞行模块与无垠终极战甲
 - **Unbound Integration（自研）** — 无垠日志星盘任务引擎、46 格扩展饰品栏、光影/DLSS/Voxy/C2ME 深度兼容补丁与统一汉化
@@ -188,7 +222,7 @@
 - **Boss 悬赏与波次试炼**：`L_Ender's Cataclysm`（末世劫）、`Mowzie's Mobs`（莫兹生物）、`Bosses of Mass Destruction`（毁灭巨兽）、`Block Factory's Bosses`、`Gateways to Eternity`（永恒之门 · ATM 同款波次传送门挑战）
 
 ### 🌾 田园美食、生态与载具
-- **美食与农业**：`Farmer's Delight`（农夫乐事）、`Brewin' And Chewin'`、`Farmer's Respite`、`Barbeque's Delight`、`Cultural Delights`、`Hearth & Harvest`、`Crabber's Delight`、`Ocean's Delight`、`My Nether's Delight`、`End's Delight`、`Hybrid Delights`、`L_Ender's Delight`、`Naturalist Feast`、`Ribbits Delight`、`Spice of Life: Carrot Edition`、`Shipping Box`（售货箱商路）
+- **美食与农业**：`Cooking for Blockheads`（懒人厨房 · 多方块联动厨房与一键烹饪书）、`Farmer's Delight`（农夫乐事）、`Brewin' And Chewin'`、`Farmer's Respite`、`Barbeque's Delight`、`Cultural Delights`、`Hearth & Harvest`、`Crabber's Delight`、`Ocean's Delight`、`My Nether's Delight`、`End's Delight`、`Hybrid Delights`、`L_Ender's Delight`、`Naturalist Feast`、`Ribbits Delight`、`Spice of Life: Carrot Edition`、`Shipping Box`（售货箱商路）
 - **生态与探索**：`Tectonic`、`Terralith`、`Incendium`（下界大修）、`Nullscape`（末地大修）、`Towns and Towers`、`When Dungeons Arise + Seven Seas`、`YUNG's Better Dungeons / Mineshafts / Strongholds`、`Lootr`（联机独立战利品）、`Naturalist`、`Hybrid Aquatic`、`Friends&Foes`、`Ribbits`、`Critters & Companions`
 - **陆空载具与居家**：`Automobility`（自由拼装汽车）、`Immersive Aircraft` + `Man of Many Planes`、`Prefab`（一键盖房）、`Building Gadgets 2`、`FramedBlocks`、`Refurbished Furniture`、`Supplementaries`、`Exposure`（胶片相机）、`Hands-On` 沉浸交互全家桶、`Waystones`
 
@@ -213,7 +247,7 @@
 
 ### 安装步骤（`.mrpack`）
 
-1. 前往本仓库的 **Releases** 页面下载最新 **`0.1.5`** 的 `unbound.mrpack` 整合包文件；
+1. 前往本仓库的 **Releases** 页面下载最新 **`0.2.0`** 的 `unbound.mrpack` 整合包文件；
 2. 打开支持 Modrinth `.mrpack` 格式的启动器（推荐 **PCL2**、**HMCL**、**Modrinth App** 或 **Prism Launcher**）；
 3. 直接将 `unbound.mrpack` 拖入启动器窗口，等待自动安装依赖并补全资源；
 4. 在启动器设置中将游戏内存调整为 **8 GB ~ 12 GB**，选择 **Java 21**，点击启动即可！
@@ -241,8 +275,9 @@ unbound/
 ├── CHANGELOG.md                   # 版本更新日志
 ├── modmind.project.json           # 项目元信息
 ├── modmind.pack.json              # 整合包清单与自研模块注册
-├── modmind.modpack.lock.json      # 246 个 Mod 的精确哈希锁文件
-├── modules/                       # 4 个自研 NeoForge 1.21.1 模组完整源码
+├── modmind.modpack.lock.json      # 248 个 Mod 的精确哈希锁文件
+├── modules/                       # 5 个自研 NeoForge 1.21.1 模组完整源码
+│   ├── pocketbosses/              #   Pocket Bosses（口袋首领）独立社区级萌宠与 3D 技能模组
 │   ├── unbound_mega_api/          #   巨构公共 API 与跨模块协议
 │   ├── unbound_mega/              #   六大垂直巨构、环世界、量子电梯、轨道物流与天空渲染
 │   ├── unbound_equipment/         #   宇航服模块改装台与终极战甲体系
