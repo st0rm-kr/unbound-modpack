@@ -16,8 +16,8 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.neoforged.bus.api.*;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.*;
-import net.neoforged.neoforge.event.entity.*;
 import net.neoforged.neoforge.event.entity.living.*;
+import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.neoforge.event.server.*;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import dev.modmind.pocketbosses.api.PetSkillSlot;
@@ -33,8 +33,13 @@ public final class Gameplay {
         e.getRelevantPlayers().forEach(Network::sync);
     }
     @SubscribeEvent public static void stop(ServerStoppedEvent e) { PARTICIPANTS.clear(); }
-    @SubscribeEvent public static void join(EntityJoinLevelEvent e) {
-        if (e.getEntity() instanceof ItemEntity item && item.getItem().is(ModMindEntry.CORE.get())) DormantBossCoreItem.protect(item);
+    // Mob.interact handles name tags and spawn eggs before mobInteract. A resting
+    // companion must keep its name and only accept pickup or the configured catalyst.
+    @SubscribeEvent public static void recoveryInteraction(PlayerInteractEvent.EntityInteract e) {
+        if (e.getTarget() instanceof PocketBossEntity pet && !pet.isAwake()) {
+            e.setCancellationResult(pet.mobInteract(e.getEntity(),e.getHand()));
+            e.setCanceled(true);
+        }
     }
     private static PocketBossEntity activePet(ServerPlayer owner) {
         var data=PlayerCodexData.of(owner);

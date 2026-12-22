@@ -40,6 +40,7 @@ final class ChibiRig {
     }
 
     final Signature type;
+    float restingY=Float.NaN;
     final Bone root=new Bone(0,16,0), head=root.joint("head",0,-5,-.5);
     final List<Bone> arms=new ArrayList<>(),legs=new ArrayList<>(),wings=new ArrayList<>(),
         tails=new ArrayList<>(),orbit=new ArrayList<>();

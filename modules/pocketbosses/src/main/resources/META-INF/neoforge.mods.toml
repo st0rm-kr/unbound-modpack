@@ -6,7 +6,7 @@ license="MIT"
 modId="pocketbosses"
 version="${version}"
 displayName="Pocket Bosses"
-description='''Collect miniature bosses, fight alongside them and rekindle their souls at the Revival Altar. Includes a dynamic field guide and data-driven support for extra bosses.'''
+description='''Collect miniature bosses, fight alongside them and wake fallen companions with a golden apple. Includes a dynamic field guide and data-driven support for extra bosses.'''
 
 [[dependencies.pocketbosses]]
 modId="neoforge"

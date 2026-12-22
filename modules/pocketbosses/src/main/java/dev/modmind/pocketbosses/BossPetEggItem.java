@@ -13,7 +13,8 @@ public final class BossPetEggItem extends Item {
     public BossPetEggItem(Properties p) { super(p); }
     public static ItemStack make(BossDefinition d,UUID owner,boolean core) {
         var stack = new ItemStack(core?ModMindEntry.CORE.get():ModMindEntry.EGG.get());
-        stack.set(ModMindEntry.SNAPSHOT.get(),PetSnapshotComponent.fresh(d.entityId(),owner,d.signature().color));
+        stack.set(ModMindEntry.SNAPSHOT.get(),PetSnapshotComponent.fresh(d.entityId(),owner,d.signature().color,
+            core ? Optional.of(UUID.randomUUID()) : Optional.empty()));
         return stack;
     }
     @Override public InteractionResult useOn(UseOnContext ctx) {

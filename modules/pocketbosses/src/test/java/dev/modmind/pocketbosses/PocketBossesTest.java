@@ -83,6 +83,36 @@ class PocketBossesTest {
         var egg=PetSnapshotComponent.fresh(Signature.IGNIS.entity,null,0xff3300);
         assertEquals(egg,roundTrip(PetSnapshotComponent.CODEC,egg));
     }
+    @Test void knockedOutItemIsOrdinaryLootWithAWholeSnapshot() {
+        var owner=UUID.randomUUID();
+        var core=BossPetEggItem.make(BossRegistry.BUILTINS.getFirst(),owner,true);
+        var issued=core.get(ModMindEntry.SNAPSHOT.get());
+        assertEquals(Optional.of(owner),issued.ownerUuid());
+        assertTrue(issued.identity().isPresent());
+        var saved=new PetSnapshotComponent(Signature.ENDER_DRAGON.entity,Optional.of(UUID.randomUUID()),
+            Optional.of(Component.literal("Daybreak")),PetProgressionData.NEW.addExperience(150).addAffection(9),
+            PetEquipmentInventory.EMPTY.with(PetEquipmentSlot.WEAPON_CORE,new ItemStack(Items.NETHERITE_SWORD)),
+            37,true,0xA052FF,Optional.of(UUID.randomUUID()));
+        core.set(ModMindEntry.SNAPSHOT.get(),saved);
+        var copy=roundTrip(ItemStack.CODEC,core);
+        assertTrue(copy.is(ModMindEntry.CORE.get()));
+        assertEquals(1,copy.getMaxStackSize());
+        assertFalse(copy.has(DataComponents.FIRE_RESISTANT));
+        assertEquals(saved,copy.get(ModMindEntry.SNAPSHOT.get()));
+    }
+    @Test void revivalAnimationTracksSeventyTicksAndInterpolatesBetweenThem() {
+        assertEquals(70,PocketBossEntity.REVIVE_DURATION);
+        assertEquals(0f,Revival.progress(70,0));
+        assertEquals(1f,Revival.progress(0,.5f));
+        assertEquals(0f,Revival.lift(0),1e-5);
+        assertEquals(1.25f,Revival.lift(1),1e-5);
+        for (int tick=0;tick<70;tick++) {
+            float t=Revival.progress(70-tick,.5f);
+            assertEquals((tick+.5f)/70,t,1e-6);
+            assertTrue(Revival.lift(t)>0 && Revival.lift(t)<1.31f);
+            assertTrue(Revival.smooth(t)>Revival.smooth(Revival.progress(70-tick,0)));
+        }
+    }
     @Test void levelGearAndConfigAreAppliedOnce() {
         var stats=PetStatCalculator.calculate(new BossBaseStats(20,4,3,.3,500),11,new PetStatModifier(2,1,2,.8),
             new PetStatCalculator.Multipliers(2,1,1,1,.5));

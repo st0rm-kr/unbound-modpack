@@ -77,16 +77,21 @@ v0.1 focuses on core pet loop + Q-version models + passives + `V` ultimates + re
   - Checks per-pet cooldown (20–30s, scaled by `PetStatCalculator` & config) -> triggers pet's `castAnimationTicks` + executes Boss's authentic signature ultimate aimed along owner's look ray (NO terrain destruction by default; `allowUltimateTerrainDamage = false` in config!).
   - Client HUD renders a sleek compact bottom-right mini-widget ONLY while the player has a following Pocket Boss: displays pet name, HP bar, `V` skill name & circular/bar cooldown timer!
 
-### 3.4 Downed State → Carryable `DormantBossCoreItem` & `RevivalAltarBlock` 3D Ritual
-- **Forced Downed Transformation (Zero Permanent Death)**:
-  - Override `PocketBossEntity.die(DamageSource)` / `LivingDeathEvent`: prevent death loss, play dramatic soul-collapse particle burst + chime, notify owner in chat/actionbar, and spawn a `pocketbosses:dormant_boss_core` item entity carrying the FULL `PetSnapshotComponent` (bossId, customName, ownerUuid, progression, equipment, combat stats).
-  - `DormantBossCoreItem` entity is **fireproof (`fireResistant()`), explosion-immune, never despawns (`setUnlimitedLifetime()`), and if fallen below `minBuildHeight` (void), teleports directly to the owner's inventory or world spawn!**
-- **Revival Altar (`pocketbosses:revival_altar`) + `RevivalAltarBlockEntity` + `RevivalAltarRenderer`**:
-  - Craftable recipe (Smooth Stone + Gold Ingots + Soul Lantern + Amethyst Shard / Ender Pearl).
-  - Right-click altar with `DormantBossCoreItem` -> mounts core floating above the pedestal.
-  - Right-click altar with catalyst (default `minecraft:golden_apple`, configurable) -> starts **100-tick (5-second) 3D Revival Ritual**:
-    - Core levitates upward, spins faster, emits spiraling Boss-themed elemental particles + translucent glowing vertical energy pillar rendered by `RevivalAltarRenderer`.
-    - At tick 100 -> bright particle burst + beacon activation sound -> spawns the exact `PocketBossEntity` at full HP above the altar with ALL preserved NBT (name, owner, level, XP, equipment, stats)!
+### 3.4 Knockout, pickup and revival
+
+At zero HP, `PocketBossEntity.die` drops one **Knocked-Out Boss** (`pocketbosses:dormant_boss_core`). Its `PetSnapshotComponent` carries the boss ID, owner UUID, custom name, progression, equipment, remaining cooldown, sitting flag, tint and pet UUID. Q drops, fire damage, expiration and the void follow ordinary item rules. A lost item takes its snapshot with it.
+
+The server places an actual pet at the supporting surface with the player's yaw. The item is spent only after the entity joins the level. The entity synchronizes and saves `State` and `ReviveTicks` alongside `PocketBoss`. Missing state in existing saves defaults to awake.
+
+| State | Server behavior | Presentation |
+| --- | --- | --- |
+| `ALIVE` (0) | Normal following, combat, feeding and cooldown. | Normal pose, configured glow and HUD eligibility. |
+| `DOWNED` (1) | Owner Shift + right-click returns the complete snapshot to inventory or drops it at their feet. Right-click with the catalyst starts revival. Other clicks show a hint. | The rig lies still against the ground, with dim eyes and a small smoke puff every 20 ticks. |
+| `REVIVING` (2) | One catalyst has been spent. Only loaded ticks count down from 70. Repeated clicks cannot spend another item or pack the pet. | A gold beacon beam stays at the placement point. The model rises 1.25 blocks, rotates upright and spins once. Eyes resume after 45% when enabled. Rising chimes and spiral particles track the countdown. |
+
+Both recovery states suspend movement, gravity, targeting, AI, cooldown and ordinary damage. Generic kill and void damage still apply. `Network.following` excludes these pets from HUD, passive and V selection. `Skills.use` also rejects direct calls.
+
+The default catalyst is `minecraft:golden_apple`, configurable through `revivalCatalyst`. On tick 70 the same entity wakes at full HP with sitting cleared, gravity and AI restored, and the saved cooldown intact. A golden burst, hearts and an actionbar message mark completion. Levitation and the short landing are visual offsets. The server never teleports the body to animate it.
 
 ---
 
@@ -117,11 +122,12 @@ Reference the 6 approved concept sheets in `docs/concept_art/`:
   - Left card grid with live rotating 3D Chibi model preview (locked Bosses rendered as dark silhouette with source mod & unlock hint).
   - Right detail panel: Boss name, kill count, Passive ability, `V` Ultimate ability, future Progression/Level/Gear preview strip, "Set Primary Pet" button, and "Cosmetics Only" toggle.
 - **Advancements**: Dedicated `pocketbosses` advancement root + per-boss / milestone triggers.
-- **Full `en_us.json` & `zh_cn.json`** covering all 32 Bosses, eggs, dormant cores, revival altar, codex UI, HUD, chat messages, tooltips, and keybinds.
+- **Full `en_us.json` & `zh_cn.json`** covering all 32 Bosses, eggs, knocked-out companions, revival prompts, codex UI, HUD, chat messages, tooltips, and keybinds.
 - **OP Commands (`/pocketbosses ...`)**:
   - `/pocketbosses active` — prints all dynamically activated Bosses & count
   - `/pocketbosses egg <bossId>` — gives the specified Boss Pet Egg
-  - `/pocketbosses core <bossId>` — gives a Dormant Boss Core (for testing Revival Altar)
+  - `/pocketbosses core <bossId>` — gives a Knocked-Out Boss owned by the caller for ground placement
   - `/pocketbosses unlock_all` — unlocks all currently active Bosses in Codex
   - `/pocketbosses reset_cd` — resets `V` ultimate cooldown
-- **JUnit Tests**: Verify per-mod activation filtering, `PetProgressionData` / `PetEquipmentInventory` / `PetSnapshotComponent` round-trip serialization, `PetStatCalculator`, and all 32 Boss definitions & skills.
+- **JUnit Tests**: Verify per-mod activation filtering, `PetProgressionData` / `PetEquipmentInventory` / `PetSnapshotComponent` round-trip serialization, `PetStatCalculator`, animation timing, ground contact for all 32 rigs, and all 32 Boss definitions & skills.
+- **GameTests** cover Q drops, fire and void loss, blocked placement, pickup permissions, full inventory, inactive skills and exact snapshot recovery after a mid-revival entity save and reload.

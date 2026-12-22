@@ -36,7 +36,7 @@ public final class Skills {
     }
     public static void use(PocketBossEntity pet,ServerPlayer owner,PetSkillSlot slot) {
         var def=BossRegistry.active().get(pet.bossId());
-        if (def==null || PlayerCodexData.of(owner).cosmeticsOnly || !pet.isOwnedBy(owner) || pet.isOrderedToSit()) return;
+        if (!pet.isAwake() || !pet.isAlive() || def==null || PlayerCodexData.of(owner).cosmeticsOnly || !pet.isOwnedBy(owner) || pet.isOrderedToSit()) return;
         for (var spec:def.skills()) {
             if (spec.slot()==slot && spec.available(pet.progression()) && find(spec.skillId())!=null) {
                 find(spec.skillId()).execute(pet,owner);

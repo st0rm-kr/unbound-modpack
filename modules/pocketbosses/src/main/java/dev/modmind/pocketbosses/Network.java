@@ -62,7 +62,7 @@ public final class Network {
     }
     public static PocketBossEntity following(Player p,PlayerCodexData data,int range) {
         return p.level().getEntitiesOfClass(PocketBossEntity.class,p.getBoundingBox().inflate(range),
-            e -> e.isAlive() && e.isOwnedBy(p) && !e.isInSittingPose() && !e.isOrderedToSit() &&
+            e -> e.isAwake() && e.isAlive() && e.isOwnedBy(p) && !e.isInSittingPose() && !e.isOrderedToSit() &&
             e.distanceToSqr(p)<=range*range && (p.level().isClientSide || BossRegistry.active().containsKey(e.bossId())))
             .stream().min(Comparator.<PocketBossEntity>comparingInt(pet -> pet.getUUID().equals(data.preferredPet)?0:
                 pet.bossId().equals(data.preferredPrimaryBoss)?1:2).thenComparingDouble(p::distanceToSqr)

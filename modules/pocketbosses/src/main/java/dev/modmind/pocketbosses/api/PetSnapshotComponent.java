@@ -24,7 +24,10 @@ public record PetSnapshotComponent(ResourceLocation bossId, Optional<UUID> owner
     ).apply(b,PetSnapshotComponent::new));
 
     public static PetSnapshotComponent fresh(ResourceLocation id, UUID owner, int tint) {
+        return fresh(id,owner,tint,Optional.empty());
+    }
+    public static PetSnapshotComponent fresh(ResourceLocation id,UUID owner,int tint,Optional<UUID> identity) {
         return new PetSnapshotComponent(id,Optional.ofNullable(owner),Optional.empty(),PetProgressionData.NEW,
-            PetEquipmentInventory.EMPTY,0,false,tint,Optional.empty());
+            PetEquipmentInventory.EMPTY,0,false,tint,identity);
     }
 }
