@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.0-blueviolet?style=for-the-badge" alt="Version 0.4.0" />
+  <img src="https://img.shields.io/badge/Version-0.4.1-blueviolet?style=for-the-badge" alt="Version 0.4.1" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.0`**（**星海百味版**：新增 **160 道原创异星融合料理**，盘活 `unbound` 全部 87 种外星食材 + 4 种巨构珍品，采用农夫乐事/机械动力/工作台混合工艺并配套 16×16 独立像素图标与出货箱定价，全包 **295 个 Mod · 2,977 种可食用食物**，并大幅轻量化出货箱合成配方）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.1`**（**星海百味版**：新增 **160 道原创异星融合料理**，盘活 `unbound` 全部 87 种外星食材 + 4 种巨构珍品，采用农夫乐事/机械动力/工作台混合工艺并配套 16×16 独立像素图标与出货箱定价，全包 **295 个 Mod · 2,977 种可食用食物**，轻量化出货箱配方并修复小麦 + 水桶合成面团配方）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
@@ -248,7 +248,7 @@
 
 ### 安装步骤（`.mrpack`）
 
-1. 前往本仓库的 **Releases** 页面下载最新 **`0.4.0`** 的 `unbound.mrpack` 整合包文件；
+1. 前往本仓库的 **Releases** 页面下载最新 **`0.4.1`** 的 `unbound.mrpack` 整合包文件；
 2. 打开支持 Modrinth `.mrpack` 格式的启动器（推荐 **PCL2**、**HMCL**、**Modrinth App** 或 **Prism Launcher**）；
 3. 直接将 `unbound.mrpack` 拖入启动器窗口，等待自动安装依赖并补全资源；
 4. 在启动器设置中将游戏内存调整为 **8 GB ~ 12 GB**，选择 **Java 21**，点击启动即可！

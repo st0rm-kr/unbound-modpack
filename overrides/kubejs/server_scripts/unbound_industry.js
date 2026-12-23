@@ -39,4 +39,22 @@ ServerEvents.recipes(event => {
       C: '#c:chests/wooden'
     }).id('shipping_box:shipping_box')
   }
+
+  // 修复 Expanded Delight 覆写农夫乐事「小麦 + 水桶 → 面团」导致必须加盐且耗水的问题：
+  // 1) 恢复农夫乐事原版 farmersdelight:dough 动态配方（任意 1~8 小麦 + 水桶 → 等量面团，不耗水）
+  // 2) 额外补一条 JEI 可见的无序工作台配方（3 小麦 + 水桶 → 3 面团，keepIngredient 不耗水），方便在 JEI 直观查到
+  if (Item.exists('farmersdelight:wheat_dough')) {
+    event.remove({ id: 'farmersdelight:wheat_dough_from_water' })
+    event.custom({
+      type: 'farmersdelight:dough',
+      category: 'misc'
+    }).id('farmersdelight:wheat_dough_from_water')
+
+    event.shapeless('3x farmersdelight:wheat_dough', [
+      'minecraft:water_bucket',
+      '#c:crops/wheat',
+      '#c:crops/wheat',
+      '#c:crops/wheat'
+    ]).keepIngredient('minecraft:water_bucket').id('unbound:industry/wheat_dough_from_water_jei')
+  }
 })

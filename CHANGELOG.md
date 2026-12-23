@@ -4,6 +4,16 @@
 
 ---
 
+## [0.4.1] - 2026-12-23
+
+### 🛠️ 修复农夫乐事「小麦 + 水桶 → 面团」配方丢失问题
+- **根因**：`Expanded Delight` 覆写了 `data/farmersdelight/recipe/wheat_dough_from_water.json`，将农夫乐事原版「任意小麦 + 水桶（不耗水）→ 面团」（`farmersdelight:dough` 动态配方）替换成了**必须额外加盐且消耗水桶**的普通配方，导致玩家看 JEI 提示放小麦与水桶无法合成、且在 JEI 查不到对应工作台配方。
+- **修复**：在 `overrides/kubejs/server_scripts/unbound_industry.js` 中：
+  1. 还原农夫乐事原版 `farmersdelight:wheat_dough_from_water`（`type: farmersdelight:dough`），任意 1–8 个小麦 + 水桶均可合成等量面团且不消耗水；
+  2. 额外补充一条 **JEI 可见的工作台无序配方** `unbound:industry/wheat_dough_from_water_jei`（1 水桶 + 3 小麦 → 3 面团，`keepIngredient` 同样不耗水），让玩家在 JEI 一目了然查到并直接合成。
+
+---
+
 ## [0.4.0] - 2026-12-23
 
 星际美食大拓展与前期经济减负特性更新（`0.4.0` · **星海百味版**）：新增 **160 道原创外星融合料理**，全包可尝美食突破 **2,977 种**，并大幅轻量化出货箱合成配方。
