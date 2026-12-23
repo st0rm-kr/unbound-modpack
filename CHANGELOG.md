@@ -4,6 +4,24 @@
 
 ---
 
+## [0.4.2] - 2026-12-24
+
+### 🛠️ 全包 295 Mod 跨模组互相覆盖全面排查与修复（零删途径、双轨并行）
+针对全包 295 个 Mod 执行全量 JAR 配方、掉落表与标签覆写审计，彻底修复全部破坏性跨模组覆盖问题：
+
+- **修复 3 处破坏性原版生物掉落表覆盖**（`overrides/kubejs/data/minecraft/loot_table/entities/`）：
+  - **鱿鱼（`squid`）与发光鱿鱼（`glow_squid`）**：修复 `Cultural Delights` 覆盖掉落表导致原版**墨囊（`ink_sac`）与荧光墨囊（`glow_ink_sac`）完全不再掉落**的严重问题；现改为双池合并，击杀同时掉落原版墨囊与 `Cultural Delights` 鱿鱼（均受抢夺附魔加成）。
+  - **牛（`cow`）**：修复 `Gan Delight Reborn` 覆盖牛掉落表导致火焰烤熟牛排与抢夺机制失效、且将皮革/牛肉/牛肚塞入单池三选一的问题；现完整恢复原版皮革 + 生/熟牛肉（含火烤与抢夺）双池，并追加独立统一标准牛肚池（`butchercraft:tripe`）。
+- **修复 35 条被其他模组禁用、改机台或冲突覆盖的配方**（`overrides/kubejs/server_scripts/fix_cross_mod_overrides.js`，实机零报错加载）：
+  - **恢复被 `Cultural Delights` 用 `neoforge:false` 删掉的原版煲汤与发酵蛛眼**：`mushroom_stew`（蘑菇煲）、`beetroot_soup`（甜菜汤）、`rabbit_stew`（红/棕蘑菇双版本兔肉煲）、`fermented_spider_eye`（恢复原版工作台合成，同时保留 `Cultural Delights` 发酵桶高产路线）。
+  - **修复 `Bountiful Fares` × `Bakery` × `Blueprint` × `Naturalist` 四方混战覆盖原版烘焙**：恢复原版小麦合成 `bread`、`cake`、`cookie`、`pumpkin_pie`（南瓜派不再强迫要面粉），并保留面粉替代路线；同步修复 `Friends&Foes` 将 `beehive`（蜂箱）锁死为仅可用橡木板的问题，还原任意木板 `#minecraft:planks`。
+  - **恢复被 `Expanded Delight` 与 `Cultural Delights` 禁用/改机台的农夫乐事核心配方**：恢复被 `Expanded Delight` 用 `neoforge:never` 删除的 `farmersdelight:melon_juice`（西瓜汁），恢复 `apple_pie`、`chocolate_pie`、`sweet_berry_cheesecake`、`stuffed_potato` 原版工作台配方并保留烘焙炉路线，恢复 `pie_crust` 牛奶路线并保留黄油路线，恢复 `mutton_wrap` 面包路线并保留玉米饼路线，修复 `cooking/fried_rice` 三方覆盖冲突恢复标准 4 料厨锅配方。
+  - **修复 `More Delight` 覆写 6 款三明治导致整块面包不能合的问题**：为 `farmersdelight:bacon_sandwich` 及 5 款 `Expanded Delight` 三明治保留面包片路线的同时补回整块面包（`#c:foods/bread`）合成路线。
+  - **合并 `Crabber's Delight` × `Hybrid Delights` 切菜板切热带鱼与河豚的覆写冲突**：切热带鱼与河豚同时兼顾双方产物，不再互相吞掉配方。
+- **补全 3 处跨模组食材标签别名**（`unify_items.js`）：补齐 `c:flour`（`Bountiful Fares`）、`c:foods/dough/wheat`（`Cultural Delights`）与 `c:foods/milk`，消除面粉/面团/牛奶标签断层。
+
+---
+
 ## [0.4.1] - 2026-12-23
 
 ### 🛠️ 修复农夫乐事「小麦 + 水桶 → 面团」配方丢失问题
