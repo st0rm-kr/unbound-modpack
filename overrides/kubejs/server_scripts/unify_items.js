@@ -1,9 +1,9 @@
 ﻿// UNBOUND · 全包 295 Mod 重复原料/作物/水果/乳品/海鲜/肉类/金属统一（由 ItemUnification.java 同步生成）
 // 严格遵循铁律：保留所有原 Mod 配方与获取途径，统一输入为共享标签、输出指向唯一标准产物。
 const UNIFY_GROUPS = [
-  { tags: ['c:doughs/wheat', 'c:doughs', 'c:foods/dough', 'c:foods/doughs', 'c:foods/wheat_dough'], canonical: 'farmersdelight:wheat_dough', duplicates: ['create:dough', 'refurbished_furniture:dough', 'bakery:dough', 'farm_and_charm:dough'] },
+  { tags: ['c:doughs/wheat', 'c:doughs', 'c:foods/dough', 'c:foods/doughs', 'c:foods/wheat_dough', 'c:foods/dough/wheat'], canonical: 'farmersdelight:wheat_dough', duplicates: ['create:dough', 'refurbished_furniture:dough', 'bakery:dough', 'farm_and_charm:dough'] },
   { tags: ['c:doughs/sweet'], canonical: 'bakery:sweet_dough', duplicates: ['bakeries:sweet_dough'] },
-  { tags: ['c:flours/wheat', 'c:flours', 'c:foods/flour', 'c:foods/wheat_flour', 'c:flour/wheat'], canonical: 'create:wheat_flour', duplicates: ['hearthandharvest:flour', 'refurbished_furniture:wheat_flour', 'bakeries:flour', 'bountifulfares:flour', 'farm_and_charm:flour', 'gan_delight_reborn:flour', 'kaleidoscope_cookery:flour'] },
+  { tags: ['c:flours/wheat', 'c:flours', 'c:flour', 'c:foods/flour', 'c:foods/wheat_flour', 'c:flour/wheat'], canonical: 'create:wheat_flour', duplicates: ['hearthandharvest:flour', 'refurbished_furniture:wheat_flour', 'bakeries:flour', 'bountifulfares:flour', 'farm_and_charm:flour', 'gan_delight_reborn:flour', 'kaleidoscope_cookery:flour'] },
   { tags: ['c:salts', 'c:dusts/salt', 'c:foods/salt', 'c:salt'], canonical: 'hearthandharvest:salt', duplicates: ['culturaldelights:salt', 'hybrid_delights:salt', 'refurbished_furniture:sea_salt', 'bakeries:salt', 'expandeddelight:salt', 'gan_delight_reborn:salt', 'kaleidoscope_chinesefood:salt', 'ratatouille:salt', 'vintagedelight:salt', 'vintagedelight:salt_dust', 'meadow:alpine_salt'] },
   { tags: ['c:storage_blocks/salt'], canonical: 'hearthandharvest:salt_block', duplicates: ['culturaldelights:salt_block', 'vintagedelight:salt_block'] },
   { tags: ['c:buckets/salt'], canonical: 'vintagedelight:salt_bucket', duplicates: ['kaleidoscope_chinesefood:salt_bucket'] },
@@ -12,7 +12,7 @@ const UNIFY_GROUPS = [
   { tags: ['c:foods/cheese_wheel'], canonical: 'hearthandharvest:cheese_wheel', duplicates: ['culturaldelights:cheese_wheel', 'expandeddelight:cheese_wheel', 'meadow:cheese_wheel', 'vintagedelight:cheese_wheel'] },
   { tags: ['c:foods/goat_cheese'], canonical: 'hearthandharvest:goat_cheese_slice', duplicates: ['expandeddelight:goat_cheese_slice', 'meadow:goat_cheese_slice'] },
   { tags: ['c:foods/goat_cheese_wheel'], canonical: 'hearthandharvest:goat_cheese_wheel', duplicates: ['expandeddelight:goat_cheese_wheel', 'meadow:goat_cheese_wheel'] },
-  { tags: ['c:foods/milk_bottle', 'c:drinks/milk', 'c:milk/milk_bottle'], canonical: 'farmersdelight:milk_bottle', duplicates: ['neapolitan:milk_bottle'] },
+  { tags: ['c:foods/milk_bottle', 'c:drinks/milk', 'c:milk/milk_bottle', 'c:foods/milk'], canonical: 'farmersdelight:milk_bottle', duplicates: ['neapolitan:milk_bottle'] },
   { tags: ['c:foods/goat_milk_bottle'], canonical: 'hearthandharvest:goat_milk_bottle', duplicates: ['expandeddelight:goat_milk_bottle'] },
   { tags: ['c:foods/cooking_oil', 'c:cooking_oil', 'c:cooking_oils', 'c:oils'], canonical: 'hearthandharvest:cooking_oil', duplicates: ['culturaldelights:cooking_oil', 'rusticdelight:cooking_oil', 'hybrid_delights:sunflower_oil', 'bakeries:olive_oil'] },
   { tags: ['c:foods/vinegar', 'c:vinegar', 'c:vinegars'], canonical: 'culturaldelights:vinegar', duplicates: ['dumplings_delight:vinegar', 'gan_delight_reborn:vinegar', 'kaleidoscope_tavern:vinegar', 'vintagedelight:vinegar_bottle'] },
