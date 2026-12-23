@@ -11,12 +11,12 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.3.0-blueviolet?style=for-the-badge" alt="Version 0.3.0" />
+  <img src="https://img.shields.io/badge/Version-0.4.0-blueviolet?style=for-the-badge" alt="Version 0.4.0" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
   <img src="https://img.shields.io/badge/Mods-295-ff69b4?style=for-the-badge" alt="295 Mods" />
-  <img src="https://img.shields.io/badge/Foods-2817%2B%20Dishes-ff8c00?style=for-the-badge" alt="2817+ Dishes" />
+  <img src="https://img.shields.io/badge/Foods-2977%2B%20Dishes-ff8c00?style=for-the-badge" alt="2977+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
 </p>
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.3.0`**（重磅实装 **究极满汉全席美食拓展**：295 个 Mod、**2,817 种可食用食物**、森罗中餐/妖怪归家/水果甜品/机械动力烹饪产线/16 款原创中华街头名小吃含安徽牛肉板面，并完成 124 组 / 1,200 配方全量同类原料统一）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.0`**（**星海百味版**：新增 **160 道原创异星融合料理**，盘活 `unbound` 全部 87 种外星食材 + 4 种巨构珍品，采用农夫乐事/机械动力/工作台混合工艺并配套 16×16 独立像素图标与出货箱定价，全包 **295 个 Mod · 2,977 种可食用食物**，并大幅轻量化出货箱合成配方）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
@@ -248,7 +248,7 @@
 
 ### 安装步骤（`.mrpack`）
 
-1. 前往本仓库的 **Releases** 页面下载最新 **`0.2.0`** 的 `unbound.mrpack` 整合包文件；
+1. 前往本仓库的 **Releases** 页面下载最新 **`0.4.0`** 的 `unbound.mrpack` 整合包文件；
 2. 打开支持 Modrinth `.mrpack` 格式的启动器（推荐 **PCL2**、**HMCL**、**Modrinth App** 或 **Prism Launcher**）；
 3. 直接将 `unbound.mrpack` 拖入启动器窗口，等待自动安装依赖并补全资源；
 4. 在启动器设置中将游戏内存调整为 **8 GB ~ 12 GB**，选择 **Java 21**，点击启动即可！
@@ -276,7 +276,7 @@ unbound/
 ├── CHANGELOG.md                   # 版本更新日志
 ├── modmind.project.json           # 项目元信息
 ├── modmind.pack.json              # 整合包清单与自研模块注册
-├── modmind.modpack.lock.json      # 248 个 Mod 的精确哈希锁文件
+├── modmind.modpack.lock.json      # 295 个 Mod 的精确哈希锁文件
 ├── modules/                       # 5 个自研 NeoForge 1.21.1 模组完整源码
 │   ├── pocketbosses/              #   Pocket Bosses（口袋首领）独立社区级萌宠与 3D 技能模组
 │   ├── unbound_mega_api/          #   巨构公共 API 与跨模块协议

@@ -25,4 +25,18 @@ ServerEvents.recipes(event => {
 
   // 机械动力鼓风机烟熏（Bulk Smoking，兼容原版烟熏炉）：腐肉 → 皮革
   event.smoking('minecraft:leather', 'minecraft:rotten_flesh').id('unbound:industry/smoke_rotten_flesh_to_leather')
+
+  // 出货箱配方轻量化：去除原版 4 绿宝石 + 2 钻石门槛，前期木板 + 木箱 + 铁锭即可制作
+  if (Item.exists('shipping_box:shipping_box')) {
+    event.remove({ id: 'shipping_box:shipping_box' })
+    event.shaped('shipping_box:shipping_box', [
+      'PIP',
+      'PCP',
+      'PPP'
+    ], {
+      P: '#minecraft:planks',
+      I: '#c:ingots/iron',
+      C: '#c:chests/wooden'
+    }).id('shipping_box:shipping_box')
+  }
 })
