@@ -3479,6 +3479,1606 @@
                                      "coin":  true,
                                      "count":  1250
                                  }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:rose_salt_woolhorn_chop",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  190
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:mist_mutton_herb_roast",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  185
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:whale_salt_mangrove_brisket",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:firefruit_gnawer_ribs",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  250
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:tholin_seared_frost_breast",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  220
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:prowler_loin_pepper_steak",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  260
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:fanback_shank_braised_grill",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  255
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:grazer_flank_garlic_sizzle",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  180
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:hopper_haunch_honey_roast",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:belt_slice_iron_plate",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  175
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:beetle_belly_crispy_roast",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  170
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:grub_meat_amber_skewer",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  135
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:spicy_croaker_leg_skewer",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  160
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:garlic_toad_leg_skewer",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  165
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:blazing_scorpion_tail_skewer",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  230
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:salt_baked_crab_claw",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:corona_char_mutton_skewer",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  580
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:smouldering_steak_combo",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  265
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:alien_mixed_bbq_skewer",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  275
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:starship_grand_grill_platter",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  420
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:giant_clam_sashimi",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  165
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:storm_fillet_sashimi",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  170
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:ray_fillet_carpaccio",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  165
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:reef_fillet_sashimi",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  160
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:eel_cut_sashimi_slices",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  175
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:alien_fugu_sashimi",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  290
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:glow_roe_gunkan_sushi",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  230
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sprat_roe_gunkan_sushi",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  185
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:reef_roe_handroll",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  195
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sea_grapes_crab_handroll",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  225
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:lantern_jelly_nigiri",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:ribbontail_amber_roll",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  200
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:eel_kabayaki_donburi",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  265
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:giant_clam_garlic_steamer",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  250
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:crab_roe_jade_donburi",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  340
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:europa_ice_sashimi_boat",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  380
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:deep_jelly_sea_grape_salad",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  190
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:storm_fillet_tempura_bowl",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:jade_grain_seafood_paella",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  250
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:opal_cauliflower_cheese_gratin",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  235
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:smouldering_tuber_curry_rice",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:warmroot_tuber_mashed_bowl",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  175
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:dusk_millet_star_ramen",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:barley_grain_mutton_pilaf",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:tassel_grain_risotto",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  250
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:shellhen_egg_tamago_sandwich",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  180
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sunbaked_pod_burrito",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  190
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:earthshine_bulb_pasta",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  230
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:alien_fungus_cheese_pizza",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:firefruit_sausage_pizza",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  260
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:truffle_cream_fettuccine",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  680
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:jade_grain_omurice",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  225
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:barley_flatbread_kebab_wrap",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  195
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:mushball_cheese_baked_noodles",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  190
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:dusk_millet_porridge_bowl",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  185
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:warmroot_gnocchi_butter",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  225
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:tassel_grain_pancake_stack",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  220
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:opal_cauliflower_steak_rice",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  215
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:furnace_cap_spicy_hotpot",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  285
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:glow_cap_emperor_stew",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  260
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:hive_cap_honey_braise",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  265
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:inkcap_bells_black_bisque",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  270
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:pale_cap_velvet_soup",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:pulpcap_crab_hotpot",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  290
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:mangrove_milk_opal_chowder",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  195
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:mushball_tofu_miso_soup",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  180
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:mist_mutton_bone_broth",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:lantern_jelly_luminous_soup",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  260
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:fanback_smouldering_pot",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  280
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:deep_jelly_sour_spicy_soup",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:corona_pepper_inferno_hotpot",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  760
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:mantle_truffle_mushroom_pot",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  740
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:queen_jelly_golden_consomme",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  350
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:frost_breast_ginseng_soup",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  235
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sunbaked_pod_lentil_stew",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  185
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:void_frost_hotpot_duo",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  980
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:jupiter_cream_mille_crepe",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  320
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:amberberry_cheesecake",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  235
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:queen_jelly_caramel_pudding",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  250
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:faceted_berry_souffle",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  230
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:puff_fruit_cream_puff",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  180
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sorrowberry_dark_mousse",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:hesperid_apple_galette",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  225
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:hesperid_gold_egg_tart",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  270
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:hematite_berry_red_velvet",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  220
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sour_berry_lemon_tart",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  175
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:honeydew_melon_parfait",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  180
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:chorus_honey_waffle",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  215
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:choco_dipped_puff_fruit",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  195
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:honey_glazed_amberberries",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  165
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:choco_glazed_bubble_fruit",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  200
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:zero_g_starfruit_souffle",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  620
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:void_frostberry_macaron",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  590
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:star_crystal_sugar_donut",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  175
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:golden_drop_tiramisu",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  250
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:cold_slime_mint_gelato",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  210
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:dry_ice_bubble_mojito",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  215
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:europa_iced_green_tea",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  175
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:mangrove_chorus_boba_tea",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  235
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:comet_ice_sourberry_slush",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  210
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:heart_ice_honeydew_fizz",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  230
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:titan_ice_amber_milk_tea",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  230
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:ammonia_mint_star_soda",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  220
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:jupiter_cloud_cheese_tea",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:golden_drop_iced_latte",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  235
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:crystalline_lens_prism_punch",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:firefruit_ginger_hot_cider",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  225
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sorrowberry_midnight_tea",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  215
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:faceted_berry_sparkling_tea",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  205
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:void_frostberry_cold_brew",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  610
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:zero_g_starfruit_pomelo_sago",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  630
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:hematite_berry_blood_punch",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  185
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:queen_jelly_nectar_elixir",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  340
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:rose_salt_lychee_soda",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  180
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:truffle_crab_xiaolongbao",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  690
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:corona_beef_board_noodles",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  710
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:smouldering_mapo_tofu",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:rose_salt_mouthwatering_fowl",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sea_grape_suancai_fish",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  285
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:amber_kelp_braised_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  270
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:jupiter_double_skin_milk",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  235
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:void_frostberry_tanghulu",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  540
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:woolhorn_paomo_bowl",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  265
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:jade_grain_yangzhou_rice",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  260
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:chorus_honey_char_siu_bao",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  220
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:firefruit_gongbao_haunch",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  255
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:giant_clam_shrimp_dumplings",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  245
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:croaker_hot_dry_noodles",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:hive_cap_dongpo_brisket",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  285
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:hesperid_gold_buddha_jumps",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  490
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:compressed_jade_energy_bar",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  210
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:freeze_dried_jovian_icecream",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  230
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:self_heating_fungi_ration",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  320
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:vacuum_salted_jerky_pack",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  225
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:zero_g_fruit_squeeze_tube",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  215
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:orbital_electrolyte_gel",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:starship_tactical_bento",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  360
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:cryo_nutrient_cube",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  215
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:choco_protein_astro_bar",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  210
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:honey_dusk_millet_brick",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  205
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:corona_thermal_ration",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  640
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:starfruit_zero_g_capsule",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  620
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:smouldering_tuber_fries",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  130
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:rose_salt_star_popcorn",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  120
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sea_grape_crispy_chips",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  135
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:amber_kelp_crispy_roll",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  130
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:shellhen_egg_crispy_roll",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  140
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sprat_roe_prawn_crackers",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  150
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:sour_berry_fruit_leather",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  125
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:roasted_mushball_skewer",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  135
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:honeydew_puff_balls",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  150
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:warmroot_sweet_chips",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  135
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:dyson_flare_buddha_pot",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  1450
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:mantle_truffle_galaxy_sashimi",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  1350
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:void_frost_celestial_tower",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  1380
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:zero_g_starfruit_cold_feast",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  1280
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:star_core_ambergris_elixir",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  1650
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:ringworld_century_banquet",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  1980
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:milky_way_nine_grid_bento",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  2150
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:unbound_cosmos_ultimate_feast",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  3000
+                                 }
                   }
               ]
 }
