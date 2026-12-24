@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.5-blueviolet?style=for-the-badge" alt="Version 0.4.5" />
+  <img src="https://img.shields.io/badge/Version-0.4.6-blueviolet?style=for-the-badge" alt="Version 0.4.6" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.5`**（**星海百味版 · 烹饪乐事炒锅食用、油脂四层统一与 Relics 饰品栏全修复**）：全包 **295 个 Mod · 3,077+ 种可食用食物 · 600+ 道炒锅菜肴**，全面修复 **Cuisine Delight 全部菜肴可食用与 21 道炒锅配方**、**ButcherCraft / Kaleidoscope 油脂四层统一（油壶原生兼容 + 全刀具杀猪稳掉标准油脂）** 及 **Relics / Artifacts 72 件饰品在额外饰品栏即插即生效**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.6`**（**星海百味版 · 机械动力石磨桥接与刷怪笼搬运更新**）：全包 **295 个 Mod · 3,077+ 种可食用食物 · 600+ 道炒锅菜肴**，确认森罗炒锅支持新旧双油脂启动烧锅、将森罗物语石磨全部独特产出（含种子磨标准油脂、方解石磨盐等 38 条配方）完整桥接至机械动力石磨，并开启 CarryOn 空手 Shift+右键抱起搬运刷怪笼！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

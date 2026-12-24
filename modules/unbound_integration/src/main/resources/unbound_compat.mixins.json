@@ -13,7 +13,8 @@
     "CuisineDelightFoodMixin",
     "KaleidoscopeOilPotBlockMixin",
     "KaleidoscopeOilPotHandlerMixin",
-    "RelicsResearchAutoUnlockMixin"
+    "RelicsResearchAutoUnlockMixin",
+    "CarryOnSpawnerAllowMixin"
   ],
   "injectors": {"defaultRequire": 1}
 }
