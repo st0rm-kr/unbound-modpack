@@ -4,6 +4,21 @@
 
 ---
 
+## [0.4.6] - 2026-12-25
+
+### 🛠️ 森罗炒锅双油脂启动验证、机械动力石磨全量桥接森罗石磨、支持 Shift+右键抱起刷怪笼
+- **森罗物语炒锅（`kaleidoscope_cookery:pot`）双油脂启动烧锅实机验证通过**：
+  - 实机验证在点亮的森罗物语炉灶（`kaleidoscope_cookery:stove[lit=true]`）上的炒锅，无论手持统一标准油脂 `butchercraft:lard` 还是旧存档存量 `kaleidoscope_cookery:oil`，均可通过 `#kaleidoscope_cookery:oil` 共享标签正常右键倒油起锅（`has_oil=false → true`）。
+- **机械动力石磨（`create:millstone`）完整桥接森罗物语石磨全部独特产出**（`overrides/kubejs/server_scripts/unbound_kaleidoscope_millstone_to_create.js`）：
+  - 动态扫描全部 `kaleidoscope_cookery:millstone` 配方并镜像 **37 条** 独特配方至 `create:milling`（含任意种子 `#c:seeds → 1x butchercraft:lard` 标准油脂、燧石 → 火药、原矿/石英块/紫水晶块/抛光石材/平滑砂岩等），自动将重复输出映射至全包唯一标准物品。
+  - 升级机械动力石磨的方解石（`minecraft:calcite`）配方：在保留原版 `75%` 骨粉产出的基础上，同步产出 `2x hearthandharvest:salt`（统一标准盐），完整承接森罗中华美食的方解石磨盐途径。
+  - 严格保护机械动力原版石磨主干配方（圆石→沙砾、沙砾→燧石、砂岩→沙子、安山岩→圆石、花岗岩→红沙、小麦→面粉、羊毛→线、稻穗→稻米+草秆），零冲突、零失败配方。
+- **支持 Shift + 右键空手抱起与搬运刷怪笼**（`CarryOnSpawnerAllowMixin` + `unbound_compat.mixins.json`）：
+  - 在 CarryOn 的 `ListHandler.isPermitted(Block)` 针对 `minecraft:spawner` 放行，解除 NeoForge 默认 `#c:relocation_not_supported` 标签对刷怪笼的拦截。
+  - 实机测试确认生存模式下空手 Shift + 右键可直接抱起刷怪笼，异地放下后完整保留 `SpawnData`、`SpawnPotentials` 及 Apothic Spawners 全部 NBT 属性。
+
+---
+
 ## [0.4.5] - 2026-12-25
 
 ### 🛠️ Cuisine Delight 炒锅与可食用修复、油脂四层统一与杀猪掉油、Relics 额外饰品栏即插即生效
