@@ -57,4 +57,43 @@ ServerEvents.recipes(event => {
       '#c:crops/wheat'
     ]).keepIngredient('minecraft:water_bucket').id('unbound:industry/wheat_dough_from_water_jei')
   }
+
+  // AE2 通用压印模板（kubejs:universal_press）：可由 4 块基础压印模板 + 铁块合成，亦可在商店「③ 能源与网络」直接购买
+  if (Item.exists('kubejs:universal_press')) {
+    if (Item.exists('ae2:logic_processor_press') && Item.exists('ae2:calculation_processor_press')
+        && Item.exists('ae2:engineering_processor_press') && Item.exists('ae2:silicon_press')) {
+      event.shaped('kubejs:universal_press', [
+        ' L ',
+        'CIB',
+        ' S '
+      ], {
+        L: 'ae2:logic_processor_press',
+        C: 'ae2:calculation_processor_press',
+        B: 'ae2:engineering_processor_press',
+        S: 'ae2:silicon_press',
+        I: 'minecraft:iron_block'
+      }).id('unbound:industry/universal_press_craft')
+    }
+
+    var pressSpecs = [
+      { id: 'logic', mid: { tag: 'c:ingots/gold' }, out: 'ae2:printed_logic_processor' },
+      { id: 'calculation', mid: { tag: 'c:gems/certus_quartz' }, out: 'ae2:printed_calculation_processor' },
+      { id: 'engineering', mid: { tag: 'c:gems/diamond' }, out: 'ae2:printed_engineering_processor' },
+      { id: 'silicon', mid: { tag: 'c:silicon' }, out: 'ae2:printed_silicon' },
+      { id: 'concurrent', mid: { tag: 'c:gems/entro' }, out: 'extendedae:concurrent_processor_print' }
+    ]
+    pressSpecs.forEach(spec => {
+      if (Item.exists(spec.out)) {
+        event.custom({
+          type: 'ae2:inscriber',
+          mode: 'inscribe',
+          ingredients: {
+            top: { item: 'kubejs:universal_press' },
+            middle: spec.mid
+          },
+          result: { id: spec.out, count: 1 }
+        }).id('unbound:industry/universal_press_' + spec.id)
+      }
+    })
+  }
 })

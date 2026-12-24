@@ -4,6 +4,22 @@
 
 ---
 
+## [0.4.8] - 2026-12-25
+
+### 🛠️ 全包 1,434 条深度汉化补全、AE2 通用压印模板、商店四大分类全面扩容至 1,310 件商品
+- **彻底修复厨锅配方书及全包 295 Mod 英文词条问题**（`overrides/resourcepacks/Unbound_ZH_CN_Complete.zip` + `overrides/kubejs/assets/unbound_zh_patch/lang/zh_cn.json` + `overrides/options.txt`）：
+  - **根因**：`minersdelight`（如 `Bat Rolls`）、`createcafe`（198 条）、`muffins_thaidelight`（136 条）、`expandeddelight`（103 条）、`displaydelight`（88 条）、`hybrid_aquatic`（208 条）、`silentgear`（167 条）、`framedblocks`（156 条）等 Mod 在 1.21.1 版本缺失 `zh_cn.json` 或在 `zh_cn.json` 内残留英文原词，且汉化资源包未覆盖。
+  - **修复**：全量翻译全部 **1,434 条** 缺失及仍为英文的物品/方块词条（涵盖所有烹饪/饮食/海洋/装备/建筑 Mod），打包为最高优先级资源包 `Unbound_ZH_CN_Complete.zip` 并在 `options.txt` 默认启用，同时写入 KubeJS 兜底语言包（即便重置配置也能保留全部缺失词条中文）。
+- **新增可用「AE2 通用压印模板」（`kubejs:universal_press`）**（`unbound_universal_press.js` + `universal_press.png` + `unbound_industry.js`）：
+  - 自绘 16×16 AE2 风格四象限电路压印模板图标，支持在 AE2 压印器 / ExtendedAE 扩展压印器中直接压印逻辑、运算、工程、硅板及 ExtendedAE 并行全部 5 种电路（亦支持 4 块基础模板 + 铁块合成或直接从商店购买）。
+- **商店「无垠星际商行」全面扩容至 6 大类 · `1,310` 件商品**（`unbound_shop_seed.js` + 同步更新预烘焙 `overrides/ldlib2/assets/viscript_shop/shop/unbound_market.shop` 并修复动态写入路径与版本自动升级校验）：
+  - **① 农牧与烹饪**：上架全包所有可种植作物基本种子/种苗（全部使用统一标准项）、原版与全包树木/果树树苗、全套厨具（农夫/森罗/烹饪乐事/懒人厨房/酿酒/烘焙/屠宰/茶饮/异域厨具）及 34 种基础牧场与可爱生物刷怪蛋。
+  - **② 机械与物流**：上架除下界合金外的原版全系金属锭（铁/铜/金）与机械动力/工业金属锭（安山合金/锌/黄铜/钢/青铜/铅）、Functional Storage 普通抽屉/流体抽屉/压缩抽屉/全系升级与工具、机械动力 6.0 高级物流全家桶（打包机/重打包机/青蛙港/链式传动/仓库管理员/工厂仪表/邮件箱/纸箱等），以及 Create / Pipez / Tom's Simple Storage / Building Gadgets 2 / Sophisticated Storage & Backpacks / Create Additions 全套入门高频工具与设备。
+  - **③ 能源与网络**：专注 AE2 快速起步——4 种基础压印模板 + **通用压印模板** + 并行压印模板、全套基础处理器与印刷硅、石英/福鲁伊克斯/线缆/驱动器/压印器/充能器/终端/1k~16k 存储元件/分子装配室/样板供应器/无线终端；同步上架 Powah 入门能源线缆/太阳能/熔岩/热力发电机/充能球与充能台、以及通量网络（Flux Networks）基础粉尘/方块/核心/接入点/输出点/控制器。
+  - **⑥ 奇趣与装修**：动态全量装入**整个小龙虾家具（`refurbished_furniture` 全系 ~455 件家具与家电）**、**机械动力内饰（`interiors` 全系 53 件）**，以及 `candlelight`、`beachparty`、`kaleidoscope_tavern`、`meadow`、`vinery`、`supplementaries`、`exposure`、`railways` 全系装修装饰与珍品，彻底解决装修分类货品不足问题。
+
+---
+
 ## [0.4.7] - 2026-12-25
 
 ### 🛠️ 全包 295 Mod 深度审计与四层标签通用化大补全（大蒜/蒜瓣/食用油/辣椒/茶叶/金属/35 组存储箱全覆盖）

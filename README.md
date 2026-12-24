@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.7-blueviolet?style=for-the-badge" alt="Version 0.4.7" />
+  <img src="https://img.shields.io/badge/Version-0.4.8-blueviolet?style=for-the-badge" alt="Version 0.4.8" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.7`**（**星海百味版 · 295 Mod 深度审计与全量四层标签通用化大补全**）：全包 **295 个 Mod · 3,077+ 种可食用食物 · 600+ 道炒锅菜肴**，完成全包 24,325 条配方深度审计，将四层统一扩展至 **220 组 · 292 项重复重定向 · 2,660 条共享标签绑定**（覆盖大蒜/蒜瓣/蒜末、食用油、辣椒、绿椒、韭菜、豆类、薯笋、鸭肉/鸭蛋、羊排、茶叶/咖啡全系、铜板/铅锭/铁粉/硫磺及 35 组 3×3 冲突存储箱），全包同名原料跨模组无缝通用！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.8`**（**星海百味版 · 1,434 词条全包补全汉化、AE2 通用压印模板与 1,310 件商品超级商店**）：全包 **295 个 Mod · 3,077+ 种可食用食物 · 600+ 道炒锅菜肴**，全面补全厨锅与全包 1,434 条缺失/英文简体中文词条，新增可用 **AE2 通用压印模板**，并将无垠星际商行扩容至 **1,310 件商品**（覆盖全包作物种子/果树/厨具/牧场刷怪蛋、金属锭/抽屉与流体抽屉/Create 6.0 物流/各科技入门工具、AE2+Powah+通量网络起步套、以及整个小龙虾家具与其他家具 Mod 全量上架）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
