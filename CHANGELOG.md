@@ -4,6 +4,26 @@
 
 ---
 
+## [0.4.3] - 2026-12-24
+
+### 🏷️ 全包同类物品「纯标签原生互通」重构（彻底移除工作台 1:1 转换配方）
+响应“掉落物统一 + 全量共享标签直接互通、不再靠工作台 1:1 转换凑合”的设计要求，对全包 295 个 Mod 的全部配方 JSON 与物品标签 JSON 执行全量扫描并完成四层统一机制升级：
+
+- **彻底移除 193 条工作台 1:1 转换配方**（`overrides/kubejs/server_scripts/unify_items.js`）：
+  - 删除 `unbound_unify:convert_*` 全部工作台无序互转配方（如「农夫乐事面团 ↔ 机械动力面团」），JEI 工作台配方页彻底清爽，实机 KubeJS 新增配方数由 `431` 降至 `240`（`0 failed`）。
+- **全量标签传播升级至 `1,859` 条物品-标签绑定（覆盖全部 124 组统一类目）**：
+  - 自动汇总全包 295 个 JAR 中全部被合并项原有的 **302 条物品标签** + **44 条跨模组配方实际引用的私有/别名标签**，统一传播给每组唯一标准产物（Canonical）及组内全部成员：
+    - 补齐 `[Let's Do] Bakery`（`bakery:dough`、`bakery:flour`、`bakery:chocolate`、`bakery:milk`）、`Farm & Charm`（`farm_and_charm:dough`、`butter`、`flour`、`onion`、`tomato`、`pasta`、`corn`、`oat`、`strawberry`、`raw_bacon`、`milk`）、`Candlelight`（`candlelight:cheeses`、`chocolate`）、`Rustic Delight`（`rusticdelight:cooking_oil`）、`Herbal Brews`（`herbalbrews:is_milk`）、`Brewin' and Chewin'`（`brewinandchewin:foods/cheese_wedge`）、`Cultural Delights`（`culturaldelights:cheese_wedges`）、`Bountiful Fares`（`bountifulfares:fermentation_water_sources`）、`Cooking for Blockheads`（`cookingforblockheads:ingredients`）及通用 `c:dough`、`c:milk`、`c:milks`、`c:plantoil`、`c:grain/rice`、`c:crops/chilipepper`、`c:foods/pasta`、`c:crops/greenonion` 等关键标签。
+  - 玩家持任意统一后的标准产物（如农夫乐事小麦面团），无需工作台转换即可直接参与机械动力、Bakery、Farm & Charm、Candlelight、Rustic Delight、Expanded Delight 等全部模组的配方。
+- **升级 `ItemUnification.java` 配方 JSON 重写引擎**（`modules/unbound_integration/.../ItemUnification.java`）：
+  - 新增 `list` 输入键支持（覆盖 `cuisinedelight:plate_cuisine`）；
+  - 新增 `primary` 输出键支持（将 `bountifulfares:milling` 磨坊产出的面粉统一重定向至标准 `create:wheat_flour`）；
+  - 新增 `neoforge:components` 复合原料重写支持（将 `bakeries` 的 12 条机械动力搅拌配方中写死的 `bakeries:olive_oil` 重写为 `#c:foods/cooking_oil`）；
+  - 实机统一覆盖提升至 **`1,564` 处配方输入、`288` 处配方输出（跨 `1,225` 条配方）**，全过程 `0` 报错。
+- **更新项目长期工程规范**（`AGENTS.md`）：明文禁止用工作台 1:1 转换配方凑合同类物品互通，固化纯标签 + 掉落/输出统一规范。
+
+---
+
 ## [0.4.2] - 2026-12-24
 
 ### 🛠️ 全包 295 Mod 跨模组互相覆盖全面排查与修复（零删途径、双轨并行）
