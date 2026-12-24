@@ -11,12 +11,12 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.4-blueviolet?style=for-the-badge" alt="Version 0.4.4" />
+  <img src="https://img.shields.io/badge/Version-0.4.5-blueviolet?style=for-the-badge" alt="Version 0.4.5" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
   <img src="https://img.shields.io/badge/Mods-295-ff69b4?style=for-the-badge" alt="295 Mods" />
-  <img src="https://img.shields.io/badge/Foods-3056%2B%20Dishes-ff8c00?style=for-the-badge" alt="3056+ Dishes" />
+  <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
 </p>
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.4`**（**星海百味版 · 铁锅中华名菜与出货箱经济全修复**）：全新扩充 **80 道中华八大菜系铁锅名菜 + 443 道炒锅双轨菜肴**（全包 **295 个 Mod · 3,056+ 种可食用食物 · 580+ 道炒锅菜肴**），彻底修复 **出货箱卖货不到账 & 全包食物/食材底部收购价显示**、**CarryOn 抱起生物摇头动画冲突** 与 **烈焰火盆合成下界砖诡异配方**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.5`**（**星海百味版 · 烹饪乐事炒锅食用、油脂四层统一与 Relics 饰品栏全修复**）：全包 **295 个 Mod · 3,077+ 种可食用食物 · 600+ 道炒锅菜肴**，全面修复 **Cuisine Delight 全部菜肴可食用与 21 道炒锅配方**、**ButcherCraft / Kaleidoscope 油脂四层统一（油壶原生兼容 + 全刀具杀猪稳掉标准油脂）** 及 **Relics / Artifacts 72 件饰品在额外饰品栏即插即生效**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

@@ -4,6 +4,23 @@
 
 ---
 
+## [0.4.5] - 2026-12-25
+
+### 🛠️ Cuisine Delight 炒锅与可食用修复、油脂四层统一与杀猪掉油、Relics 额外饰品栏即插即生效
+- **修复 Cuisine Delight（烹饪乐事）全部菜肴无法食用 & 全面接入森罗物语炒锅**（`CuisineDelightFoodMixin` + `CuisineDelightFoodHelper` + `overrides/kubejs/server_scripts/unbound_cuisinedelight_wok.js` + `unbound_shipping_tags.js`）：
+  - **根因**：`BaseFoodItem.getFoodProperties()` 在缺少专属煎锅组件 `cuisinedelight:cooked_food_data` 时直接返回 `null` 且 `getUseDuration()` 返回 `72000` tick，导致非煎锅途径产出或获取的菜肴完全无法食用。
+  - **修复**：为缺少煎锅组件的全部 Cuisine Delight 菜肴提供分档营养/饱和度/农夫乐事滋养或舒适效果与满饱食度可食用支持（32 tick 正常进食，吃完正确返还 `cuisinedelight:plate`，同时完整触发 `Spice of Life: Carrot Edition` 吃新食物加血量上限）；同时保留原煎锅烹制的多份数与评分逻辑不受影响。
+  - **炒锅配方接入**：为全部 **21** 道独立菜肴（杂炒意面、炒意面、肉酱意面、海鲜意面、蔬菜意面、什锦炒饭、炒饭、火腿炒饭、肉粒炒饭、海鲜炒饭、蔬菜炒饭、小炒肉、时蔬炒肉、海味炒肉、炒海鲜、时蔬海鲜、炒时蔬、西瓜炒肉、炒蘑菇、番茄炒蛋、可疑的大杂烩）新增森罗物语炒锅（`kaleidoscope_cookery:pot`）配方，全部使用统一 `#c:...` 标签与 `cuisinedelight:plate` 载体，并自动纳入出货箱收购价体系（全包自动定价食物提升至 **`3,077` 种**）。
+- **油脂（`butchercraft:lard` / `kaleidoscope_cookery:oil`）四层统一与杀猪掉油彻底修复**（`ItemUnification.java` + `UnifyDropLootModifier.java` + `KaleidoscopeOilPotBlockMixin` + `KaleidoscopeOilPotHandlerMixin` + `KaleidoscopeOilCompatHelper` + `unify_items.js` + `unify_jei_hide.js`）：
+  - **四层统一**：以 ButcherCraft `butchercraft:lard`（油脂）为唯一标准产物，合并 `kaleidoscope_cookery:oil`；同步绑定 `#c:foods/lard`、`#c:lard`、`#c:oils/lard`、`#kaleidoscope_cookery:oil` 等共享标签，并在 JEI 隐藏旧版重复项 `kaleidoscope_cookery:oil`（总计 125 组纯标签统一，1,549 输入 / 290 输出覆盖 1,214 条配方，0 失败配方）。
+  - **森罗物语油壶与炒锅无缝原生兼容**：新增 `KaleidoscopeOilPotBlockMixin` & `KaleidoscopeOilPotHandlerMixin`，让森罗物语油壶（`kaleidoscope_cookery:oil_pot`）与自动化存取直接兼容并产出标准 `butchercraft:lard`，炒锅刷油同步支持 `butchercraft:lard`。
+  - **杀猪掉油脂全刀具修复**：将 `#c:tools/knife`、`#c:tools/knives`、`#farmersdelight:tools/knives` 及 ButcherCraft 全系刀具并入 `#kaleidoscope_cookery:kitchen_knife`，并在 `UnifyDropLootModifier` 新增 `LivingDropsEvent(LOWEST)` 全局后置统一与兜底掉落——彻底消除 Global Loot Modifier 执行顺序残留 `kaleidoscope_cookery:oil` 或 ButcherCraft 屠夫刀替换战利品表漏掉油脂的问题，用任意菜刀/厨刀/屠夫刀击杀猪系生物均稳定只掉落标准 `butchercraft:lard`。
+- **修复 Relics / RAR-Compat 饰品装备到额外饰品栏不生效问题**（`RelicsResearchAutoUnlockMixin` + `unify_items.js` + `data/unbound_integration/curios/slots/*.json`）：
+  - **根因**：① 全部 42 件 `rarcompat`（Artifacts 遗物化饰品）及 3 件核心 Relics（`Phantom Boot`、`Springy Boot`、`Holy Locket`）的基础 0 级能力被星座研究门槛（`ResearchData.stars`）默认锁定，直接佩戴到饰品栏时 `isAbilityUnlocked()` 返回 `false` 导致完全无效果；② `unbound_integration` 的 11 个饰品槽位此前开启了 `add_cosmetic: true`，容易误将遗物放入仅展示外观的装饰栏位；③ 通用额外饰品栏 `curios:curio`（6 格）此前未收录全部 Relics 物品。
+  - **修复**：解除基础能力的强制星座研究阻塞（保留 Relics 经验升级与高阶能力解锁体系），关闭整合包自定义槽位的误导性装饰栏，并将全包 **72 件** Relics / Artifacts 遗物绑定至 6 格通用 `curios:curio` 额外饰品栏——实机佩戴 `artifacts:crystal_heart` 至 `curio` 槽位即时生效增加生命上限。
+
+---
+
 ## [0.4.4] - 2026-12-25
 
 ### 🛠️ 抱生物摇头、出货箱结算/全包食物定价、炒锅 520+ 中华美食与诡异下界砖配方综合修复

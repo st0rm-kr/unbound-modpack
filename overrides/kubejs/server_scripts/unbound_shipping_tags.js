@@ -9,9 +9,10 @@ ServerEvents.tags('item', event => {
   let ingFineCount = 0
   let ingBasicCount = 0
 
-  // 精制食材标签集合（面粉、面团、油、酱、醋、奶酪、黄油、豆腐、面条、培根、蜂蜜、咖啡等）
+  // 精制食材标签集合（面粉、面团、油、油脂、酱、醋、奶酪、黄油、豆腐、面条、培根、蜂蜜、咖啡等）
   const fineIngredientTags = [
-    'c:flours', 'c:doughs', 'c:foods/cooking_oil', 'c:foods/soy_sauce', 'c:foods/vinegar',
+    'c:flours', 'c:doughs', 'c:foods/cooking_oil', 'c:foods/lard', 'c:foods/fat',
+    'c:foods/soy_sauce', 'c:foods/vinegar',
     'c:foods/fish_sauce', 'c:foods/butter', 'c:foods/cheese', 'c:foods/goat_cheese',
     'c:foods/tofu', 'c:foods/batter', 'c:foods/raw_pasta', 'c:foods/pasta', 'c:foods/chocolate',
     'c:foods/peanut_butter', 'c:foods/bacon', 'c:foods/bread_slice', 'c:foods/cake_base',
@@ -46,7 +47,10 @@ ServerEvents.tags('item', event => {
     if (id === 'minecraft:rotten_flesh' || id === 'minecraft:spider_eye' || id === 'minecraft:poisonous_potato') return
     const item = BuiltInRegistries.ITEM.get(rl)
     if (!item) return
-    const food = item.components().get(DataComponents.FOOD)
+    let food = item.components().get(DataComponents.FOOD)
+    if (!food) {
+      food = item.getFoodProperties(item.getDefaultInstance(), null)
+    }
     if (!food) return
 
     const nutrition = food.nutrition()

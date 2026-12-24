@@ -90,6 +90,7 @@ const UNIFY_GROUPS = [
   { tags: ['c:foods/jerky', 'c:foods', 'origins:meat'], canonical: 'hearthandharvest:jerky', duplicates: ['brewinandchewin:jerky'] },
   { tags: ['c:foods/cooked_duck', 'minecraft:meat'], canonical: 'naturalist:cooked_duck', duplicates: ['gan_delight_reborn:cooked_duck'] },
   { tags: ['c:foods/fat'], canonical: 'butchercraft:fat', duplicates: ['naturalist:fat'] },
+  { tags: ['c:foods/lard', 'c:lard', 'c:oils/lard', 'kaleidoscope_cookery:oil', 'kaleidoscope_cookery:cookery_mod_items'], canonical: 'butchercraft:lard', duplicates: ['kaleidoscope_cookery:oil'] },
   { tags: ['c:foods/tripe', 'minecraft:meat'], canonical: 'butchercraft:tripe', duplicates: ['gan_delight_reborn:tripe'] },
   { tags: ['c:foods/raw_crab', 'c:foods/raw_fish', 'c:foods/raw_fishes', 'hybrid_aquatic:crustacean_meat', 'c:foods/raw_meat', 'minecraft:meat', 'naturalistfeast:alfredo_seafood'], canonical: 'crabbersdelight:crab', duplicates: ['hybrid_aquatic:raw_crab', 'naturalist:crab', 'naturalist:crab_meat'] },
   { tags: ['c:foods/cooked_crab', 'c:foods/cooked_fish', 'c:foods/cooked_fishes', 'hybrid_aquatic:crustacean_meat', 'c:foods/cooked_meat', 'minecraft:meat'], canonical: 'crabbersdelight:cooked_crab', duplicates: ['hybrid_aquatic:cooked_crab', 'naturalist:cooked_crab_meat'] },
@@ -172,5 +173,31 @@ ServerEvents.tags('item', event => {
   whole('miners_glow_squid', ['minersdelight:glow_squid'])
   whole('bread', ['minecraft:bread', 'corn_delight:cornbread', 'bountifulfares:maize_bread',
     'hearthandharvest:corn_bread', 'farm_and_charm:farmers_bread', 'neapolitan:banana_bread', 'neapolitan:adzuki_bun'])
+
+  // 1. 扩充森罗物语菜刀标签，使所有厨刀/屠夫刀/农夫乐事刀均可杀猪掉油脂
+  event.add('kaleidoscope_cookery:kitchen_knife', '#c:tools/knife')
+  event.add('kaleidoscope_cookery:kitchen_knife', '#c:tools/knives')
+  event.add('kaleidoscope_cookery:kitchen_knife', '#farmersdelight:tools/knives')
+  ;['butchercraft:butcher_knife', 'butchercraft:skinning_knife', 'butchercraft:gut_knife', 'butchercraft:bone_saw'].forEach(id => {
+    if (Item.exists(id)) event.add('kaleidoscope_cookery:kitchen_knife', id)
+  })
+
+  // 2. 允许全部 Relics / RAR-Compat 饰品放入 6 个通用额外饰品栏（curios:curio）并即插即生效
+  try {
+    var relicItemReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
+    var relicIface = Java.loadClass('it.hurts.sskirillss.relics.items.relics.base.IRelicItem')
+    var relicCurioCount = 0
+    relicItemReg.keySet().forEach(rl => {
+      var it = relicItemReg.get(rl)
+      if (it && (it instanceof relicIface)) {
+        event.add('curios:curio', rl.toString())
+        relicCurioCount++
+      }
+    })
+    console.info('[UnboundUnify] Bound ' + relicCurioCount + ' Relics/Artifacts items to universal curios:curio slots')
+  } catch (err) {
+    console.warn('[UnboundUnify] Skipped Relics curios:curio tag expansion: ' + err)
+  }
+
   console.info('[UnboundUnify] Pure tag unification applied across ' + UNIFY_GROUPS.length + ' groups (' + added + ' item-tag bindings, 0 crafting-table convert recipes)')
 })

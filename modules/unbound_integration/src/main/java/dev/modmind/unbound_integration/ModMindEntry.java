@@ -23,6 +23,7 @@ public final class ModMindEntry {
         FrontierTab.register(modBus);
         JournalItem.register(modBus, game);
         UnifyDropLootModifier.register(modBus);
+        UnifyDropLootModifier.registerGameEvents(game);
         TradeUnification.register(game);
         // Butchercraft 2.6.5 fills its profession only in FMLClientSetupEvent.
         // Use the same factory before NeoForge snapshots and wraps dedicated-server trades.

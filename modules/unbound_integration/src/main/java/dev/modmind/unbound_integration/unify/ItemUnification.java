@@ -248,6 +248,8 @@ public final class ItemUnification {
                 List.of("gan_delight_reborn:cooked_duck"));
         unify(inputTag, outputCanon, "c:foods/fat", "butchercraft:fat",
                 List.of("naturalist:fat"));
+        unify(inputTag, outputCanon, "c:foods/lard", "butchercraft:lard",
+                List.of("kaleidoscope_cookery:oil"));
         unify(inputTag, outputCanon, "c:foods/tripe", "butchercraft:tripe",
                 List.of("gan_delight_reborn:tripe"));
         unify(inputTag, outputCanon, "c:foods/raw_crab", "crabbersdelight:crab",
