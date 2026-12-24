@@ -1113,30 +1113,10 @@
                   {
                       "input":  {
                                     "count":  1,
-                                    "item":  "culturaldelights:smoked_corn"
-                                },
-                      "output":  {
-                                     "count":  8,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
                                     "item":  "culturaldelights:corn_cob"
                                 },
                       "output":  {
                                      "count":  8,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "culturaldelights:ginger"
-                                },
-                      "output":  {
-                                     "count":  18,
                                      "coin":  true
                                  }
                   },
@@ -1473,30 +1453,10 @@
                   {
                       "input":  {
                                     "count":  1,
-                                    "item":  "culturaldelights:butter"
-                                },
-                      "output":  {
-                                     "count":  18,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
                                     "item":  "culturaldelights:buttered_toast"
                                 },
                       "output":  {
                                      "count":  20,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "culturaldelights:cooked_sausage"
-                                },
-                      "output":  {
-                                     "count":  18,
                                      "coin":  true
                                  }
                   },
@@ -1614,26 +1574,6 @@
                       "input":  {
                                     "count":  1,
                                     "item":  "culturaldelights:pickled_egg"
-                                },
-                      "output":  {
-                                     "count":  18,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "culturaldelights:cheese_wedge"
-                                },
-                      "output":  {
-                                     "count":  18,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "culturaldelights:lemon"
                                 },
                       "output":  {
                                      "count":  18,
@@ -1873,16 +1813,6 @@
                   {
                       "input":  {
                                     "count":  1,
-                                    "item":  "brewinandchewin:jerky"
-                                },
-                      "output":  {
-                                     "count":  28,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
                                     "item":  "brewinandchewin:pickled_pickles"
                                 },
                       "output":  {
@@ -2043,27 +1973,7 @@
                   {
                       "input":  {
                                     "count":  1,
-                                    "item":  "hearthandharvest:red_grapes"
-                                },
-                      "output":  {
-                                     "count":  20,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
                                     "item":  "hearthandharvest:green_grapes"
-                                },
-                      "output":  {
-                                     "count":  20,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "hearthandharvest:cherry"
                                 },
                       "output":  {
                                      "count":  20,
@@ -2077,26 +1987,6 @@
                                 },
                       "output":  {
                                      "count":  20,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "hearthandharvest:corn"
-                                },
-                      "output":  {
-                                     "count":  9,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "hearthandharvest:corn_kernels"
-                                },
-                      "output":  {
-                                     "count":  9,
                                      "coin":  true
                                  }
                   },
@@ -2833,36 +2723,6 @@
                   {
                       "input":  {
                                     "count":  1,
-                                    "item":  "hearthandharvest:blueberry_pips"
-                                },
-                      "output":  {
-                                     "count":  9,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "hearthandharvest:raspberry_pips"
-                                },
-                      "output":  {
-                                     "count":  9,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "refurbished_furniture:bread_slice"
-                                },
-                      "output":  {
-                                     "count":  15,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
                                     "item":  "refurbished_furniture:toast"
                                 },
                       "output":  {
@@ -2907,16 +2767,6 @@
                                 },
                       "output":  {
                                      "count":  15,
-                                     "coin":  true
-                                 }
-                  },
-                  {
-                      "input":  {
-                                    "count":  1,
-                                    "item":  "refurbished_furniture:cheese"
-                                },
-                      "output":  {
-                                     "count":  14,
                                      "coin":  true
                                  }
                   },
@@ -5078,6 +4928,896 @@
                       "output":  {
                                      "coin":  true,
                                      "count":  3000
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_maoshi_braised_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  155
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_liurouduan",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  125
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_ganguo_intestine",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  140
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_scallion_oil_noodles",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  85
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_sweet_sour_carp",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  175
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_yuxiang_eggplant",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  85
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_guoyou_noodles",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  125
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_oyster_omelette",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  115
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_dandan_noodles",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  95
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_douchi_ribs",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  120
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_congbiao_mutton",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  125
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_suanla_potato",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  60
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_suancai_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  125
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_koushui_chicken",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  110
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_dongan_chicken",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  115
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_salted_duck",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  120
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_homestyle_tofu",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  75
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_cola_wings",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  110
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_suanni_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  100
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_muxu_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  105
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_leilajiao_egg",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  85
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_yipin_pot",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  230
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_lychee_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  120
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_iron_pot_goose",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  220
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_congshao_seacucumber",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  240
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_sweet_sour_ribs",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  130
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_mayi_shangshu",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  95
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_chili_fried_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  105
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_onion_beef",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  110
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_kouwei_shrimp",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  160
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_westlake_fish",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  155
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_lion_head",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  165
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_meicai_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  165
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_haoyou_lettuce",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  55
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_cumin_beef",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  135
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_sanxian_chowmein",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  110
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_zhajiang_noodles",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  110
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_ganguo_cauliflower",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  90
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_vinegar_cabbage",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  55
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_guobaorou",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  155
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_suanmiao_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  90
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_scallion_beef",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  130
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_pork_vermicelli",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  125
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_liuganjian",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  105
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_beggar_chicken",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  210
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_youpo_noodles",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  105
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_shrimp_egg",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  115
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_fuqi_feipian",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  135
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_chive_egg",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  65
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_lawei_claypot_rice",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  150
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_garlic_scallop",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  165
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_drunken_ribs",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  145
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_spicy_crab",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  190
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_gongbao_shrimp",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  155
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_nongjia_yixiang",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  105
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_black_pepper_beef",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  130
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_hupi_pepper",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  65
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_pineapple_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  125
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_longjing_shrimp",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  200
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_xiangyou_eel",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  175
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_baochao_yaohua",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  135
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_waipocai_egg",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  80
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_youmen_bamboo",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  80
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_bifengtang_crab",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  220
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_ganchao_niuhe",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  130
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_cumin_mutton",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  135
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_salted_fish_fried_rice",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  120
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_braised_eggplant",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  70
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_spicy_crayfish",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  175
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_mao_tofu",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  95
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_ganbian_green_beans",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  75
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_squirrel_fish",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  225
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_celery_lily",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  110
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_jingjiang_pork",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  115
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_stinky_mandarin_fish",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  215
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_basi_sweet_potato",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  95
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_jiuzhuan_dachang",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  210
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_duojiao_fish_head",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  165
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_shacha_noodles",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  140
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "item":  "kubejs:wok_white_cut_chicken",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  110
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "tag":  "#unbound:sell_t7",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  180
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "tag":  "#unbound:sell_t6",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  110
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "tag":  "#unbound:sell_t5",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  60
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "tag":  "#unbound:sell_t4",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  32
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "tag":  "#unbound:sell_t3",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  16
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "tag":  "#unbound:sell_t2",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  8
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "tag":  "#unbound:sell_t1",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  4
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "tag":  "#unbound:sell_ingredient_fine",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  12
+                                 }
+                  },
+                  {
+                      "input":  {
+                                    "tag":  "#unbound:sell_ingredient_basic",
+                                    "count":  1
+                                },
+                      "output":  {
+                                     "coin":  true,
+                                     "count":  3
                                  }
                   }
               ]

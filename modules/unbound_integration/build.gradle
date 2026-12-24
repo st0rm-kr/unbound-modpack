@@ -55,6 +55,8 @@ sourceSets {
     }
 }
 dependencies {
+    compileOnly files('../../mods/butchercraft-2.6.5.jar')
+    compileOnly files('../../mods/muffins_ovenapi-neoforge-1.21.1+0.1.0.jar')
     compileOnly files('../unbound_mega_api/build/libs/unbound_mega_api-0.1.0.jar')
 // MODMIND DEPENDENCIES START
     implementation files('libs/modmind/unbound-neoforge-1.21.1-0.18.2.jar')

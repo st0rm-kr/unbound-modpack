@@ -8,6 +8,20 @@ ServerEvents.recipes(event => {
     restored++
   }
 
+  // One oil portion per batch. Do not rewrite durability predicates on other recipes.
+  if (Item.exists('bakeries:bearnaise') && Item.exists('bakeries:raw_egg_yolk') && Platform.isLoaded('create')) {
+    for (let tier = 1; tier <= 6; tier++) {
+      event.remove({ id: 'bakeries:compat/create/mixing/bearnaise_' + tier })
+      event.remove({ id: 'bakeries:integration/create/mixing/bearnaise_' + tier })
+    }
+    safeCustom('unbound:compat/bakeries_mixing_bearnaise', {
+      type: 'create:mixing',
+      ingredients: [{ tag: 'c:foods/cooking_oil' }, { item: 'bakeries:raw_egg_yolk' },
+        { item: 'minecraft:sugar' }, { item: 'minecraft:glass_bottle' }],
+      results: [{ id: 'bakeries:bearnaise' }, { id: 'minecraft:glass_bottle' }]
+    })
+  }
+
   // =========================================================================
   // 1. 恢复被 Cultural Delights 禁用/篡改的原版工作台配方（5 处）
   // =========================================================================
@@ -361,6 +375,12 @@ ServerEvents.recipes(event => {
       ]
     })
   }
+
+  // =========================================================================
+  // 6. 移除 MyNethersDelight 将烈焰火盆单格拆成 1 块下界砖的诡异工作台配方
+  //    (原配方 blazier_cooling 会在 JEI 下界砖页面显示"1 烈焰火盆 -> 1 下界砖"极易误导)
+  // =========================================================================
+  event.remove({ id: 'mynethersdelight:crafting/blazier_cooling' })
 
   console.info('[UnboundCompatFix] Restored & merged ' + restored + ' cross-mod overridden recipes')
 })

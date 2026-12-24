@@ -40,7 +40,7 @@ public final class ItemUnification {
 
         // ===== 1. Baking, Dairy, Condiments & Core Cooking Ingredients =====
         unify(inputTag, outputCanon, "c:doughs/wheat", "farmersdelight:wheat_dough",
-                List.of("create:dough", "refurbished_furniture:dough", "bakery:dough", "farm_and_charm:dough"));
+                List.of("create:dough", "refurbished_furniture:dough", "farm_and_charm:dough"));
         unify(inputTag, outputCanon, "c:doughs/sweet", "bakery:sweet_dough",
                 List.of("bakeries:sweet_dough"));
         unify(inputTag, outputCanon, "c:flours/wheat", "create:wheat_flour",
@@ -167,7 +167,7 @@ public final class ItemUnification {
         unify(inputTag, outputCanon, "c:crops/garlic", "dumplings_delight:garlic",
                 List.of("ubesdelight:garlic", "gan_delight_reborn:garlic"));
         unify(inputTag, outputCanon, "c:crops/ginger", "ubesdelight:ginger",
-                List.of("culturaldelights:ginger", "gan_delight_reborn:ginger"));
+                List.of("gan_delight_reborn:ginger"));
         unify(inputTag, outputCanon, "c:crops/chili_pepper", "kaleidoscope_cookery:red_chili",
                 List.of("expandeddelight:chili_pepper"));
         tagOnly(inputTag, "c:crops/chili_pepper", List.of("kaleidoscope_cookery:green_chili"));
@@ -267,11 +267,11 @@ public final class ItemUnification {
                 List.of("hybrid_delights:pufferfish_slice"));
         unify(inputTag, outputCanon, "c:foods/cooked_pufferfish_slice", "crabbersdelight:cooked_pufferfish_slice",
                 List.of("hybrid_delights:cooked_pufferfish_slice"));
-        unify(inputTag, outputCanon, "c:foods/raw_squid", "crabbersdelight:raw_squid_tentacles",
+        unify(inputTag, outputCanon, "c:foods/raw_squid_tentacles", "crabbersdelight:raw_squid_tentacles",
                 List.of("hybrid_aquatic:raw_tentacle", "oceansdelight:tentacles", "minersdelight:tentacles"));
         tagOnly(inputTag, "c:foods/raw_squid", List.of("culturaldelights:squid", "minersdelight:squid"));
         tagOnly(inputTag, "c:foods/glow_squid", List.of("culturaldelights:glow_squid", "minersdelight:glow_squid"));
-        unify(inputTag, outputCanon, "c:foods/cooked_squid", "crabbersdelight:cooked_squid_tentacles",
+        unify(inputTag, outputCanon, "c:foods/cooked_squid_tentacles", "crabbersdelight:cooked_squid_tentacles",
                 List.of("hybrid_aquatic:cooked_tentacle"));
         tagOnly(inputTag, "c:foods/cooked_squid", List.of("culturaldelights:cooked_squid"));
         unify(inputTag, outputCanon, "c:foods/calamari", "culturaldelights:raw_calamari",
@@ -314,6 +314,38 @@ public final class ItemUnification {
         DROP_TO_CANONICAL = Collections.unmodifiableMap(dropCanon);
     }
 
+    // Keep outputs, secondary drops, conditions and tools intact. Only narrow the input.
+    private static final Map<String, String> CUTTING_INPUTS = Map.ofEntries(
+            Map.entry("moredelight:cutting/bread_slice", "unbound:whole_bread"),
+            Map.entry("culturaldelights:cutting/raw_calamari", "unbound:whole_raw_squid"),
+            Map.entry("culturaldelights:cutting/raw_calamari_from_glowsquid", "unbound:whole_glow_squid"),
+            Map.entry("minersdelight:cutting/squid", "unbound:whole_miners_squid"),
+            Map.entry("minersdelight:cutting/glow_squid", "unbound:whole_miners_glow_squid"),
+            Map.entry("oceansdelight:cutting/cutting/tentacles", "c:foods/raw_squid_tentacles"),
+            Map.entry("rusticdelight:cutting/calamari_slice", "unbound:whole_calamari"),
+            Map.entry("rusticdelight:cutting/cooked_calamari_slice", "unbound:whole_cooked_calamari"),
+            Map.entry("ubesdelight:farmersdelight/cutting/garlic_chop_from_garlic", "unbound:whole_garlic"),
+            Map.entry("ubesdelight:farmersdelight/cutting/ginger_chop_from_ginger", "unbound:whole_ginger"));
+
+    private static void adaptIngredients(ResourceLocation id, JsonObject recipe) {
+        if (!(recipe.get("ingredients") instanceof JsonArray ingredients)) return;
+        String tag = CUTTING_INPUTS.get(id.toString());
+        if (tag != null && ingredients.size() == 1 && ingredients.get(0) instanceof JsonObject input
+                && input.size() == 1 && (input.has("item") || input.has("tag"))) {
+            input.remove("item");
+            input.addProperty("tag", tag);
+        }
+        if (id.getNamespace().equals("createcafe") && id.getPath().startsWith("mixing/")) {
+            for (JsonElement element : ingredients) {
+                if (element instanceof JsonObject fluid && fluid.has("fluidTag")
+                        && !fluid.has("fluid_tag") && !fluid.has("fluid")) {
+                    fluid.add("tag", fluid.remove("fluidTag"));
+                    fluid.addProperty("type", "neoforge:tag");
+                }
+            }
+        }
+    }
+
     private ItemUnification() {}
 
     private static void unify(Map<String, String> inputTag, Map<String, String> outputCanon,
@@ -340,6 +372,7 @@ public final class ItemUnification {
             }
             int beforeIn = stats[0];
             int beforeOut = stats[1];
+            if (entry.getValue() instanceof JsonObject recipe) adaptIngredients(id, recipe);
             unifyRecipeJson(entry.getValue(), stats);
             if (stats[0] != beforeIn || stats[1] != beforeOut) {
                 stats[2]++;
@@ -392,23 +425,10 @@ public final class ItemUnification {
             return;
         }
 
-        // Handle neoforge:components ingredients referencing a unified duplicate item (e.g. bakeries:olive_oil with damage component)
+        // A component predicate is not equivalent to a tag, even for a known duplicate.
         if (obj.has("type") && obj.get("type").isJsonPrimitive()
-                && "neoforge:components".equals(obj.get("type").getAsString())
-                && obj.has("items") && obj.get("items").isJsonPrimitive()) {
-            String itemId = obj.get("items").getAsString();
-            if (OUTPUT_TO_CANONICAL.containsKey(itemId)) {
-                String tag = INPUT_TO_TAG.get(itemId);
-                if (tag != null) {
-                    obj.remove("type");
-                    obj.remove("items");
-                    obj.remove("components");
-                    obj.remove("strict");
-                    obj.addProperty("tag", tag);
-                    stats[0]++;
-                    return;
-                }
-            }
+                && "neoforge:components".equals(obj.get("type").getAsString())) {
+            return;
         }
 
         // Standard single-item ingredient object: {"item": "ns:id"} (without tag/components/nbt/fluid)
