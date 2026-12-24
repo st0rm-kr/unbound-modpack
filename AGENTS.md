@@ -17,6 +17,6 @@ description: UNBOUND modpack mandatory rule: adding any new mod requires 4-layer
    - **不合并/不隐藏成品菜肴与饮品**（保护 `Spice of Life: Carrot Edition` 的吃新食物加血量上限体系）。
    - **不合并功能/机制不同的方块、工具、机器或世界生成矿石/野生作物**（如扳手、炉灶、不同机制绳索、`silentgear:iron_rod`、不同用途装备配件等；若需配方互通仅用 `tagOnly` 互通标签，不改写输出、不隐藏 JEI）。
 5. **四层同步与安全守卫**：
-   - 必须同步更新 `ItemUnification.java`（含配方重写与掉落表）、`unify_items.js`（标签与旧存档 1:1 转换）和 `unify_jei_hide.js`（隐藏被替代的旧重复项），详见技能 `unbound-item-unification`。
+   - 必须同步更新 `ItemUnification.java`（含配方重写与掉落表）、`unify_items.js`（全量共享标签与各模组私有标签继承；**禁止**靠工作台 1:1 转换配方凑合互通）和 `unify_jei_hide.js`（隐藏被替代的旧重复项），详见技能 `unbound-item-unification`。
    - KubeJS 脚本中所有物品引用必须用 `Item.exists(id)` 守卫，防止 JAR 内未注册的贴图/模型残桩导致脚本报错。
 6. **实机验证门禁**：合并修改后必须通过 ModMind 构建并在 8GB 测试会话（`maxMemoryMb: 8192`）中核查 `[UnboundUnify]` 统计、零统一配方解析错误、零 KubeJS 报错及随机抽样掉落/标签/JEI 正常。

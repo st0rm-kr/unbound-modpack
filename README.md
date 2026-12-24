@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.2-blueviolet?style=for-the-badge" alt="Version 0.4.2" />
+  <img src="https://img.shields.io/badge/Version-0.4.3-blueviolet?style=for-the-badge" alt="Version 0.4.3" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.2`**（**星海百味版 · 全面兼容修复**）：新增 **160 道原创异星融合料理**（全包 **295 个 Mod · 2,977 种可食用食物**）、轻量化出货箱配方，并完成全包 295 Mod 跨模组互相覆盖全面排查与修复（恢复被覆写的墨囊/荧光墨囊/牛掉落表与 35 条原版/农夫乐事/拓展乐事配方）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.3`**（**星海百味版 · 纯标签原生互通升级**）：新增 **160 道原创异星融合料理**（全包 **295 个 Mod · 2,977 种可食用食物**）、轻量化出货箱配方，完成全包 295 Mod 跨模组覆盖排查修复，并将同类物品统一升级为**纯标签原生互通**（移除 193 条冗余工作台 1:1 转换配方、全量传播 `1,859` 条物品标签绑定、自动重写 `1,225` 条配方）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
@@ -248,7 +248,7 @@
 
 ### 安装步骤（`.mrpack`）
 
-1. 前往本仓库的 **Releases** 页面下载最新 **`0.4.2`** 的 `unbound.mrpack` 整合包文件；
+1. 前往本仓库的 **Releases** 页面下载最新 **`0.4.3`** 的 `unbound.mrpack` 整合包文件；
 2. 打开支持 Modrinth `.mrpack` 格式的启动器（推荐 **PCL2**、**HMCL**、**Modrinth App** 或 **Prism Launcher**）；
 3. 直接将 `unbound.mrpack` 拖入启动器窗口，等待自动安装依赖并补全资源；
 4. 在启动器设置中将游戏内存调整为 **8 GB ~ 12 GB**，选择 **Java 21**，点击启动即可！

@@ -23,11 +23,11 @@ public final class ItemUnification {
 
     private static final Set<String> INPUT_KEYS = Set.of(
             "ingredient", "ingredients", "key", "input", "inputs",
-            "addition", "base", "template", "sequence"
+            "addition", "base", "template", "sequence", "list"
     );
 
     private static final Set<String> OUTPUT_KEYS = Set.of(
-            "result", "results", "output", "outputs"
+            "result", "results", "output", "outputs", "primary"
     );
 
     public static final Map<String, String> INPUT_TO_TAG;
@@ -390,6 +390,25 @@ public final class ItemUnification {
                 rewriteOutputs(obj.get("results"), stats);
             }
             return;
+        }
+
+        // Handle neoforge:components ingredients referencing a unified duplicate item (e.g. bakeries:olive_oil with damage component)
+        if (obj.has("type") && obj.get("type").isJsonPrimitive()
+                && "neoforge:components".equals(obj.get("type").getAsString())
+                && obj.has("items") && obj.get("items").isJsonPrimitive()) {
+            String itemId = obj.get("items").getAsString();
+            if (OUTPUT_TO_CANONICAL.containsKey(itemId)) {
+                String tag = INPUT_TO_TAG.get(itemId);
+                if (tag != null) {
+                    obj.remove("type");
+                    obj.remove("items");
+                    obj.remove("components");
+                    obj.remove("strict");
+                    obj.addProperty("tag", tag);
+                    stats[0]++;
+                    return;
+                }
+            }
         }
 
         // Standard single-item ingredient object: {"item": "ns:id"} (without tag/components/nbt/fluid)
