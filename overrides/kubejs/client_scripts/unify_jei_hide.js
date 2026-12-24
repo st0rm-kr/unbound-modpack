@@ -161,6 +161,7 @@ const HIDDEN_DUPLICATES = [
   'brewinandchewin:jerky',
   'gan_delight_reborn:cooked_duck',
   'naturalist:fat',
+  'kaleidoscope_cookery:oil',
   'gan_delight_reborn:tripe',
   'hybrid_aquatic:raw_crab',
   'naturalist:crab',

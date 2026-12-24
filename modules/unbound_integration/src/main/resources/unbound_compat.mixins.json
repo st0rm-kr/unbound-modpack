@@ -9,7 +9,11 @@
     "ShippingBoxMenuMixin",
     "ShippingBoxViScriptCompatMixin",
     "FarmersDelightModTagsCompatMixin",
-    "BlockEntityTypeDeferredSetGuardMixin"
+    "BlockEntityTypeDeferredSetGuardMixin",
+    "CuisineDelightFoodMixin",
+    "KaleidoscopeOilPotBlockMixin",
+    "KaleidoscopeOilPotHandlerMixin",
+    "RelicsResearchAutoUnlockMixin"
   ],
   "injectors": {"defaultRequire": 1}
 }
