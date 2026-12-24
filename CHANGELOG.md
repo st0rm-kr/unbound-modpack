@@ -4,6 +4,26 @@
 
 ---
 
+## [0.4.7] - 2026-12-25
+
+### 🛠️ 全包 295 Mod 深度审计与四层标签通用化大补全（大蒜/蒜瓣/食用油/辣椒/茶叶/金属/35 组存储箱全覆盖）
+- **独立子 Agent 全量扫描 295 Mod（含 131 个 Jar-in-Jar、24,325 条配方、3,422 个标签、中英文与汉化包译名）并一次性补齐全部遗漏**：
+  - **彻底根治「两个大蒜用途不通」与大蒜家族断层**：
+    - 统一 `dumplings_delight:garlic_crate` 与 `ubesdelight:garlic_crate`（`箱装大蒜`），消除 3×3 配方冲突与 JEI 双条目。
+    - 解除此前对 `dumplings_delight:garlic_clove`（蒜瓣）、`ubesdelight:garlic_chop`（蒜末）和 `ubesdelight:ginger_chop`（姜末）的 `#c:crops/garlic` / `#c:crops/ginger` 排除，使其可在全包大蒜/生姜烹饪配方（含赣菜 62 道大蒜配方、Ube's Delight、饺子乐事及全部炒锅/异星菜肴）中直接通用；同时在 `ItemUnification.CUTTING_INPUTS` 中将全部整蒜/整姜切配、搅拌与装箱配方锁定为 `unbound:whole_garlic` / `unbound:whole_ginger`，彻底杜绝刷物品循环。
+  - **修复引擎与脚本系统性盲区**：
+    - `ItemUnification.INPUT_KEYS` 新增 `bait_item` 与 `carcass`，修复鱼笼诱饵与屠宰案板配方硬编码重复物品问题。
+    - 修正 `unify_items.js` 将物品 `gan_delight_reborn:soyaoil` 误当标签的笔误，补录漏网的 `gan_delight_reborn:cook_oil`（92 条配方）；清理 `unbound_wok_bridge.js` 中 90+ 处硬编码重复物品输入，全部切换为 `#c:...` 统一标签。
+  - **16 组既有分组补齐漏网兄弟项 + 12 组补齐跨模组私有标签**：补录 `gan_delight_reborn:cook_oil`、`chilli_pepper`、`black_pepper`、`muffins_thaidelight:pepper` / `pepper_seeds`、`unbound:copper_sheet`（76 条配方）、`butchercraft:ground_beef`、`youkaishomecoming:ice_cube`、`bakeries:bottle_milk` / `raw_coffee_bean` / `coffee_bean` / `raw_salt_block` / `salt_water_bucket`、`createcafe:coffee_fruit`、`kaleidoscope_cookery:tea_seed`，并补齐 12 组既有分组缺失的模组私有标签（含 `#c:strings`、`#supplementaries:ropes`、`#c:foods/bread`、各类鱼类/海鲜标签等）。
+  - **新增 65 组全四层统一（全包重复重定向从 192 项扩展至 `292` 项）**：
+    - **24 组食材/作物/肉类/茶饮**：韭菜、青辣椒/绿椒、黄豆、红豆、红薯/烤红薯、竹笋、薄荷、半个椰子、烤花生、咸面团、山羊奶桶、生鸭肉/鸭蛋、生熟羊排、生碎猪肉/猪肉馅、肠衣、绿茶叶、红茶叶、鲜茶叶、干茶叶、咖啡粉、白/绿葡萄。
+    - **6 组工业金属与矿物**：铁粉、铅锭、铅块、粗方铅、粗方铅块、硫磺。
+    - **35 组 3×3 冲突存储箱/袋/捆**：大蒜箱、茄子箱、黄瓜箱、玉米箱（4 Mod）、玉米粒袋、花生箱（3 Mod）、燕麦捆、棉花捆、面粉袋（4 Mod）、盐袋（3 Mod）、咖啡豆袋（3 Mod）、洋葱/番茄/烂番茄/胡萝卜/土豆/甜菜/毒土豆/苹果（5 Mod）/金苹果/金胡萝卜/蓝莓/樱桃/柠檬/橘子/芒果/红葡萄/甜浆果/发光浆果/可可豆/糖/火药/蘑菇/羽毛存储箱全部统一，消除 3×3 合成冲突。
+  - **新增 30 组 `tagOnly` 互通标签**：让 `kaleidoscope_cookery:raw_dough`（保留手拉面机制）、`kaleidoscope_cookery:raw_noodles`（生面条与生面互通）、蒜瓣/蒜末/姜末、特色奶酪（马苏里拉/山羊/绵羊/猩红等）、魔鬼椒、木奶桶、生龙虾/螯虾、切片面包/吐司、爆米花/腌黄瓜/腌洋葱/腌甜菜/咸鱼/玉米片、外星海盐/珍珠/蟹肉、石灰岩、干冰、稻草捆、面包刀、肥皂及盐矿/方铅矿均可在配方中无缝互通，同时完整保护 `Spice of Life: Carrot Edition` 菜肴多样性与各模组专属机制。
+  - **8GB 实机验证**：KubeJS `4/4` startup + `5/5` client + `13/13` server 零报错零警告；`[UnboundUnify]` 统一 **`220` 组（`2,660` 条标签绑定）**，重写 **`2,378` 个配方输入与 `409` 个配方输出（覆盖 `1,714` 条配方）**，零统一解析错误。
+
+---
+
 ## [0.4.6] - 2026-12-25
 
 ### 🛠️ 森罗炒锅双油脂启动验证、机械动力石磨全量桥接森罗石磨、支持 Shift+右键抱起刷怪笼
