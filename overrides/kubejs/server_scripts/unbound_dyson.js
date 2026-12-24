@@ -27,6 +27,6 @@ ServerEvents.recipes(event => {
     P: 'create:iron_sheet', A: 'create:andesite_alloy', N: 'minecraft:iron_nugget'
   }).id('unbound:dyson/beam_batch')
   event.shaped(Item.of(dcp + 'solar_sail', 24), ['GPG', ' L ', 'GPG'], {
-    G: 'minecraft:glass_pane', P: 'create:copper_sheet', L: 'minecraft:lapis_lazuli'
+    G: 'minecraft:glass_pane', P: '#c:plates/copper', L: 'minecraft:lapis_lazuli'
   }).id('unbound:dyson/solar_sail_batch')
 })

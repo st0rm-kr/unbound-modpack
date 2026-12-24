@@ -11,12 +11,12 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.3-blueviolet?style=for-the-badge" alt="Version 0.4.3" />
+  <img src="https://img.shields.io/badge/Version-0.4.4-blueviolet?style=for-the-badge" alt="Version 0.4.4" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
   <img src="https://img.shields.io/badge/Mods-295-ff69b4?style=for-the-badge" alt="295 Mods" />
-  <img src="https://img.shields.io/badge/Foods-2977%2B%20Dishes-ff8c00?style=for-the-badge" alt="2977+ Dishes" />
+  <img src="https://img.shields.io/badge/Foods-3056%2B%20Dishes-ff8c00?style=for-the-badge" alt="3056+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
 </p>
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.3`**（**星海百味版 · 纯标签原生互通升级**）：新增 **160 道原创异星融合料理**（全包 **295 个 Mod · 2,977 种可食用食物**）、轻量化出货箱配方，完成全包 295 Mod 跨模组覆盖排查修复，并将同类物品统一升级为**纯标签原生互通**（移除 193 条冗余工作台 1:1 转换配方、全量传播 `1,859` 条物品标签绑定、自动重写 `1,225` 条配方）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.4`**（**星海百味版 · 铁锅中华名菜与出货箱经济全修复**）：全新扩充 **80 道中华八大菜系铁锅名菜 + 443 道炒锅双轨菜肴**（全包 **295 个 Mod · 3,056+ 种可食用食物 · 580+ 道炒锅菜肴**），彻底修复 **出货箱卖货不到账 & 全包食物/食材底部收购价显示**、**CarryOn 抱起生物摇头动画冲突** 与 **烈焰火盆合成下界砖诡异配方**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
@@ -248,7 +248,7 @@
 
 ### 安装步骤（`.mrpack`）
 
-1. 前往本仓库的 **Releases** 页面下载最新 **`0.4.3`** 的 `unbound.mrpack` 整合包文件；
+1. 前往本仓库的 **Releases** 页面下载最新 **`0.4.4`** 的 `unbound.mrpack` 整合包文件；
 2. 打开支持 Modrinth `.mrpack` 格式的启动器（推荐 **PCL2**、**HMCL**、**Modrinth App** 或 **Prism Launcher**）；
 3. 直接将 `unbound.mrpack` 拖入启动器窗口，等待自动安装依赖并补全资源；
 4. 在启动器设置中将游戏内存调整为 **8 GB ~ 12 GB**，选择 **Java 21**，点击启动即可！

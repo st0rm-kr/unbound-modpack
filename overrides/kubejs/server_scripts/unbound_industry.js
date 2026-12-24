@@ -1,13 +1,13 @@
 // 无垠 · 工业配方。保留最初的手工路线和首航成本。
-// 辊压机再压一遍铁板成型。铜制件只用机械动力铜板，避免共用铜板标签绕过加工。
+// 辊压机再压一遍铁板成型。铜制件接受统一铜板标签。
 ServerEvents.recipes(event => {
   const recipes = [
     {"id":"hull_press","output":"unbound:hull_plate","count":2,"press":"create:iron_sheet"},
-    {"id":"rolled_tube","output":"unbound:copper_tube","count":1,"pattern":["CCC"],"key":{"C":"create:copper_sheet"}},
-    {"id":"stamped_gears","output":"unbound:copper_gear","count":2,"pattern":[" C ","CNC"],"key":{"C":"create:copper_sheet","N":"minecraft:iron_nugget"}},
-    {"id":"valve","output":"unbound:valve","count":1,"pattern":["CNC","CLC"],"key":{"C":"create:copper_sheet","N":"minecraft:iron_nugget","L":"minecraft:lever"}},
+    {"id":"rolled_tube","output":"unbound:copper_tube","count":1,"pattern":["CCC"],"key":{"C":"#c:plates/copper"}},
+    {"id":"stamped_gears","output":"unbound:copper_gear","count":2,"pattern":[" C ","CNC"],"key":{"C":"#c:plates/copper","N":"minecraft:iron_nugget"}},
+    {"id":"valve","output":"unbound:valve","count":1,"pattern":["CNC","CLC"],"key":{"C":"#c:plates/copper","N":"minecraft:iron_nugget","L":"minecraft:lever"}},
     {"id":"titanium_beams","output":"dysoncubeproject:beam","count":48,"pattern":[" P ","ATA","PDP"],"key":{"P":"create:iron_sheet","A":"create:andesite_alloy","T":"#c:ingots/titanium","D":"ae2:calculation_processor"}},
-    {"id":"titanium_sails","output":"dysoncubeproject:solar_sail","count":64,"pattern":["GCG","LTA","GCG"],"key":{"G":"minecraft:glass_pane","C":"create:copper_sheet","L":"ae2:logic_processor","T":"#c:ingots/titanium","A":"powah:capacitor_basic"}}
+    {"id":"titanium_sails","output":"dysoncubeproject:solar_sail","count":64,"pattern":["GCG","LTA","GCG"],"key":{"G":"minecraft:glass_pane","C":"#c:plates/copper","L":"ae2:logic_processor","T":"#c:ingots/titanium","A":"powah:capacitor_basic"}}
   ]
 
   recipes.forEach(row => {

@@ -1,6 +1,8 @@
 package dev.modmind.unbound_integration;
 
 import java.util.List;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.fml.loading.FMLLoader;
 import java.util.Set;
 import org.objectweb.asm.tree.ClassNode;
 import org.objectweb.asm.tree.FieldInsnNode;
@@ -31,7 +33,14 @@ public final class UnboundCompatMixinPlugin implements IMixinConfigPlugin {
     public String getRefMapperConfig() { return null; }
 
     @Override
-    public boolean shouldApplyMixin(String targetClassName, String mixinClassName) { return true; }
+    public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
+        if (mixinClassName.endsWith(".MuffinsServerPayloadMixin")) {
+            var mods = FMLLoader.getLoadingModList();
+            return FMLLoader.getDist() == Dist.DEDICATED_SERVER && mods != null
+                    && mods.getModFileById("muffins_ovenapi") != null;
+        }
+        return !mixinClassName.endsWith(".ShippingBoxMenuMixin") || FMLLoader.getDist() == Dist.DEDICATED_SERVER;
+    }
 
     @Override
     public void acceptTargets(Set<String> myTargets, Set<String> otherTargets) {}
@@ -41,9 +50,44 @@ public final class UnboundCompatMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public void preApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
+        if (mixinClassName.endsWith(".ShippingBoxMenuMixin")) {
+            useInventoryLevel(targetClass);
+        }
         if ("dev.modmind.unbound_integration.mixin.FarmersDelightModTagsCompatMixin".equals(mixinClassName)
                 && "vectorwing.farmersdelight.common.tag.ModTags".equals(targetClassName)) {
             restoreFarmersDelightCabbageRollTag(targetClass);
+        }
+    }
+
+    // Shipping Box 1.3.2: the verifier resolves ClientLevel even when only the server
+    // constructor is used. Resolve the level from the menu owner in the network overload.
+    private static void useInventoryLevel(ClassNode node) {
+        String level = "Lnet/minecraft/world/level/Level;";
+        String player = "net/minecraft/world/entity/player/Player";
+        for (var method : node.methods) {
+            boolean network = method.name.equals("<init>") && method.desc.equals(
+                    "(ILnet/minecraft/world/entity/player/Inventory;Lnet/minecraft/network/RegistryFriendlyByteBuf;)V");
+            if (!network && !method.name.equals("findBlockEntity")) continue;
+            var code = method.instructions;
+            for (var insn : code.toArray()) {
+                if (network && insn instanceof MethodInsnNode call && call.name.equals("<init>")
+                        && call.owner.equals(node.superName)) {
+                    var initialize = new InsnList();
+                    initialize.add(new VarInsnNode(ALOAD, 0));
+                    initialize.add(new VarInsnNode(ALOAD, 2));
+                    initialize.add(new FieldInsnNode(GETFIELD, "net/minecraft/world/entity/player/Inventory",
+                            "player", "L" + player + ";"));
+                    initialize.add(new MethodInsnNode(INVOKEVIRTUAL, player, "level", "()" + level, false));
+                    initialize.add(new FieldInsnNode(PUTFIELD, node.name, "menuLevel", level));
+                    code.insert(insn, initialize);
+                }
+                if (insn instanceof FieldInsnNode field && field.owner.equals("net/minecraft/client/Minecraft")
+                        && field.name.equals("level") && field.getPrevious() instanceof MethodInsnNode call
+                        && call.name.equals("getInstance") && call.owner.equals(field.owner)) {
+                    code.set(call, new VarInsnNode(ALOAD, 0));
+                    code.set(field, new FieldInsnNode(GETFIELD, node.name, "menuLevel", level));
+                }
+            }
         }
     }
 

@@ -1,8 +1,7 @@
-﻿// UNBOUND · 在 JEI 中隐藏全部已统一合并的旧版重复物品（保留所有标准项与风味成品菜肴）
+// UNBOUND · 在 JEI 中隐藏全部已统一合并的旧版重复物品（保留所有标准项与风味成品菜肴）
 const HIDDEN_DUPLICATES = [
   'create:dough',
   'refurbished_furniture:dough',
-  'bakery:dough',
   'farm_and_charm:dough',
   'bakeries:sweet_dough',
   'hearthandharvest:flour',
@@ -112,7 +111,6 @@ const HIDDEN_DUPLICATES = [
   'gan_delight_reborn:celery',
   'ubesdelight:garlic',
   'gan_delight_reborn:garlic',
-  'culturaldelights:ginger',
   'gan_delight_reborn:ginger',
   'expandeddelight:chili_pepper',
   'expandeddelight:chili_pepper_seeds',

@@ -5,6 +5,9 @@
   "plugin": "dev.modmind.unbound_integration.UnboundCompatMixinPlugin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "MuffinsServerPayloadMixin",
+    "ShippingBoxMenuMixin",
+    "ShippingBoxViScriptCompatMixin",
     "FarmersDelightModTagsCompatMixin",
     "BlockEntityTypeDeferredSetGuardMixin"
   ],

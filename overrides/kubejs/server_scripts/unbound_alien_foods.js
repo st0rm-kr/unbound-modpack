@@ -2,7 +2,7 @@
 ServerEvents.recipes(event => {
   event.shapeless('2x kubejs:lunar_selenite_mochi', [
     'unbound:alien_dust',
-    'farmersdelight:cooked_rice',
+    '#c:foods/cooked_rice',
     'minecraft:sugar',
     'minecraft:milk_bucket'
   ]).replaceIngredient('minecraft:milk_bucket', 'minecraft:bucket')
@@ -11,7 +11,7 @@ ServerEvents.recipes(event => {
     'unbound:firefruit',
     'minecraft:cooked_beef',
     'minecraft:stick',
-    'farmersdelight:onion'
+    '#c:crops/onion'
   ])
 
   event.shapeless('2x kubejs:jovian_ammonia_sorbet', [
@@ -24,8 +24,8 @@ ServerEvents.recipes(event => {
   event.shapeless('2x kubejs:thalassian_amber_sushi', [
     'unbound:amber_kelp',
     'unbound:crab_meat',
-    'farmersdelight:cooked_rice',
-    'farmersdelight:cooked_rice'
+    '#c:foods/cooked_rice',
+    '#c:foods/cooked_rice'
   ])
 
   event.shapeless('2x kubejs:zero_g_bubble_parfait', [
@@ -58,7 +58,7 @@ ServerEvents.recipes(event => {
     B: 'unbound:bubble_fruit',
     F: 'unbound:firefruit',
     C: 'unbound:chorus_honey',
-    R: 'farmersdelight:cooked_rice',
+    R: '#c:foods/cooked_rice',
     S: 'unbound:fallen_star_core',
     T: 'unbound:amber_kelp',
     D: 'unbound:deep_jelly'
@@ -70,15 +70,15 @@ ServerEvents.recipes(event => {
     'unbound_mega:zero_g_starfruit',
     'farmersdelight:pie_crust',
     'minecraft:sugar',
-    'farmersdelight:milk_bottle'
-  ]).replaceIngredient('farmersdelight:milk_bottle', 'minecraft:glass_bottle')
+    '#c:foods/milk_bottle'
+  ]).replaceIngredient('#c:foods/milk_bottle', 'minecraft:glass_bottle')
 
   event.shapeless('2x kubejs:magma_truffle_ramen', [
     'unbound_mega:mantle_truffle',
     'unbound_mega:mantle_truffle',
-    'farmersdelight:raw_pasta',
+    '#c:foods/raw_pasta',
     'minecraft:cooked_beef',
-    'farmersdelight:onion',
+    '#c:crops/onion',
     'minecraft:bowl'
   ])
 
@@ -99,7 +99,7 @@ ServerEvents.recipes(event => {
     C: 'unbound_mega:corona_pepper',
     M: 'unbound_mega:mantle_truffle',
     V: 'unbound_mega:void_frostberry',
-    R: 'farmersdelight:cooked_rice',
+    R: '#c:foods/cooked_rice',
     G: 'minecraft:golden_apple',
     S: 'unbound_mega:corona_pepper'
   })

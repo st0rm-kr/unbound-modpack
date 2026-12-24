@@ -10,13 +10,15 @@
     "SolCarrotConfigMixin",
     "SolCarrotProgressInfoMixin",
     "SolCarrotMaxHealthMixin",
-    "RecipeUnifierMixin"
+    "BearnaiseMixerMixin", "IngredientTagSourceMixin", "RecipeUnifierMixin", "SliceAndDiceIngredientMixin",
+    "MerchantOfferAccessor", "VillagerOffersMixin"
   ],
   "client": ["JournalBox", "JournalChapterMixin", "JournalFrameMixin",
     "JournalSearchMixin", "JournalResultMixin", "JournalScreenMixin", "JournalMemoryMixin",
     "SecuritySeaBoatRendererMixin", "LrtacticalIdleAnimationMixin", "MetalUpscalerStencilCompatMixin",
     "IrisPipelineVoxyCompatMixin", "DiegesisBookSearchMixin", "HandsOnVanillaBookSearchMixin",
     "HandsOnDelightBookSearchMixin", "HandsOnJeiBookmarkLayoutMixin",
-    "HandsOnRecipeBookStateMixin", "FramedDoubleBlockModelMixin"],
+    "HandsOnRecipeBookStateMixin", "FramedDoubleBlockModelMixin",
+    "CarryOnRenderStabilityMixin", "ShippingBoxTooltipPolishMixin"],
   "injectors": {"defaultRequire": 1}
 }
