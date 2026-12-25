@@ -134,7 +134,7 @@ ServerEvents.recipes(event => {
       carrier: carrierObj,
       ingredients: ingredients,
       result: { id: outId, count: 1 },
-      stir_fry_min_count: entry.stir || 3,
+      stir_fry_count: entry.stir || 3,
       time: entry.time || 200
     }).id('unbound_wok:cuisinedelight/' + entry.id)
     added++
