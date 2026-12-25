@@ -11,11 +11,11 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.11-blueviolet?style=for-the-badge" alt="Version 0.4.11" />
+  <img src="https://img.shields.io/badge/Version-0.4.12-blueviolet?style=for-the-badge" alt="Version 0.4.12" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-295-ff69b4?style=for-the-badge" alt="295 Mods" />
+  <img src="https://img.shields.io/badge/Mods-296-ff69b4?style=for-the-badge" alt="296 Mods" />
   <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.11`**（**星海百味版 · 全包 500+ 森罗炒锅配方修复 + 煎锅提示修复 + 老存档商店自动刷新**）：全包 **295 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴**，彻底修复 Rhino 循环常量 Bug 导致 500+ 道炒锅配方原料全部重复为首格食材并产生冲突的问题，清理非食物炒锅误桥接项，并包含烹饪乐事煎锅提示修复、老存档商店自动刷新（1,310 件商品）、全包 1,434 条深度汉化及可用 **AE2 通用压印模板**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.12`**（**星海百味版 · 彩色叠层单排血条 + 全包 500+ 森罗炒锅配方修复 + 煎锅提示修复**）：全包 **296 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴**，新增 **Colorful Hearts** 将高血量多排心形优雅压缩为单排彩色叠层显示（完美兼容 Detail Armor Bar 与 AppleSkin），修复 500+ 道炒锅配方原料异常与烹饪乐事煎锅提示，并包含老存档商店自动刷新（1,310 件商品）、全包 1,434 条深度汉化及可用 **AE2 通用压印模板**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
