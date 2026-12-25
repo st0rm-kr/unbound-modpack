@@ -4,6 +4,15 @@
 
 ---
 
+## [0.4.20] - 2026-12-26
+
+### 🛠️ 修复 CarryOn 与 Automobility 机动车（及其他载具模组）Shift+右键冲突
+- **根因定位**：CarryOn 的 `forbiddenEntities`（禁止抱起实体黑名单）中未包含 `automobility:*`，导致玩家空手 **Shift + 右键** 机动车（意图打开箱子/工作台等车尾附件）时，CarryOn 截胡触发抱起实体并施加缓慢（Slowness）效果引起 FOV 视角缩小，同时吞掉了 Automobility 原本的开箱交互。
+- **修复**（[carryon-common.toml](overrides/config/carryon-common.toml)）：将 `automobility:*`、`immersive_aircraft:*`、`man_of_many_planes:*`、`superbwarfare:*`、`unbound:*`、`railways:*` 加入 CarryOn 的 `forbiddenEntities` 与 `forbiddenStacking` 黑名单，彻底防止误抱起载具或拦截载具交互。
+- **8GB 实机验证**：`carryon-common.toml` 零报错加载，实机测试带箱子车尾附件的 `automobility:automobile` 交互正常（车外 Shift+右键 与 车内按 `E` 均可正常打开箱子，不再触发 CarryOn 缓慢/视角缩小）。
+
+---
+
 ## [0.4.19] - 2026-12-26
 
 ### 🛠️ 安装 AE2 JEI Integration，恢复 AE2 全系机器在 JEI 中的配方显示（与商店并存）
