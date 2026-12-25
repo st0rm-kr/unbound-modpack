@@ -14,7 +14,11 @@
     "KaleidoscopeOilPotBlockMixin",
     "KaleidoscopeOilPotHandlerMixin",
     "RelicsResearchAutoUnlockMixin",
-    "CarryOnSpawnerAllowMixin"
+    "CarryOnSpawnerAllowMixin",
+    "DysonRailEjectorSyncMixin"
+  ],
+  "client": [
+    "DysonRailEjectorRenderMixin"
   ],
   "injectors": {"defaultRequire": 1}
 }

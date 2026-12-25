@@ -4,6 +4,20 @@
 
 ---
 
+## [0.4.13] - 2026-12-25
+
+### 🛠️ 修复戴森立方计划（Dyson Cube Project）电磁轨道弹射器发射结构梁/太阳帆时缺乏蓄能与发射动画的问题
+- **根因定位（上游 3 处叠加问题）**：
+  1. **蓄能进度未同步至客户端**：`EMRailEjectorBlockEntity` 构造器中先后调用了两次 `.setOnTickWork(...)`，后一次耗电回调覆盖了前一次的 `syncObject(progressBarComponent)`，导致客户端 `progress` 始终为 `0`，既无法渲染蓄能电弧，也不会触发发射音效。
+  2. **自定义核心着色器与 Iris 光影不兼容 + 图元错误**：原版渲染器把 2 顶点线段直接写入 `VertexFormat.Mode.QUADS` 且依赖自定义核心着色器（`DCPShaders.RAIL_ELECTRIC` / `RAIL_BEAM`），在开启 Iris 光影（Complementary / Photon / Solas / Bliss）时自定义着色器无法生效，导致蓄能电弧、炮口冲击环与升空光束不可见；同时弹丸每 Tick 移动 35.7 格瞬间出屏。
+  3. **渲染包围盒过小导致视锥剔除**：原 `getRenderBoundingBox` 仅为 3×3×3 底座范围，抬头看天空光束时整个渲染器会被直接剔除。
+- **修复**（`unbound_integration`）：
+  - 新增 [DysonRailEjectorSyncMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/DysonRailEjectorSyncMixin.java) 与 [DysonRailEjectorCompatHelper.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/compat/DysonRailEjectorCompatHelper.java)：在 `onTickWork` 与 `serverTick` 稳定同步蓄能进度及炮管俯仰/偏航角，恢复蓄能电弧与发射音效。
+  - 新增 [DysonRailEjectorRenderMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/DysonRailEjectorRenderMixin.java) 与 [DysonRailEjectorRenderHelper.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/client/DysonRailEjectorRenderHelper.java)：改用兼容 Iris 光影与原版/Sodium 的 `RenderType.lightning()` 规范四顶点双面面片渲染炮管蓄能等离子电弧、180 格冲天激光束、5 道扩散冲击波环及平滑加速升空的结构梁弹丸与彗尾；并将渲染包围盒扩展至 `200` 格彻底消除视锥剔除。
+  - 8GB 实机投喂结构梁（`dysoncubeproject:beam`）逐帧录屏验证确认：蓄能电弧、冲天双层光束、炮口冲击环与发射弹丸全部清晰可见，零日志报错。
+
+---
+
 ## [0.4.12] - 2026-12-25
 
 ### ✨ 新增 Colorful Hearts（彩色叠层血条），彻底解决高血量多排心形遮挡画面问题
