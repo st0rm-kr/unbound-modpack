@@ -4,6 +4,18 @@
 
 ---
 
+## [0.4.11] - 2026-12-25
+
+### 🛠️ 彻底修复 500+ 道森罗炒锅配方原料全部被重复为第 1 格食材的 Rhino 引擎 Bug
+- **根因**：KubeJS 7 的 Rhino JS 引擎中，在 `for` 循环体内声明 `const s = ...` 会被提升为函数作用域的只读常量——导致第 1 次迭代绑定 `ingredients[0]` 后，后续所有迭代的赋值均被静默忽略，使 `unbound_wok_bridge.js`（428 道全包炒锅桥接配方）与 `unbound_chinese_wok_80.js`（80 道中华八大菜系炒锅配方）全部退化为「全槽位重复第 1 格原料」（如「安徽牛肉板面」与「日冕牛肉板面」双双变成 5×手工宽板面并互相冲突，「担担面」变成 5×生面条）。
+- **修复**：
+  - 将 [unbound_chinese_wok_80.js](overrides/kubejs/server_scripts/unbound_chinese_wok_80.js) 与 [unbound_wok_bridge.js](overrides/kubejs/server_scripts/unbound_wok_bridge.js) 循环内变量改为 `var`，并全量审计确认全包所有 KubeJS 脚本不再存在循环内 `const` 隐患。
+  - 同步修正 [unbound_cuisinedelight_wok.js](overrides/kubejs/server_scripts/unbound_cuisinedelight_wok.js) 中的翻炒次数字段名（`stir_fry_min_count` → `stir_fry_count`）。
+  - 清理 `unbound_wok_bridge.js` 中误桥接至炒锅的 13 个非食物装饰/家电项（冰箱、鞭炮、春联、白羊毛等，原合成方式不受影响），并补全海鲜味噌汤（生鱼 + 干海带 + 生菜）与河豚汤（河豚 + 生菜）汤底原料以消除二者之间的最后 1 处配方冲突。
+  - 8GB 实机 `/reload` 热重载验证确认：零 KubeJS 报错、零失败配方；JEI 中「安徽牛肉板面」「日冕牛肉板面」「担担面」均完整恢复 5 种正确差异化食材。
+
+---
+
 ## [0.4.10] - 2026-12-25
 
 ### 🛠️ 修复 Cuisine Delight 煎锅菜肴被吞掉「不可食用 / 炒糊 / 品质 / 份数」Tooltip 问题

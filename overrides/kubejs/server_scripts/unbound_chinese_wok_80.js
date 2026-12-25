@@ -5,8 +5,8 @@ ServerEvents.recipes(event => {
     const outId = 'kubejs:' + id
     if (!Item.exists(outId)) return
     const ingObjs = []
-    for (let i = 0; i < ingredients.length; i++) {
-      const s = ingredients[i]
+    for (var i = 0; i < ingredients.length; i++) {
+      var s = ingredients[i]
       if (s.startsWith('#')) {
         ingObjs.push({ tag: s.slice(1) })
       } else {

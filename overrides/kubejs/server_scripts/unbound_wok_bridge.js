@@ -6,8 +6,8 @@ ServerEvents.recipes(event => {
     if (!Item.exists(outId)) { skipped++; return }
     if (carrier && !Item.exists(carrier)) carrier = 'minecraft:bowl'
     const ingObjs = []
-    for (let i = 0; i < ings.length; i++) {
-      const s = ings[i]
+    for (var i = 0; i < ings.length; i++) {
+      var s = ings[i]
       if (s.startsWith('#')) {
         ingObjs.push({ tag: s.slice(1) })
       } else {
@@ -79,11 +79,9 @@ ServerEvents.recipes(event => {
   bridgeWok('fruitsdelight_pineapple_fried_rice', 'fruitsdelight:pineapple_fried_rice', 1, 'minecraft:bowl', 4, 220, ['fruitsdelight:pineapple', '#c:crops/rice', '#c:crops/rice', '#c:crops/rice', '#c:foods/cabbage', '#c:eggs'])
   bridgeWok('fruitsdelight_pineapple_marinated_pork', 'fruitsdelight:pineapple_marinated_pork', 1, 'minecraft:bowl', 4, 220, ['#c:foods/raw_pork', 'fruitsdelight:pineapple_slice', 'fruitsdelight:pineapple_slice', 'fruitsdelight:pineapple_slice', 'fruitsdelight:pineapple_slice', 'minecraft:carrot'])
   bridgeWok('gan_delight_reborn_chickenessence_cxk', 'gan_delight_reborn:chickenessence_cxk', 2, 'minecraft:bowl', 4, 220, ['gan_delight_reborn:chicken_essence', 'gan_delight_reborn:chicken_essence', 'gan_delight_reborn:chicken_essence', 'gan_delight_reborn:chicken_essence', 'gan_delight_reborn:chicken_essence'])
-  bridgeWok('minecraft_white_wool', 'minecraft:white_wool', 1, null, 3, 180, ['gan_delight_reborn:bamboo_rat_fur', 'gan_delight_reborn:bamboo_rat_fur', 'gan_delight_reborn:bamboo_rat_fur', 'gan_delight_reborn:bamboo_rat_fur'])
   bridgeWok('gan_delight_reborn_laobiao_chicken_soup', 'gan_delight_reborn:laobiao_chicken_soup', 1, 'minecraft:bowl', 4, 220, ['#c:crops/green_onion', '#c:crops/ginger', 'minecraft:chicken', 'gan_delight_reborn:dates', 'gan_delight_reborn:chinese_wolfberry', '#c:salts'])
   bridgeWok('gan_delight_reborn_an_fu_ham', 'gan_delight_reborn:an_fu_ham', 1, null, 4, 220, ['#c:foods/raw_bacon', 'minecraft:bone', 'minecraft:fire_charge', '#c:salts', '#minecraft:saplings'])
   bridgeWok('gan_delight_reborn_baked_chicken_in_clay', 'gan_delight_reborn:baked_chicken_in_clay', 1, 'minecraft:bowl', 4, 220, ['#c:crops/green_onion', 'minecraft:chicken', 'gan_delight_reborn:sesame_oil', '#c:crops/ginger', 'minecraft:lily_pad', '#c:salts'])
-  bridgeWok('gan_delight_reborn_bamboo_tube', 'gan_delight_reborn:bamboo_tube', 2, null, 3, 180, ['minecraft:bamboo', 'minecraft:bamboo'])
   bridgeWok('gan_delight_reborn_braised_pork_with_rice', 'gan_delight_reborn:braised_pork_with_rice', 1, 'minecraft:bowl', 3, 180, ['minecraft:porkchop', 'gan_delight_reborn:steamed_pork_powder'])
   bridgeWok('gan_delight_reborn_celery_scallion', 'gan_delight_reborn:celery_scallion', 1, null, 3, 180, ['#c:crops/green_onion', '#c:crops/celery'])
   bridgeWok('gan_delight_reborn_chili_scallion_garlic_2', 'gan_delight_reborn:chili_scallion_garlic_2', 1, null, 3, 180, ['#c:crops/chili_pepper', '#c:crops/garlic', '#c:crops/green_onion'])
@@ -206,11 +204,11 @@ ServerEvents.recipes(event => {
   bridgeWok('kaleidoscope_cookery_zongzi', 'kaleidoscope_cookery:zongzi', 4, null, 4, 220, ['kaleidoscope_cookery:raw_zongzi', 'kaleidoscope_cookery:raw_zongzi', 'kaleidoscope_cookery:raw_zongzi', 'kaleidoscope_cookery:raw_zongzi', 'kaleidoscope_cookery:raw_zongzi', 'kaleidoscope_cookery:raw_zongzi'])
   bridgeWok('kaleidoscope_cookery_hui_noodle', 'kaleidoscope_cookery:hui_noodle', 1, 'minecraft:bowl', 4, 220, ['#c:foods/raw_mutton', '#c:foods/raw_mutton', '#c:foods/raw_mutton', '#c:foods/raw_mutton', '#c:foods/raw_pasta', '#c:foods/raw_pasta', '#c:foods/raw_pasta'])
   bridgeWok('kaleidoscope_cookery_chicken_and_mushroom_stew', 'kaleidoscope_cookery:chicken_and_mushroom_stew', 1, 'minecraft:bowl', 4, 220, ['#c:foods/raw_chicken', '#c:foods/raw_chicken', '#c:mushrooms', '#c:mushrooms', '#c:mushrooms'])
-  bridgeWok('kaleidoscope_cookery_seafood_miso_soup', 'kaleidoscope_cookery:seafood_miso_soup', 1, 'minecraft:bowl', 3, 180, ['#c:crops/lettuce', '#c:crops/lettuce', '#c:crops/lettuce'])
+  bridgeWok('kaleidoscope_cookery_seafood_miso_soup', 'kaleidoscope_cookery:seafood_miso_soup', 1, 'minecraft:bowl', 3, 180, ['#c:foods/raw_fish', 'minecraft:dried_kelp', '#c:crops/lettuce', '#c:crops/lettuce'])
   bridgeWok('kaleidoscope_cookery_wild_mushroom_rabbit_soup', 'kaleidoscope_cookery:wild_mushroom_rabbit_soup', 1, 'minecraft:bowl', 4, 220, ['#c:mushrooms', '#c:mushrooms', '#c:mushrooms', 'minecraft:rabbit', 'minecraft:rabbit'])
   bridgeWok('kaleidoscope_cookery_crimson_fungus_pot_soup', 'kaleidoscope_cookery:crimson_fungus_pot_soup', 1, 'minecraft:flower_pot', 4, 220, ['minecraft:crimson_fungus', 'minecraft:crimson_fungus', 'minecraft:crimson_fungus', 'minecraft:crimson_fungus', 'minecraft:crimson_fungus', 'minecraft:crimson_fungus'])
   bridgeWok('kaleidoscope_cookery_numbing_spicy_chicken', 'kaleidoscope_cookery:numbing_spicy_chicken', 1, 'minecraft:bowl', 4, 220, ['#c:crops/chilipepper', '#c:crops/chilipepper', '#c:foods/raw_chicken', '#c:foods/raw_chicken', '#c:foods/raw_chicken'])
-  bridgeWok('kaleidoscope_cookery_pufferfish_soup', 'kaleidoscope_cookery:pufferfish_soup', 1, 'minecraft:bowl', 3, 180, ['#c:crops/lettuce', '#c:crops/lettuce', '#c:crops/lettuce'])
+  bridgeWok('kaleidoscope_cookery_pufferfish_soup', 'kaleidoscope_cookery:pufferfish_soup', 1, 'minecraft:bowl', 3, 180, ['minecraft:pufferfish', '#c:crops/lettuce', '#c:crops/lettuce', '#c:crops/lettuce'])
   bridgeWok('kaleidoscope_cookery_hot_dry_noodles', 'kaleidoscope_cookery:hot_dry_noodles', 1, 'minecraft:bowl', 4, 220, ['#c:foods/raw_pasta', '#c:foods/raw_pasta', '#c:foods/raw_pasta', '#c:crops/chilipepper', '#c:crops/chilipepper', '#c:crops/chilipepper'])
   bridgeWok('kaleidoscope_cookery_lamb_and_radish_soup', 'kaleidoscope_cookery:lamb_and_radish_soup', 1, 'minecraft:bowl', 4, 220, ['minecraft:carrot', 'minecraft:carrot', 'minecraft:carrot', '#c:foods/raw_mutton', '#c:foods/raw_mutton'])
   bridgeWok('kaleidoscope_cookery_red_mushroom_pot_soup', 'kaleidoscope_cookery:red_mushroom_pot_soup', 1, 'minecraft:flower_pot', 4, 220, ['minecraft:red_mushroom', 'minecraft:red_mushroom', 'minecraft:red_mushroom', 'minecraft:red_mushroom', 'minecraft:red_mushroom', 'minecraft:red_mushroom'])
@@ -220,17 +218,6 @@ ServerEvents.recipes(event => {
   bridgeWok('kaleidoscope_cookery_brown_mushroom_pot_soup', 'kaleidoscope_cookery:brown_mushroom_pot_soup', 1, 'minecraft:flower_pot', 4, 220, ['minecraft:brown_mushroom', 'minecraft:brown_mushroom', 'minecraft:brown_mushroom', 'minecraft:brown_mushroom', 'minecraft:brown_mushroom', 'minecraft:brown_mushroom'])
   bridgeWok('kaleidoscope_cookery_borscht', 'kaleidoscope_cookery:borscht', 1, null, 4, 220, ['#c:foods/raw_beef', '#c:foods/raw_beef', '#c:crops/tomato', '#c:crops/tomato', '#c:crops/tomato', '#c:crops/tomato'])
   bridgeWok('kaleidoscope_cookery_buddha_jumps_over_the_wall', 'kaleidoscope_cookery:buddha_jumps_over_the_wall', 1, 'minecraft:flower_pot', 4, 220, ['#c:eggs', '#c:eggs', 'minecraft:phantom_membrane', 'minecraft:phantom_membrane', '#c:crops/lettuce', '#c:crops/lettuce', '#c:crops/lettuce', '#c:crops/lettuce'])
-  bridgeWok('kaleidoscope_chinesefood_corn_ristra', 'kaleidoscope_chinesefood:corn_ristra', 1, null, 4, 220, ['#c:crops/corn', '#c:crops/corn', '#c:crops/corn', '#c:crops/corn', '#c:crops/corn', '#c:crops/corn'])
-  bridgeWok('kaleidoscope_chinesefood_couplet', 'kaleidoscope_chinesefood:couplet', 1, null, 3, 180, ['minecraft:paper', 'minecraft:paper', 'minecraft:red_dye'])
-  bridgeWok('kaleidoscope_chinesefood_firecracker', 'kaleidoscope_chinesefood:firecracker', 4, null, 3, 180, ['minecraft:paper', 'minecraft:gunpowder', 'minecraft:red_dye'])
-  bridgeWok('kaleidoscope_chinesefood_freezer_green', 'kaleidoscope_chinesefood:freezer_green', 1, null, 3, 180, ['minecraft:green_dye', 'kaleidoscope_chinesefood:freezer_pink'])
-  bridgeWok('kaleidoscope_chinesefood_freezer_light_blue', 'kaleidoscope_chinesefood:freezer_light_blue', 1, null, 3, 180, ['minecraft:light_blue_dye', 'kaleidoscope_chinesefood:freezer_pink'])
-  bridgeWok('kaleidoscope_chinesefood_freezer_orange', 'kaleidoscope_chinesefood:freezer_orange', 1, null, 3, 180, ['minecraft:orange_dye', 'kaleidoscope_chinesefood:freezer_pink'])
-  bridgeWok('kaleidoscope_chinesefood_freezer_pink', 'kaleidoscope_chinesefood:freezer_pink', 1, null, 3, 180, ['minecraft:pink_dye', 'kaleidoscope_chinesefood:freezer'])
-  bridgeWok('kaleidoscope_chinesefood_freezer', 'kaleidoscope_chinesefood:freezer', 1, null, 3, 180, ['minecraft:white_dye', 'kaleidoscope_chinesefood:freezer_pink'])
-  bridgeWok('kaleidoscope_chinesefood_freezer_yellow', 'kaleidoscope_chinesefood:freezer_yellow', 1, null, 3, 180, ['minecraft:yellow_dye', 'kaleidoscope_chinesefood:freezer_pink'])
-  bridgeWok('kaleidoscope_chinesefood_fu_character', 'kaleidoscope_chinesefood:fu_character', 1, null, 3, 180, ['minecraft:paper', 'minecraft:red_dye', 'minecraft:black_dye'])
-  bridgeWok('kaleidoscope_chinesefood_horizontal_scroll', 'kaleidoscope_chinesefood:horizontal_scroll', 1, null, 3, 180, ['minecraft:paper', 'minecraft:red_dye'])
   bridgeWok('kaleidoscope_chinesefood_century_egg_congee', 'kaleidoscope_chinesefood:century_egg_congee', 1, 'minecraft:bowl', 4, 220, ['#c:foods/century_egg', '#c:foods/century_egg', '#c:foods/raw_pork', '#c:foods/raw_pork', '#c:crops/rice', '#c:crops/rice'])
   bridgeWok('kaleidoscope_chinesefood_douzhi', 'kaleidoscope_chinesefood:douzhi', 1, null, 3, 180, ['#kaleidoscope_chinesefood:douzhi', '#kaleidoscope_chinesefood:douzhi', '#kaleidoscope_chinesefood:douzhi'])
   bridgeWok('kaleidoscope_chinesefood_four_joy_meatballs', 'kaleidoscope_chinesefood:four_joy_meatballs', 1, null, 4, 220, ['kaleidoscope_cookery:raw_meatball', 'kaleidoscope_cookery:raw_meatball', 'kaleidoscope_cookery:raw_meatball', 'kaleidoscope_cookery:raw_meatball', '#c:crops/lettuce'])
