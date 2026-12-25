@@ -4,6 +4,18 @@
 
 ---
 
+## [0.4.18] - 2026-12-26
+
+### 🛠️ 彻底修复无垠星际商行目录在旧存档中未同步刷新（缺少工业平台）的问题
+- **根因定位**：此前 `unbound_shop_seed.js` 在 KubeJS 7 Rhino 引擎中链式调用 `server.getServerDirectory().resolve('ldlib2')...` 时路径解析异常，实际把新版 `unbound_market.shop` 写到了游戏根目录而非 ViScriptShop 真正读取的 `ldlib2/assets/viscript_shop/shop/unbound_market.shop`，导致游戏内（尤其旧存档）仍沿用 `v3` 旧版商店目录。
+- **修复**：
+  - 在 `unbound_integration` 新增纯 Java 路径桥接类 [UnboundShopSyncHelper.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/compat/UnboundShopSyncHelper.java)，直接通过 ViScriptShop 的 `Shop.FORMAT.functionDirectory()`（回退 `LDLib2.getAssetsDir()/viscript_shop/shop`）原子写入 `unbound_market.shop` 与版本标记，并清理游戏根目录残留旧文件。
+  - 更新 [unbound_shop_seed.js](overrides/kubejs/server_scripts/unbound_shop_seed.js)（目录版本升至 `v4_industrial_platform_20261226`）：先清 `ShopHelper` 磁盘缓存再刷新旧存档 `ShopSavedData` 并直接写入最新 `ShopInfo`（100% 保留玩家原有货币余额）；同时将「工业平台」「平台建造站」「填充调节器」「流体池」置顶至「**② 机械与物流**」第 1~4 位，无需翻页即可直接购买。
+  - 同步更新预置文件 `overrides/ldlib2/assets/viscript_shop/shop/unbound_market.shop` 与 `unbound_market.version`。
+- **8GB 实机界面验收**：从旧版 `v3` 预置文件启动进入世界后确认自动覆盖写入 `ldlib2/assets/viscript_shop/shop/unbound_market.shop`（1,314 件商品），实机打开商行并点击「② 机械与物流」，截图确认前 4 项直接显示工业平台（180）、平台建造站（320）、填充调节器（80）与流体池（240）。
+
+---
+
 ## [0.4.17] - 2026-12-25
 
 ### 🛒 [IP] 工业平台全系改为无垠星际商行限定商品，关闭工作台合成配方
