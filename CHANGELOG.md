@@ -4,6 +4,16 @@
 
 ---
 
+## [0.4.14] - 2026-12-25
+
+### 🛠️ 移除动力冲压机「铁板 → 蒙皮板」二次冲压配方，避免压制铁板被误压
+- **问题**：此前 [unbound_industry.js](overrides/kubejs/server_scripts/unbound_industry.js) 额外注册了 `unbound:industry/hull_press`（`1× create:iron_sheet → 2× unbound:hull_plate`），导致玩家在置物台或地面使用动力冲压机压制铁锭时，刚成型的铁板会立即被连续冲压成蒙皮板。
+- **修复**：
+  - 从 [unbound_industry.js](overrides/kubejs/server_scripts/unbound_industry.js) 移除 `unbound:industry/hull_press` 二次冲压配方，保留 Unbound 原版工作台配方（`3 铁锭 → 4 蒙皮板`）。
+  - 8GB 实机验证确认：置物台上 2 个铁锭经动力冲压机压成 2 个铁板（`create:iron_sheet`）后冲压机立即停机（`Running: 0b`），不再继续二次冲压；原版 `unbound:hull_plate` 配方正常保留，KubeJS 0 失败配方。
+
+---
+
 ## [0.4.13] - 2026-12-25
 
 ### 🛠️ 修复戴森立方计划（Dyson Cube Project）电磁轨道弹射器发射结构梁/太阳帆时缺乏蓄能与发射动画的问题
