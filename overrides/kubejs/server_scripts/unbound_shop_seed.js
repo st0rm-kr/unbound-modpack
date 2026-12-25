@@ -17,7 +17,7 @@ var $VsCompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
 var $VsArrayList = Java.loadClass('java.util.ArrayList')
 var $VsBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
-var UNBOUND_MARKET_VERSION = 'v3_full_catalog_20261225'
+var UNBOUND_MARKET_VERSION = 'v4_industrial_platform_20261225'
 var UNBOUND_MARKET_SEEDED = false
 var UNBOUND_MARKET_SAVED_SYNCED = false
 
@@ -529,6 +529,12 @@ function seedUnboundMarket(server) {
       ['toms_storage:wireless_terminal', 1, 260],
       ['toms_storage:item_filter', 4, 85],
       ['toms_storage:inventory_configurator', 1, 90],
+
+      // [IP] 工业平台：商店限定快速铺基地工具（不开放合成配方）
+      ['industrial_platform:industrial_platform', 1, 180],
+      ['industrial_platform:platform_builder', 1, 320],
+      ['industrial_platform:fill_adjuster', 1, 80],
+      ['industrial_platform:fluid_pool', 1, 240],
 
       // Building Gadgets 2 建筑工具入门
       ['buildinggadgets2:gadget_building', 1, 220],

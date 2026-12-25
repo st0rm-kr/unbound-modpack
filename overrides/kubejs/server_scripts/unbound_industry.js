@@ -87,4 +87,7 @@ ServerEvents.recipes(event => {
       }
     })
   }
+
+  // [IP] 工业平台：仅通过无垠星际商行「② 机械与物流」售卖，不开放合成配方
+  event.remove({ mod: 'industrial_platform' })
 })

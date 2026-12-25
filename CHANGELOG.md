@@ -4,6 +4,20 @@
 
 ---
 
+## [0.4.17] - 2026-12-25
+
+### 🛒 [IP] 工业平台全系改为无垠星际商行限定商品，关闭工作台合成配方
+- **禁用合成配方**（[unbound_industry.js](overrides/kubejs/server_scripts/unbound_industry.js)）：移除 `industrial_platform` 全部 4 条工作台合成配方（`platform`、`platform_builder`、`fill_adjuster`、`pool2`）。
+- **上架无垠星际商行**（[unbound_shop_seed.js](overrides/kubejs/server_scripts/unbound_shop_seed.js)）：目录版本升至 `v4_industrial_platform_20261225`（6 分类、**1,314 件商品**，老存档自动刷新并保留余额），在「**② 机械与物流**」新增全系 4 件商品：
+  - `工业平台`（`industrial_platform:industrial_platform` ×1）：**180 银币**
+  - `平台建造站`（`industrial_platform:platform_builder` ×1）：**320 银币**
+  - `填充调节器`（`industrial_platform:fill_adjuster` ×1）：**80 银币**
+  - `流体池`（`industrial_platform:fluid_pool` ×1）：**240 银币**
+- **客户端提示**（[unbound_industrial_platform_tooltip.js](overrides/kubejs/client_scripts/unbound_industrial_platform_tooltip.js)）：为 4 件商品补充「商店限定 · 请在无垠星际商行『② 机械与物流』购买」悬停提示（带 `Item.exists` 守卫）。
+- **8GB 实机验证**：4 条原合成配方全部返回 `Unknown recipe`，商店目录精准生成 1,314 件商品并可正常打开界面，KubeJS 客户端（6/6）与服务端（0 failed recipes）零报错。
+
+---
+
 ## [0.4.16] - 2026-12-25
 
 ### ✨ 新增 [IP] 工业平台（Industrial Platform），一键区块对齐快速铺设基地
