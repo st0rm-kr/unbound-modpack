@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.17-blueviolet?style=for-the-badge" alt="Version 0.4.17" />
+  <img src="https://img.shields.io/badge/Version-0.4.18-blueviolet?style=for-the-badge" alt="Version 0.4.18" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.17`**（**星海百味版 · 工业平台商店限定 + 2×2 无限岩浆池 + 动力冲压机防误压**）：全包 **297 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴**，新增 **[IP] 工业平台（Industrial Platform）** 一键区块对齐铺设基地地基并收归无垠星际商行「② 机械与物流」限定售卖（1,314 件商品、不开放合成配方），放宽机械动力软管滑轮无限流体池判定阈值至 2×2（4 格岩浆/水池即可无限抽取）、移除动力冲压机「铁板 → 蒙皮板」二次冲压冲突配方、彻底修复戴森立方计划电磁轨道炮发射结构梁/太阳帆时蓄能电弧与升空光束在光影下缺失的问题，并包含 **Colorful Hearts** 彩色单排血条、500+ 道炒锅配方修复、烹饪乐事煎锅提示修复、全包 1,434 条深度汉化及可用 **AE2 通用压印模板**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.18`**（**星海百味版 · 工业平台商店置顶与旧档同步修复 + 2×2 无限岩浆池 + 动力冲压机防误压**）：全包 **297 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴**，新增 **[IP] 工业平台（Industrial Platform）** 一键区块对齐铺设基地地基并置顶于无垠星际商行「② 机械与物流」前 4 位（1,314 件商品、修复旧档商店目录路径同步问题、不开放合成配方），放宽机械动力软管滑轮无限流体池判定阈值至 2×2（4 格岩浆/水池即可无限抽取）、移除动力冲压机「铁板 → 蒙皮板」二次冲压冲突配方、彻底修复戴森立方计划电磁轨道炮发射结构梁/太阳帆时蓄能电弧与升空光束在光影下缺失的问题，并包含 **Colorful Hearts** 彩色单排血条、500+ 道炒锅配方修复、烹饪乐事煎锅提示修复、全包 1,434 条深度汉化及可用 **AE2 通用压印模板**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

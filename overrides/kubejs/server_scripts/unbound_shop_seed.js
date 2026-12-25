@@ -1,5 +1,6 @@
-// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v3 Full Catalog Overhaul)
-// Uses ONLY ViScriptShop + LDLib2 + Minecraft NbtIo + BuiltInRegistries (100% KubeJS class-filter compliant!)
+// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v4 Industrial Platform)
+// Uses UnboundShopSyncHelper (pure Java) + ViScriptShop + LDLib2 + BuiltInRegistries
+var $UnboundShopIO = Java.loadClass('dev.modmind.unbound_integration.compat.UnboundShopSyncHelper')
 var $VsLDLib2 = Java.loadClass('com.lowdragmc.lowdraglib2.LDLib2')
 var $VsShop = Java.loadClass('com.viscriptshop.gui.data.Shop')
 var $VsShopInfo = Java.loadClass('com.viscriptshop.gui.data.ShopInfo')
@@ -11,21 +12,21 @@ var $VsTradeType = Java.loadClass('com.viscriptshop.gui.data.MerchantInfo$TradeT
 var $VsShopHelper = Java.loadClass('com.viscriptshop.util.ShopHelper')
 var $VsShopServerUtil = Java.loadClass('com.viscriptshop.util.ViScriptShopServerUtil')
 var $VsViscriptShop = Java.loadClass('com.viscriptshop.ViscriptShop')
-var $VsNbtIo = Java.loadClass('net.minecraft.nbt.NbtIo')
-var $VsNbtAccounter = Java.loadClass('net.minecraft.nbt.NbtAccounter')
-var $VsCompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
 var $VsArrayList = Java.loadClass('java.util.ArrayList')
 var $VsBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
-var UNBOUND_MARKET_VERSION = 'v4_industrial_platform_20261225'
+var UNBOUND_MARKET_VERSION = 'v4_industrial_platform_20261226'
 var UNBOUND_MARKET_SEEDED = false
 var UNBOUND_MARKET_SAVED_SYNCED = false
+var UNBOUND_MARKET_BUILT_INFO = null
 
-function syncWorldSavedShop() {
+function syncWorldSavedShop(freshShopInfo) {
   try {
     if (UNBOUND_MARKET_SAVED_SYNCED) return
     var savedData = $VsViscriptShop.getShopSavedData()
     if (!savedData) return
+    // Clear ShopHelper disk cache FIRST so reload reads the freshly written file
+    $VsShopHelper.clearCache()
     // Clear any stale ShopInfo cached inside existing worlds' ShopSavedData (preserves player money!)
     var keysToReset = []
     savedData.shopInfoMap.keySet().forEach(k => {
@@ -36,6 +37,9 @@ function syncWorldSavedShop() {
     }
     $VsShopServerUtil.reloadOpenShop('unbound_market')
     $VsShopHelper.clearCache()
+    if (freshShopInfo) {
+      $VsShopServerUtil.setShopInfo('unbound_market', freshShopInfo)
+    }
     UNBOUND_MARKET_SAVED_SYNCED = true
     console.info('[UnboundMarket] Refreshed world ShopSavedData for unbound_market (cleared ' + keysToReset.length + ' stale entries)')
   } catch (err) {
@@ -46,26 +50,17 @@ function syncWorldSavedShop() {
 function seedUnboundMarket(server) {
   try {
     if (UNBOUND_MARKET_SEEDED) {
-      syncWorldSavedShop()
+      syncWorldSavedShop(UNBOUND_MARKET_BUILT_INFO)
       return
     }
-    var shopDirPath = server.getServerDirectory().resolve('ldlib2').resolve('assets').resolve('viscript_shop').resolve('shop')
-    shopDirPath.toFile().mkdirs()
-    var shopPath = shopDirPath.resolve('unbound_market.shop')
-    var stampPath = shopDirPath.resolve('unbound_market.version')
-    var shopFile = shopPath.toFile()
-    var stampFile = stampPath.toFile()
+    var shopDir = $UnboundShopIO.resolveShopDirectory(server)
+    var existingVer = String($UnboundShopIO.readStampVersion(shopDir))
 
-    if (shopFile.exists() && shopFile.length() > 500 && stampFile.exists()) {
-      try {
-        var existingStamp = $VsNbtIo.readCompressed(stampPath, $VsNbtAccounter.unlimitedHeap())
-        if (existingStamp && String(existingStamp.getString('version')) === UNBOUND_MARKET_VERSION) {
-          UNBOUND_MARKET_SEEDED = true
-          $VsShopHelper.clearCache()
-          syncWorldSavedShop()
-          return
-        }
-      } catch (ignored) {}
+    if (existingVer === UNBOUND_MARKET_VERSION) {
+      UNBOUND_MARKET_SEEDED = true
+      $VsShopHelper.clearCache()
+      syncWorldSavedShop(null)
+      return
     }
 
     var mkMerchant = function(id, itemId, count, price) {
@@ -407,6 +402,12 @@ function seedUnboundMarket(server) {
     // 2. ② 机械与物流：原版非下界合金金属锭 + Create 金属锭 + 抽屉/流体抽屉/升级 + Create 6.0 物流 + 各科技Mod入门工具
     // =========================================================================
     var mechEntries = [
+      // [IP] 工业平台：商店限定快速铺基地工具（不开放合成配方，置顶方便直购）
+      ['industrial_platform:industrial_platform', 1, 180],
+      ['industrial_platform:platform_builder', 1, 320],
+      ['industrial_platform:fill_adjuster', 1, 80],
+      ['industrial_platform:fluid_pool', 1, 240],
+
       // 原版金属锭（除下界合金外全部）+ Create 与工业常用金属锭
       ['minecraft:iron_ingot', 16, 65],
       ['minecraft:copper_ingot', 16, 55],
@@ -529,12 +530,6 @@ function seedUnboundMarket(server) {
       ['toms_storage:wireless_terminal', 1, 260],
       ['toms_storage:item_filter', 4, 85],
       ['toms_storage:inventory_configurator', 1, 90],
-
-      // [IP] 工业平台：商店限定快速铺基地工具（不开放合成配方）
-      ['industrial_platform:industrial_platform', 1, 180],
-      ['industrial_platform:platform_builder', 1, 320],
-      ['industrial_platform:fill_adjuster', 1, 80],
-      ['industrial_platform:fluid_pool', 1, 240],
 
       // Building Gadgets 2 建筑工具入门
       ['buildinggadgets2:gadget_building', 1, 220],
@@ -821,18 +816,16 @@ function seedUnboundMarket(server) {
     shopInfo.setCategoryInfos(cats)
 
     var nbt = $VsShop.serializeRuntimeNBT(server.registryAccess(), shopInfo)
-    $VsNbtIo.writeCompressed(nbt, shopPath)
-    var stampNbt = new $VsCompoundTag()
-    stampNbt.putString('version', UNBOUND_MARKET_VERSION)
-    $VsNbtIo.writeCompressed(stampNbt, stampPath)
+    var writtenPath = String($UnboundShopIO.writeShopAndStamp(server, shopDir, nbt, UNBOUND_MARKET_VERSION))
     $VsShopHelper.clearCache()
+    UNBOUND_MARKET_BUILT_INFO = shopInfo
     UNBOUND_MARKET_SEEDED = true
-    syncWorldSavedShop()
+    syncWorldSavedShop(shopInfo)
     var totalMerchants = 0
     for (var ci = 0; ci < cats.size(); ci++) {
       totalMerchants += cats.get(ci).getMerchants().size()
     }
-    console.info('[UnboundMarket] Generated ' + UNBOUND_MARKET_VERSION + ' unbound_market.shop (' + cats.size() + ' categories, ' + totalMerchants + ' items)')
+    console.info('[UnboundMarket] Generated ' + UNBOUND_MARKET_VERSION + ' at ' + writtenPath + ' (' + cats.size() + ' categories, ' + totalMerchants + ' items)')
   } catch (err) {
     console.error('[UnboundMarket] Failed to seed unbound_market.shop: ' + err)
   }
@@ -841,6 +834,7 @@ function seedUnboundMarket(server) {
 ServerEvents.loaded(event => {
   UNBOUND_MARKET_SEEDED = false
   UNBOUND_MARKET_SAVED_SYNCED = false
+  UNBOUND_MARKET_BUILT_INFO = null
   seedUnboundMarket(event.server)
 })
 PlayerEvents.loggedIn(event => seedUnboundMarket(event.server))
