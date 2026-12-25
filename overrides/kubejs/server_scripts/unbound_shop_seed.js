@@ -9,6 +9,8 @@ var $VsIconType = Java.loadClass('com.viscriptshop.gui.data.CategoryInfo$IconTyp
 var $VsMerchantInfo = Java.loadClass('com.viscriptshop.gui.data.MerchantInfo')
 var $VsTradeType = Java.loadClass('com.viscriptshop.gui.data.MerchantInfo$TradeType')
 var $VsShopHelper = Java.loadClass('com.viscriptshop.util.ShopHelper')
+var $VsShopServerUtil = Java.loadClass('com.viscriptshop.util.ViScriptShopServerUtil')
+var $VsViscriptShop = Java.loadClass('com.viscriptshop.ViscriptShop')
 var $VsNbtIo = Java.loadClass('net.minecraft.nbt.NbtIo')
 var $VsNbtAccounter = Java.loadClass('net.minecraft.nbt.NbtAccounter')
 var $VsCompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
@@ -17,10 +19,36 @@ var $VsBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltIn
 
 var UNBOUND_MARKET_VERSION = 'v3_full_catalog_20261225'
 var UNBOUND_MARKET_SEEDED = false
+var UNBOUND_MARKET_SAVED_SYNCED = false
+
+function syncWorldSavedShop() {
+  try {
+    if (UNBOUND_MARKET_SAVED_SYNCED) return
+    var savedData = $VsViscriptShop.getShopSavedData()
+    if (!savedData) return
+    // Clear any stale ShopInfo cached inside existing worlds' ShopSavedData (preserves player money!)
+    var keysToReset = []
+    savedData.shopInfoMap.keySet().forEach(k => {
+      if (String(k).indexOf('unbound_market') !== -1) keysToReset.push(String(k))
+    })
+    for (var ki = 0; ki < keysToReset.length; ki++) {
+      savedData.resetShopInfo(keysToReset[ki])
+    }
+    $VsShopServerUtil.reloadOpenShop('unbound_market')
+    $VsShopHelper.clearCache()
+    UNBOUND_MARKET_SAVED_SYNCED = true
+    console.info('[UnboundMarket] Refreshed world ShopSavedData for unbound_market (cleared ' + keysToReset.length + ' stale entries)')
+  } catch (err) {
+    console.warn('[UnboundMarket] Deferred ShopSavedData refresh: ' + err)
+  }
+}
 
 function seedUnboundMarket(server) {
   try {
-    if (UNBOUND_MARKET_SEEDED) return
+    if (UNBOUND_MARKET_SEEDED) {
+      syncWorldSavedShop()
+      return
+    }
     var shopDirPath = server.getServerDirectory().resolve('ldlib2').resolve('assets').resolve('viscript_shop').resolve('shop')
     shopDirPath.toFile().mkdirs()
     var shopPath = shopDirPath.resolve('unbound_market.shop')
@@ -34,6 +62,7 @@ function seedUnboundMarket(server) {
         if (existingStamp && String(existingStamp.getString('version')) === UNBOUND_MARKET_VERSION) {
           UNBOUND_MARKET_SEEDED = true
           $VsShopHelper.clearCache()
+          syncWorldSavedShop()
           return
         }
       } catch (ignored) {}
@@ -792,6 +821,7 @@ function seedUnboundMarket(server) {
     $VsNbtIo.writeCompressed(stampNbt, stampPath)
     $VsShopHelper.clearCache()
     UNBOUND_MARKET_SEEDED = true
+    syncWorldSavedShop()
     var totalMerchants = 0
     for (var ci = 0; ci < cats.size(); ci++) {
       totalMerchants += cats.get(ci).getMerchants().size()
@@ -802,5 +832,9 @@ function seedUnboundMarket(server) {
   }
 }
 
-ServerEvents.loaded(event => seedUnboundMarket(event.server))
+ServerEvents.loaded(event => {
+  UNBOUND_MARKET_SEEDED = false
+  UNBOUND_MARKET_SAVED_SYNCED = false
+  seedUnboundMarket(event.server)
+})
 PlayerEvents.loggedIn(event => seedUnboundMarket(event.server))

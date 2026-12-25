@@ -4,6 +4,16 @@
 
 ---
 
+## [0.4.9] - 2026-12-25
+
+### 🛠️ 修复老存档打开商店仍显示旧版商品目录问题
+- **根因**：`ViScriptShop` 会在每个世界存档内持久化缓存一份 `ShopSavedData`（`shopInfoMap`）。玩家此前已打开过商店的老存档，即便磁盘上的 `ldlib2/assets/viscript_shop/shop/unbound_market.shop` 已升级为 1,310 件商品的 `v3` 目录，游戏仍会优先读取存档里的旧版 `v2` 缓存。
+- **修复**（`overrides/kubejs/server_scripts/unbound_shop_seed.js`）：
+  - 在世界加载（`ServerEvents.loaded`）与玩家首次进服时，自动调用 `ShopSavedData.resetShopInfo` 与 `ViScriptShopServerUtil.reloadOpenShop('unbound_market')` 清理存档内的旧版商店目录缓存，并同步重置切档标记（完全保留玩家角色货币余额）。
+  - 8GB 实机验证确认冷启动正常输出 `[UnboundMarket] Refreshed world ShopSavedData for unbound_market` 与 `Generated v3_full_catalog_20261225 unbound_market.shop (6 categories, 1310 items)`，全部 KubeJS 脚本零报错零警告。
+
+---
+
 ## [0.4.8] - 2026-12-25
 
 ### 🛠️ 全包 1,434 条深度汉化补全、AE2 通用压印模板、商店四大分类全面扩容至 1,310 件商品

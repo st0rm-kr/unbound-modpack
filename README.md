@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.8-blueviolet?style=for-the-badge" alt="Version 0.4.8" />
+  <img src="https://img.shields.io/badge/Version-0.4.9-blueviolet?style=for-the-badge" alt="Version 0.4.9" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.8`**（**星海百味版 · 1,434 词条全包补全汉化、AE2 通用压印模板与 1,310 件商品超级商店**）：全包 **295 个 Mod · 3,077+ 种可食用食物 · 600+ 道炒锅菜肴**，全面补全厨锅与全包 1,434 条缺失/英文简体中文词条，新增可用 **AE2 通用压印模板**，并将无垠星际商行扩容至 **1,310 件商品**（覆盖全包作物种子/果树/厨具/牧场刷怪蛋、金属锭/抽屉与流体抽屉/Create 6.0 物流/各科技入门工具、AE2+Powah+通量网络起步套、以及整个小龙虾家具与其他家具 Mod 全量上架）！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.9`**（**星海百味版 · 老存档商店自动刷新修复 + 1,434 词条补全汉化 + 1,310 件超级商店**）：全包 **295 个 Mod · 3,077+ 种可食用食物 · 600+ 道炒锅菜肴**，全面修复老存档 `ShopSavedData` 缓存导致商店仍显示旧版目录的问题（进档自动刷新至全部 **1,310 件商品**，货币余额完整保留），补全厨锅与全包 1,434 条缺失/英文汉化词条并新增可用 **AE2 通用压印模板**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
