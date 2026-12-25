@@ -1,8 +1,7 @@
 // 无垠 · 工业配方。保留最初的手工路线和首航成本。
-// 辊压机再压一遍铁板成型。铜制件接受统一铜板标签。
+// 铜制件接受统一铜板标签；蒙皮板保留 Unbound 原版 3 铁锭 → 4 蒙皮板配方，避免与动力冲压机压铁板冲突。
 ServerEvents.recipes(event => {
   const recipes = [
-    {"id":"hull_press","output":"unbound:hull_plate","count":2,"press":"create:iron_sheet"},
     {"id":"rolled_tube","output":"unbound:copper_tube","count":1,"pattern":["CCC"],"key":{"C":"#c:plates/copper"}},
     {"id":"stamped_gears","output":"unbound:copper_gear","count":2,"pattern":[" C ","CNC"],"key":{"C":"#c:plates/copper","N":"minecraft:iron_nugget"}},
     {"id":"valve","output":"unbound:valve","count":1,"pattern":["CNC","CLC"],"key":{"C":"#c:plates/copper","N":"minecraft:iron_nugget","L":"minecraft:lever"}},
@@ -12,15 +11,7 @@ ServerEvents.recipes(event => {
 
   recipes.forEach(row => {
     const id = 'unbound:industry/' + row.id
-    if (row.press) {
-      event.custom({
-        type: 'create:pressing',
-        ingredients: [{item: row.press}],
-        results: [{id: row.output, count: row.count}]
-      }).id(id)
-    } else {
-      event.shaped(Item.of(row.output, row.count), row.pattern, row.key).id(id)
-    }
+    event.shaped(Item.of(row.output, row.count), row.pattern, row.key).id(id)
   })
 
   // 机械动力鼓风机烟熏（Bulk Smoking，兼容原版烟熏炉）：腐肉 → 皮革
