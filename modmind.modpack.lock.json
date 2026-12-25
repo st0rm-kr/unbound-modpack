@@ -2,7 +2,7 @@
   "version": 1,
   "minecraftVersion": "1.21.1",
   "loader": "neoforge",
-  "generatedAt": "2026-12-25T08:07:38.621Z",
+  "generatedAt": "2026-12-25T15:23:57.792Z",
   "mods": [
     {
       "provider": "modrinth",
@@ -3437,6 +3437,22 @@
       ],
       "installedAt": "2026-12-17T15:20:17.700Z",
       "publishedAt": "2024-12-04T14:16:21.607Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "1350900",
+      "versionId": "8979565",
+      "versionName": "Industrial Platform-1.21.1-2.0.1.jar",
+      "fileName": "Industrial Platform-1.21.1-2.0.1.jar",
+      "sha256": "2d1532c9e98c9303bdd910e2e730d2352160bef8481d9971c1d35831fdcbec15",
+      "size": 281472,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/8979/565/Industrial%20Platform-1.21.1-2.0.1.jar"
+      ],
+      "installedAt": "2026-12-25T15:23:57.781Z",
+      "publishedAt": "2026-09-26T10:06:20.290Z",
       "aliases": []
     },
     {

@@ -4,6 +4,20 @@
 
 ---
 
+## [0.4.16] - 2026-12-25
+
+### ✨ 新增 [IP] 工业平台（Industrial Platform），一键区块对齐快速铺设基地
+- **新增 Mod**：安装 `Industrial Platform`（`Industrial Platform-1.21.1-2.0.1.jar`，CurseForge `1350900`，零前置依赖，双端；整合包 Mod 总数 296 → **297**）。
+- **核心功能**：
+  - **工业平台（`industrial_platform:industrial_platform`）**：支持 `1×1 区块`（轻型）与 `3×3 区块`（重型）尺寸，提供工业风与棋盘格样式；潜行空手右键可打开搭建界面，自由设置上下填充格数与材料，一键整平并铺设基地地基。
+  - **平台建造站（`industrial_platform:platform_builder`）**：支持自定义平台尺寸/样式/材料，并支持读取 `schematics/platform` 目录下的 `.nbt` 蓝图结构。
+  - **填充调节器（`industrial_platform:fill_adjuster`）**：手持靠近平台可显示区块边界预览，潜行+滚轮快速调节上下填充高度。
+  - **流体池（`industrial_platform:fluid_pool`）**：与机械动力（Create）联动，自动展开大型流体池结构。
+- **四层同类物品统一审计**：全量扫描该 Mod 注册的 4 项方块/工具与全部配方/标签，均为独立功能方块/工具，零重复原料/作物/食材，自带完整简体中文 `zh_cn.json` 与 `#c:stone`/`#c:deepslate` 标签。
+- **8GB 实机验证**：3 种功能方块与填充调节器实机放置、渲染与 Jade 信息提示正常，4 条配方全部可解锁，`[UnboundUnify]`（220 组 / 2660 绑定 / 1714 条配方）与 KubeJS 零报错。
+
+---
+
 ## [0.4.15] - 2026-12-25
 
 ### 🛠️ 放宽机械动力软管滑轮无限流体池判定阈值至 2×2（4 格）
