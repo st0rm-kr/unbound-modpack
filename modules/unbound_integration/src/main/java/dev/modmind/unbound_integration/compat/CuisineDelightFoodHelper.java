@@ -23,7 +23,7 @@ import net.minecraft.world.level.Level;
  */
 public final class CuisineDelightFoodHelper {
     private static final ResourceLocation COOKED_DATA_ID =
-            ResourceLocation.fromNamespaceAndPath("cuisinedelight", "cooked_food_data");
+            ResourceLocation.fromNamespaceAndPath("cuisinedelight", "cooked");
     private static final ResourceLocation DISPLAY_DATA_ID =
             ResourceLocation.fromNamespaceAndPath("cuisinedelight", "display");
     private static final ResourceLocation NOURISHMENT_ID =
