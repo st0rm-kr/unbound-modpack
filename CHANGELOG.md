@@ -4,6 +4,16 @@
 
 ---
 
+## [0.4.10] - 2026-12-25
+
+### 🛠️ 修复 Cuisine Delight 煎锅菜肴被吞掉「不可食用 / 炒糊 / 品质 / 份数」Tooltip 问题
+- **根因**：`CuisineDelightFoodHelper` 中此前将煎锅菜肴数据组件 ID 误写为 `cuisinedelight:cooked_food_data`（实际注册名为 `cuisinedelight:cooked`），导致 `hasCookedFoodData(stack)` 对煎锅正常/炒糊菜肴也恒返回 `false`，进而让 `CuisineDelightFoodMixin.appendHoverText` 误取消原版 Tooltip 显示，隐藏了 `不可食用`、`食材 XXX 炒糊了`、`品质`、`份数` 等关键信息。
+- **修复**（`modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/compat/CuisineDelightFoodHelper.java`）：
+  - 将 `COOKED_DATA_ID` 修正为 `cuisinedelight:cooked`。
+  - 8GB 实机煎锅烧糊「炒意面」验证确认：煎锅炒糊菜肴完整恢复红色「不可食用」与 Shift 食材焦糊详情；森罗炒锅烹制的无组件菜肴依旧保留「✦ 炒锅烹制 · 可直接食用」且可正常食用。
+
+---
+
 ## [0.4.9] - 2026-12-25
 
 ### 🛠️ 修复老存档打开商店仍显示旧版商品目录问题
