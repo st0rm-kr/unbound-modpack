@@ -1432,5 +1432,6 @@
     "item.youkaishomecoming.raw_oyaki":  "生御烧",
     "item.youkaishomecoming.sake_bottle":  "清酒瓶",
     "item.youkaishomecoming.suigei":  "醉鲸",
-    "item.kubejs.universal_press":  "通用压印模板"
+    "item.kubejs.universal_press":  "通用压印模板",
+    "createadditionallogistics.config.trains.network-monitor.arrival-events":  "列车到达事件"
 }

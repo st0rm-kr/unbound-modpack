@@ -2,7 +2,7 @@
   "version": 1,
   "minecraftVersion": "1.21.1",
   "loader": "neoforge",
-  "generatedAt": "2026-12-25T15:23:57.792Z",
+  "generatedAt": "2026-12-26T05:28:34.582Z",
   "mods": [
     {
       "provider": "modrinth",
@@ -46,6 +46,22 @@
         }
       ],
       "publishedAt": "2024-11-15T19:32:34.500Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "1074338",
+      "versionId": "7727898",
+      "versionName": "ae2jeiintegration-1.2.1.jar",
+      "fileName": "ae2jeiintegration-1.2.1.jar",
+      "sha256": "2989c5d762d3f14a58b4db6519daaff81e719dff3445a2b39328948ac23e548b",
+      "size": 91710,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/7727/898/ae2jeiintegration-1.2.1.jar"
+      ],
+      "installedAt": "2026-12-25T16:23:05.606Z",
+      "publishedAt": "2026-03-08T07:35:47.497Z",
       "aliases": []
     },
     {
@@ -1673,6 +1689,22 @@
       ],
       "installedAt": "2026-12-16T16:59:45.953Z",
       "publishedAt": "2026-10-01T17:49:20.743Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "CZaz7aje",
+      "versionId": "soesZiME",
+      "versionName": "1.4.5",
+      "fileName": "createadditionallogistics-1.21.1-1.4.5.jar",
+      "sha256": "f7bf95504c3bf293464b883c989354dd643d559de5bfcad4a23fed4144592d6a",
+      "size": 953230,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/CZaz7aje/versions/soesZiME/createadditionallogistics-1.21.1-1.4.5.jar"
+      ],
+      "installedAt": "2026-12-26T05:28:34.571Z",
+      "publishedAt": "2026-01-14T19:55:23.851Z",
       "aliases": []
     },
     {
@@ -3453,22 +3485,6 @@
       ],
       "installedAt": "2026-12-25T15:23:57.781Z",
       "publishedAt": "2026-09-26T10:06:20.290Z",
-      "aliases": []
-    },
-    {
-      "provider": "curseforge",
-      "projectId": "1074338",
-      "versionId": "7727898",
-      "versionName": "ae2jeiintegration-1.2.1.jar",
-      "fileName": "ae2jeiintegration-1.2.1.jar",
-      "sha256": "2989c5d762d3f14a58b4db6519daaff81e719dff3445a2b39328948ac23e548b",
-      "size": 91710,
-      "side": "both",
-      "sources": [
-        "https://edge.forgecdn.net/files/7727/898/ae2jeiintegration-1.2.1.jar"
-      ],
-      "installedAt": "2026-12-25T16:23:05.606Z",
-      "publishedAt": "2026-03-08T07:35:47.497Z",
       "aliases": []
     },
     {
