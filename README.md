@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.23-blueviolet?style=for-the-badge" alt="Version 0.4.23" />
+  <img src="https://img.shields.io/badge/Version-0.4.24-blueviolet?style=for-the-badge" alt="Version 0.4.24" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.23`**（**星海百味版 · 20 种 ME 无限元件全家桶 + ParCool 跑酷指南与 Silent Gear 特性全汉化 + 商行钻石与机壳上架**）：全包 **299 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴**，新增 **18 种自定义 ME 无限元件**（全覆盖方块制造机 16 种其余产出 + 熔岩 + 泥土，配独立 16×16 图标与合成配方）、完成 **ParCool 跑酷指南 34 篇文档 + 184 条词条 100% 汉化**与 **Silent Gear 62 条缺失特性说明补齐与 `<按Shift查看效果>` 引导**、商行「② 机械与物流」新增**钻石、5 种基础机壳**与 **Create: Additional Logistics** 10 种核心组件（全商行 1,330 件商品，商店与合成并存），并包含 CarryOn 全包载具防冲突黑名单、AE2 JEI 7 大机器配方恢复、[IP] 工业平台商店置顶、2×2 软管滑轮无限流体池、Colorful Hearts 彩色单排血条及全包 1,505 条深度汉化！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.24`**（**星海百味版 · 商店限定「江南环水园林府邸」五层原生模组住宅蓝图 + 20 种 ME 无限元件全家桶 + ParCool 跑酷指南与 Silent Gear 特性全汉化**）：全包 **299 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,331 件商行商品**，新增商店独家限定（不可合成）的 `63×64×55` **江南环水园林府邸蓝图**（`⑥ 奇趣与装修` `8,800 银币`：地上宋韵主府/满汉模组大厨房/荷花湖心亭/东翼生态牧场屠宰亭 + 地下 `B1~B4` 四层大平层 + 100% 实机跑通的 Create 6.0 五层直达 `32 RPM` 机械电梯），并包含 **20 种 ME 无限元件**、ParCool 指南与 Silent Gear 特性全汉化、钻石/基础机壳与 **Create: Additional Logistics** 上架、CarryOn 全包防冲突黑名单、AE2 配方恢复、[IP] 工业平台、2×2 无限流体池与 Colorful Hearts 彩色单排血条！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

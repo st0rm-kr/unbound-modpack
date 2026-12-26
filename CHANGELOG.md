@@ -4,6 +4,25 @@
 
 ---
 
+## [0.4.24] - 2026-12-27
+
+### 🏯 新增商店限定自定义住宅蓝图「江南环水园林府邸（五层·含 Create 6.0 机械电梯）」
+- **原生全模组自定义蓝图（V6 终稿）**（[jiangnan_grand_estate.nbt](overrides/prefab-extension/jiangnan_grand_estate.nbt)、[jiangnan_grand_estate.txt](overrides/prefab-extension/jiangnan_grand_estate.txt)、[jiangnan_grand_estate.png](overrides/prefab-extension/jiangnan_grand_estate.png)）：
+  - 整体尺寸 **`63 × 64 × 55`**（`DataVersion = 3955`，`54,717` 非空气方块 + `134,031` 显式空气格，`188` 种方块 ID 覆盖 **14 个模组命名空间 + 原版**，`28` 个方块实体与 `14` 只牧场动物实体，VoxelDesk 建筑工坊直连建模与多轮高清审图迭代）。
+  - **地上江南环水园林府邸（`1F`，`Y=44..63`）**：宋韵重檐黛瓦双坡顶主府（西厅安缦/苏州柏悦观景大客厅配真实 `refurbished_furniture` 沙发茶几与 `unbound:thread_curtain` 落地纱帘、东厅露明人字木梁主卧与茶室配米白纱幔四柱床）、中央荷花锦鲤湖/九曲桥/六角湖心茶亭/西北假山瀑布/樱花垂柳竹林、西翼满汉全席模组大厨房（`kaleidoscope_cookery` / `farmersdelight` / `cookingforblockheads` 全套炉灶/炒锅/汤锅/蒸笼/厨具架/辣椒串/水槽/双层冰箱/中岛）、东翼生态牧场与青石屠宰备料亭（温润松木禽舍、荷叶鸭塘、牛羊棚干草垛与 `butchercraft` 备料设备）。
+  - **地下四层超大科技与扩建平层（`B1`~`B4`，每层约 `55 × 45`，层高 `8~9` 格，方案 A 精装架构）**：
+    - `B1` 新中式 AE2 数字仓储与抽屉墙中枢（`ae2` 陨石砖与发光线缆地沟、中央留空 ME 核心基座、东墙 36 个起步 `functionalstorage` 橡木抽屉 + 2 控制器）；
+    - `B2` Create 机械动力重工与蒸汽能源大平层（工业铁/黄铜/安山/铜机壳柱网、架空铜管廊、地下传动地沟）；
+    - `B3` & `B4` 两层 100% 无柱超大自由扩建大平层 + 四角贯穿玻璃管线竖井 + 隐蔽北侧 44 级应急步梯。
+  - **100% 合规 Create 6.0 五层直达机械电梯**：
+    - 采用零 `Super Glue` 实体依赖的 `create:linear_chassis` 纯方块 `3×3×5` 轿厢（内置 `contraption_controls`、单水平 `redstone_contact`、`framed_glass_door` 自动滑门）、五层垂直对齐 `elevator_contact`、零凸起墙内 7 格呼梯红石暗线、居中发光楼层牌，以及主府屋顶内六面全密封 `create:andesite_encased_shaft` 穿墙防水水车自驱动 `32 RPM` 滑轮机房；
+    - NBT 严格采用**非水方块 `Y→Z→X` 底向上排序 + 全部 706 格水方块末置 + `Y=42` 水面下方全实心封底**，彻底杜绝 Prefab 异步建造漏水。
+- **锁定蓝图物品与商行独家上架**（[player_unbound_jiangnan_grand_estate_blueprint.js](overrides/kubejs/startup_scripts/player_unbound_jiangnan_grand_estate_blueprint.js)、[unbound_shop_seed.js](overrides/kubejs/server_scripts/unbound_shop_seed.js) 目录版本升至 `v7_jiangnan_grand_estate_blueprint_20261227`，同步预置 `overrides/ldlib2/assets/viscript_shop/shop/unbound_market.shop`，全商行 1,330 → **1,331 件商品**）：
+  - 注册商店限定蓝图物品 `player_unbound:jiangnan_grand_estate`（独立 64×64 像素卷轴图标、`locked: 1b`、无合成配方），上架至无垠星际商行「**⑥ 奇趣与装修**」首位（定价 **`8,800 银币`**）。
+- **8GB 实机验证**：KubeJS 7 启动 / 6 客户端 / 14 服务端脚本 0 报错 0 警告，`RecipeManager.hadErrorsLoading() = false`，`[UnboundUnify]` 全绿；实机右键蓝图 3D 预览并执行 Prefab 异步建造（`placed=54717/54717`，`errors=0`，`911ms`），B1 渗水检测严格为 **0 格**，并完成 Create 6.0 五层电梯 `32.0 RPM` 组装、五层按钮呼梯（`1F ↔ B1 ↔ B2 ↔ B3 ↔ B4`）及生存模式实乘直达 `B4` 验证。
+
+---
+
 ## [0.4.23] - 2026-12-26
 
 ### ✨ 新增 18 种 ME 无限元件 + 商行上架钻石与 5 种基础机壳 + ParCool 指南书全汉化 + Silent Gear 特性全汉化
