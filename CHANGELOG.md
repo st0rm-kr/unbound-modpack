@@ -4,6 +4,22 @@
 
 ---
 
+## [0.4.25] - 2026-12-27
+
+### 🏯 「江南环水园林府邸」V7 三大内饰深度精装 + 西翼厨房翻倍扩建 + 地下蓝图自动下沉与零掉落清障
+- **Prefab 地下蓝图全自动下沉 & 静默清障引擎**（[PrefabUndergroundSupport.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/prefab/PrefabUndergroundSupport.java)、[PrefabClientAutoSinkHelper.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/prefab/PrefabClientAutoSinkHelper.java)、[PrefabAsyncBuildClearMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/PrefabAsyncBuildClearMixin.java)、[PrefabPreviewAutoSinkMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/PrefabPreviewAutoSinkMixin.java)、[ModMindEntry.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/ModMindEntry.java)）：
+  - **自动下沉齐平地表**：右键 `player_unbound:jiangnan_grand_estate` 开启 3D 预览或 GUI 时，自动将建筑原点下沉 `45` 格（安全钳位于基岩上方），令 `1F` 庭院草坪与地表零落差齐平，无需手动按下降键。
+  - **全包围盒静默预清空（含水/岩浆/方块实体）**：在 `AsyncBuildManager.startTask` 放置前，按玩家实际旋转朝向精确计算 `63×64×55` 世界包围盒，以静默模式移除范围内所有岩石、泥土、树木、水、岩浆、含水方块及方块实体（跳过基岩），彻底解决 Prefab 跳过空气格导致地下四层被原地形/水/岩浆灌满的顽疾。
+  - **零残留掉落物清扫**：通过 `ServerTickEvent.Post` 挂载 80 tick 延迟掉落清扫窗口，覆盖异步建造及下一 tick 的 `triggerRedstoneUpdate` 邻居更新，确保放置完毕后范围内残留掉落物严格为 **0**。
+- **「江南环水园林府邸」V7 精装终稿（直连 VoxelDesk 建筑工坊重装）**（[jiangnan_grand_estate.nbt](overrides/prefab-extension/jiangnan_grand_estate.nbt)、[jiangnan_grand_estate.png](overrides/prefab-extension/jiangnan_grand_estate.png)、[player_unbound_jiangnan_grand_estate_blueprint.js](overrides/kubejs/startup_scripts/player_unbound_jiangnan_grand_estate_blueprint.js)）：
+  - **主府观景大厅**：彻底移除青/白/灰杂色地毯、黄色竖条纹 `unbound:thread_curtain`、蓝黄带釉陶瓦壁画及粗框格子窗，全面升级为统一温暖实木地板（`meadow:reclaimed_pine_planks`）、**无边框通透全景落地玻璃**（`minecraft:light_gray_stained_glass_pane`，配 Continuity CTM 融边）、沉稳深棕围合沙发与扎实落地深橡木茶几。
+  - **主府大卧与茶室**：彻底移除刺眼白地毯与黄色线帘，升级为温润胡桃木实木地板（`bountifulfares:walnut_planks`）、三张并排原版白床配深橡木护墙板与对称床头暖灯、扎实落地中式八仙茶桌（`kaleidoscope_cookery:eight_immortals_table`）配四把深橡木椅、无边框落地窗与高悬中式油灯。
+  - **西翼中式大厨房翻倍扩建（`110 → 224` 格）**：全面扩宽加长并拆除压抑平吊顶、挑空露出高耸深橡木人字坡顶梁架；地面 100% 换装温暖实木地板（`candlelight:floorboard`）；**彻底删除全部粘土色 `cookingforblockheads:counter` / `cabinet`**，全线替换为深橡木与云杉木厨柜/半高吊柜/青砖水槽/红砖排烟罩与四座点火炉灶（汤锅、大炒锅、炖锅、蒸笼），搭配 9 组 `kaleidoscope_cookery:kitchenware_racks` 厨具挂架、宽敞无遮挡中央满汉全席长岛台及超大无边框樱花荷塘观景窗。
+  - **睡莲后置防脱落**：优化 NBT 方块序列为 `非水方块 → 水方块 → 睡莲/王莲`，并移除会引发 `BlockAttachedEntity` 警告的展示框实体。
+- **8GB 实机地下埋放终验**：在实心岩石 + 36,518 格水/岩浆 + 含钻石箱子的模拟地层上直接右键蓝图，`Auto-sunk 3D preview Y=64→19` 自动齐平地表，`Pre-cleared 155,926 blocks (fluids=36,518)` 全静默清障，异步建完 `54,968/54,968` 格，延迟清扫 `totalRemoved=34` 后实测 `PASS_ZERO_STRAY_ITEMS`（0 掉落物）、B1~B4 残留岩土/水/岩浆全为 **0**、0 实体报错、Create 6.0 五层电梯稳定保持 `32.0 RPM`（`128/256 SU`）。
+
+---
+
 ## [0.4.24] - 2026-12-27
 
 ### 🏯 新增商店限定自定义住宅蓝图「江南环水园林府邸（五层·含 Create 6.0 机械电梯）」

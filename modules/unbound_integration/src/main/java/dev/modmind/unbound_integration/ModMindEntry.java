@@ -6,12 +6,14 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.fml.loading.FMLLoader;
+import dev.modmind.unbound_integration.prefab.PrefabUndergroundSupport;
 import dev.modmind.unbound_integration.unify.TradeUnification;
 import dev.modmind.unbound_integration.unify.UnifyDropLootModifier;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
+import net.neoforged.neoforge.event.tick.ServerTickEvent;
 import static net.minecraft.commands.Commands.literal;
 
 @Mod(ModMindEntry.MOD_ID)
@@ -36,6 +38,7 @@ public final class ModMindEntry {
         }
         modBus.addListener(GuideNetwork::register);
         GuideServer.register(game);
+        game.addListener((ServerTickEvent.Post event) -> PrefabUndergroundSupport.tickDelayedDropSweeps());
         game.addListener((RegisterCommandsEvent event) ->
                 event.getDispatcher().register(literal("ubintegration").then(GuideCommands.tree())));
     }
