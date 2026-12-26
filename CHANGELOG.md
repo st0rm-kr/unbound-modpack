@@ -4,6 +4,17 @@
 
 ---
 
+## [0.4.21] - 2026-12-26
+
+### 🛠️ 全包 298 个 Mod 实体全量审计：补齐 CarryOn 载具/船只/矿车/傀儡/遗体/座椅防冲突黑名单
+- **全量审计**：扫描全包全部 298 个 Mod 注册的实体类型，找出除 `automobility` 外所有存在 `Shift + 右键` 交互冲突或误抱起隐患的非家畜实体，并统一补充至 [carryon-common.toml](overrides/config/carryon-common.toml) 的 `forbiddenEntities` 与 `forbiddenStacking`（完整保留普通家畜、村民、箱子与刷怪笼的正常抱起功能）：
+  - **船只/运输船/矿车与农机推车**：原版船/运输船/全系矿车、`farm_and_charm:*`（箱子推车/补给推车/犁车/播种车）、`beachparty`/`blueprint`/`vinery`/`meadow`/`muffins_ovenapi`/`immortalers_delight`/`supplementaries` 各模组船与运输船、`lootr:*`（战利品矿车/展示框）、`tacz:*`（标靶车）。
+  - **重型载具与机械实体**：`createbigcannons:*`（火炮炮架/移动炮台）、`create_biotech:ghast_hot_air_balloon`（恶魂热气球）、`create_factory_logistics:*`、`protection_pixel:*`（护甲挂架/隼式无人机）、`lrtactical:*`、`unbound_mega:*`。
+  - **高风险功能实体与 Boss**：`modulargolems:*`（傀儡 Shift+右键开装备栏）、`pocketbosses:*`（口袋首领宠物）、`corpse:*`（玩家死亡遗体，防蹲下舔包误抱）、`gateways:*`（永恒之门）、`exposure:*`（相机支架/相框）、`refurbished_furniture:*`/`interiors:*`/`kaleidoscope_tavern:sit`/`kaleidoscope_cookery:scarecrow`/`bakeries:cushion`/`youkaishomecoming:dining_chair`（座椅/坐垫/稻草人），以及 `cataclysm:*`/`bosses_of_mass_destruction:*`/`block_factorys_bosses:*`/`mowziesmobs:*`/`simplyswords:*`。
+- **8GB 实机验证**：`carryon-common.toml` 零配置警告/零报错正常加载进世界，`[UnboundUnify]` 与 KubeJS 全绿。
+
+---
+
 ## [0.4.20] - 2026-12-26
 
 ### 🛠️ 修复 CarryOn 与 Automobility 机动车（及其他载具模组）Shift+右键冲突
