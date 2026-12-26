@@ -1,4 +1,4 @@
-// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v6 Diamond + Create: Additional Logistics)
+// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v7 Jiangnan Grand Estate Blueprint)
 // Uses UnboundShopSyncHelper (pure Java) + ViScriptShop + LDLib2 + BuiltInRegistries
 var $UnboundShopIO = Java.loadClass('dev.modmind.unbound_integration.compat.UnboundShopSyncHelper')
 var $VsLDLib2 = Java.loadClass('com.lowdragmc.lowdraglib2.LDLib2')
@@ -15,7 +15,7 @@ var $VsViscriptShop = Java.loadClass('com.viscriptshop.ViscriptShop')
 var $VsArrayList = Java.loadClass('java.util.ArrayList')
 var $VsBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
-var UNBOUND_MARKET_VERSION = 'v6_diamond_and_infinity_cells_20261226'
+var UNBOUND_MARKET_VERSION = 'v7_jiangnan_grand_estate_blueprint_20261227'
 var UNBOUND_MARKET_SEEDED = false
 var UNBOUND_MARKET_SAVED_SYNCED = false
 var UNBOUND_MARKET_BUILT_INFO = null
@@ -721,6 +721,9 @@ function seedUnboundMarket(server) {
     // 6. ⑥ 奇趣与装修：精选珍品/铁路 + 完整小龙虾家具（全系）+ 机械动力内饰 + 烛光/沙滩/森罗酒馆/百宝袋全系家具装饰！
     // =========================================================================
     var decorEntries = [
+      // UNBOUND 商店限定豪华住宅蓝图（不可合成，仅限无垠星际商行购买）
+      ['player_unbound:jiangnan_grand_estate', 1, 8800],
+
       // 实用珍品、摄影、汽车与铁路装饰
       ['minecraft:name_tag', 4, 110],
       ['minecraft:spyglass', 1, 90],

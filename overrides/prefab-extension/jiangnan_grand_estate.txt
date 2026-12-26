@@ -1,0 +1,5 @@
+建筑名: 江南环水园林府邸（含地下四层大平层）
+作者: UNBOUND · GPT 6.3 Astra
+描述: 宋韵重檐江南大平层主府（观景客厅+露明木梁主卧茶室）+ 中央荷花锦鲤湖心亭与假山瀑布 + 西翼满汉全席模组大厨房 + 东翼生态牧场与青石屠宰备料亭 + 地下 B1 AE2/抽屉大厅、B2 机械动力重工层、B3/B4 无柱超大自由扩建平层，内置符合 Create 6.0 规则的五层直达机械电梯。3D预览时按[下降]下沉44格使地上庭院与草地齐平；建好后右键1F电梯顶检修口滑轮即可一键启用五层电梯！
+分类: 豪华住宅
+依赖: create, farmersdelight, kaleidoscope_cookery, cookingforblockheads, butchercraft, functionalstorage, refurbished_furniture
