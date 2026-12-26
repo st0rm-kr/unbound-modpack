@@ -4,6 +4,19 @@
 
 ---
 
+## [0.4.22] - 2026-12-26
+
+### ⚙️ 新增 Create: Additional Logistics（机械动力：额外物流），并将柔性惰性传动杆等核心组件上架无垠星际商行
+- **新增模组**：安装 **`Create: Additional Logistics`**（`createadditionallogistics-1.21.1-1.4.5.jar`，Modrinth `CZaz7aje`，整合包 Mod 总数 298 → **299**），为机械动力 6.0 补强低开销惰性传动杆/齿轮、全向柔性惰性传动杆、打包机加速器、包裹编辑器、收银机与高/短坐垫等高级物流组件。
+- **同类物品四层审计与兼容**：
+  - **四层去重**：全部物品均为机械动力 6.0 专属功能性物流/惰性传动组件，零重复基础原料/作物/金属，无需合并或隐藏 JEI；保留全部原版合成配方与商店直购并存。
+  - **中文化与 CarryOn 防护**：补齐模组内 1 条缺失配置译名至 [zh_cn.json](overrides/kubejs/assets/unbound_zh_patch/lang/zh_cn.json)（实现 202/202 100% 汉化），并将 `createadditionallogistics:*`（含 `custom_seat` 坐垫实体）补充至 [carryon-common.toml](overrides/config/carryon-common.toml) 的 `forbiddenEntities` 与 `forbiddenStacking` 黑名单。
+- **商店上架**（[unbound_shop_seed.js](overrides/kubejs/server_scripts/unbound_shop_seed.js) 目录版本升至 `v5_create_additional_logistics_20261226`，同步预置 `overrides/ldlib2/assets/viscript_shop/shop/unbound_market.shop`）：
+  - 在「**② 机械与物流**」新增 10 种核心部件（全商行 1,314 → **1,324 件商品**）：**柔性惰性传动杆** ×8（130 银币）、**惰性传动杆** ×32（45 银币）、**惰性齿轮** ×16（50 银币）、**惰性大齿轮** ×16（65 银币）、**打包机加速器** ×1（220 银币）、**包裹编辑器** ×2（130 银币）、**收银机** ×1（210 银币）、**账本** ×2（45 银币）、**白色短坐垫** ×4（45 银币）、**白色高坐垫** ×4（45 银币）。
+- **8GB 实机验证**：299 个 Mod 正常载入世界，`RecipeManager.hadErrorsLoading() = false`（26,737 条配方），`[UnboundUnify]`（220 组/1,714 配方）与 KubeJS 全绿，实机打开无垠星际商行「② 机械与物流」搜索验证「柔性惰性传动杆（130 银币 → ×8）」正常渲染与交易。
+
+---
+
 ## [0.4.21] - 2026-12-26
 
 ### 🛠️ 全包 298 个 Mod 实体全量审计：补齐 CarryOn 载具/船只/矿车/傀儡/遗体/座椅防冲突黑名单

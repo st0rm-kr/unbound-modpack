@@ -1,4 +1,4 @@
-// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v4 Industrial Platform)
+// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v5 Create: Additional Logistics)
 // Uses UnboundShopSyncHelper (pure Java) + ViScriptShop + LDLib2 + BuiltInRegistries
 var $UnboundShopIO = Java.loadClass('dev.modmind.unbound_integration.compat.UnboundShopSyncHelper')
 var $VsLDLib2 = Java.loadClass('com.lowdragmc.lowdraglib2.LDLib2')
@@ -15,7 +15,7 @@ var $VsViscriptShop = Java.loadClass('com.viscriptshop.ViscriptShop')
 var $VsArrayList = Java.loadClass('java.util.ArrayList')
 var $VsBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
-var UNBOUND_MARKET_VERSION = 'v4_industrial_platform_20261226'
+var UNBOUND_MARKET_VERSION = 'v5_create_additional_logistics_20261226'
 var UNBOUND_MARKET_SEEDED = false
 var UNBOUND_MARKET_SAVED_SYNCED = false
 var UNBOUND_MARKET_BUILT_INFO = null
@@ -461,6 +461,18 @@ function seedUnboundMarket(server) {
       ['create:fluid_tank', 4, 140],
       ['create_factory_logistics:jar_packager', 2, 200],
       ['create_factory_logistics:factory_fluid_gauge', 2, 220],
+
+      // Create: Additional Logistics 额外物流与惰性传动全家桶（商店直购 + 原版合成共存）
+      ['createadditionallogistics:flexible_shaft', 8, 130],
+      ['createadditionallogistics:lazy_shaft', 32, 45],
+      ['createadditionallogistics:lazy_cogwheel', 16, 50],
+      ['createadditionallogistics:lazy_large_cogwheel', 16, 65],
+      ['createadditionallogistics:package_accelerator', 1, 220],
+      ['createadditionallogistics:package_editor', 2, 130],
+      ['createadditionallogistics:cash_register', 1, 210],
+      ['createadditionallogistics:sales_ledger', 2, 45],
+      ['createadditionallogistics:white_short_seat', 4, 45],
+      ['createadditionallogistics:white_tall_seat', 4, 45],
 
       // 机械动力常用初始工具与高频自动化设备
       ['create:wrench', 1, 75],
