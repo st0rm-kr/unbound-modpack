@@ -11,7 +11,7 @@ StartupEvents.registry('item', event => {
         .tooltip('§e商店限定住宅蓝图 §8| §763×55 · 地上江南园林 + 地下四层大平层')
         .tooltip('§b内含: §f宋韵主府 · 满汉模组厨房 · 东翼牧场屠宰亭 · B1~B4扩建层')
         .tooltip('§a电梯: §fCreate 6.0 五层直达电梯（建好后右键1F顶滑轮一键组装）')
-        .tooltip('§7放置提示: 3D预览时按[下降]下沉44格即可令庭院与地面齐平')
+        .tooltip('§7放置提示: 右键预览自动下沉齐平地表，确认后自动无掉落清空地下岩土与水/岩浆')
         .tag('prefab_custom_addon:player_blueprint');
 })
 

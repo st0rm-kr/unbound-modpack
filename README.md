@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.24-blueviolet?style=for-the-badge" alt="Version 0.4.24" />
+  <img src="https://img.shields.io/badge/Version-0.4.25-blueviolet?style=for-the-badge" alt="Version 0.4.25" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.24`**（**星海百味版 · 商店限定「江南环水园林府邸」五层原生模组住宅蓝图 + 20 种 ME 无限元件全家桶 + ParCool 跑酷指南与 Silent Gear 特性全汉化**）：全包 **299 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,331 件商行商品**，新增商店独家限定（不可合成）的 `63×64×55` **江南环水园林府邸蓝图**（`⑥ 奇趣与装修` `8,800 银币`：地上宋韵主府/满汉模组大厨房/荷花湖心亭/东翼生态牧场屠宰亭 + 地下 `B1~B4` 四层大平层 + 100% 实机跑通的 Create 6.0 五层直达 `32 RPM` 机械电梯），并包含 **20 种 ME 无限元件**、ParCool 指南与 Silent Gear 特性全汉化、钻石/基础机壳与 **Create: Additional Logistics** 上架、CarryOn 全包防冲突黑名单、AE2 配方恢复、[IP] 工业平台、2×2 无限流体池与 Colorful Hearts 彩色单排血条！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.25`**（**星海百味版 · 「江南环水园林府邸」V7 精装大厨房与无边框落地窗重装 + 地下蓝图自动下沉与零掉落清障引擎**）：全包 **299 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,331 件商行商品**，商店独家限定（不可合成）的 `63×64×55` **江南环水园林府邸蓝图**（`⑥ 奇趣与装修` `8,800 银币`）升级至 **V7 精装终稿**——右键预览自动下沉齐平地表、建造前静默零掉落清空范围内所有岩石/树木/水/岩浆，并全面换装统一实木地板、无边框全景玻璃与翻倍扩建的挑空梁架满汉全席中式大厨房（地下 `B1~B4` 四层大平层 + 实机跑通的 Create 6.0 五层直达 `32 RPM` 机械电梯）；同时包含 **20 种 ME 无限元件**、ParCool 指南与 Silent Gear 特性全汉化、钻石/基础机壳与 **Create: Additional Logistics** 上架、CarryOn 全包防冲突黑名单、AE2 配方恢复、[IP] 工业平台、2×2 无限流体池与 Colorful Hearts 彩色单排血条！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
