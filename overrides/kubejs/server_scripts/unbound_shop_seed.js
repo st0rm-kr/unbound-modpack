@@ -1,4 +1,4 @@
-// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v5 Create: Additional Logistics)
+// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v6 Diamond + Create: Additional Logistics)
 // Uses UnboundShopSyncHelper (pure Java) + ViScriptShop + LDLib2 + BuiltInRegistries
 var $UnboundShopIO = Java.loadClass('dev.modmind.unbound_integration.compat.UnboundShopSyncHelper')
 var $VsLDLib2 = Java.loadClass('com.lowdragmc.lowdraglib2.LDLib2')
@@ -15,7 +15,7 @@ var $VsViscriptShop = Java.loadClass('com.viscriptshop.ViscriptShop')
 var $VsArrayList = Java.loadClass('java.util.ArrayList')
 var $VsBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
-var UNBOUND_MARKET_VERSION = 'v5_create_additional_logistics_20261226'
+var UNBOUND_MARKET_VERSION = 'v6_diamond_and_infinity_cells_20261226'
 var UNBOUND_MARKET_SEEDED = false
 var UNBOUND_MARKET_SAVED_SYNCED = false
 var UNBOUND_MARKET_BUILT_INFO = null
@@ -408,10 +408,11 @@ function seedUnboundMarket(server) {
       ['industrial_platform:fill_adjuster', 1, 80],
       ['industrial_platform:fluid_pool', 1, 240],
 
-      // 原版金属锭（除下界合金外全部）+ Create 与工业常用金属锭
+      // 原版金属锭与钻石（除下界合金外）+ Create 与工业常用金属锭
       ['minecraft:iron_ingot', 16, 65],
       ['minecraft:copper_ingot', 16, 55],
       ['minecraft:gold_ingot', 16, 110],
+      ['minecraft:diamond', 4, 240],
       ['create:andesite_alloy', 16, 65],
       ['create:zinc_ingot', 16, 85],
       ['create:brass_ingot', 16, 160],
@@ -419,6 +420,13 @@ function seedUnboundMarket(server) {
       ['createbigcannons:bronze_ingot', 8, 130],
       ['unbound:lead_ingot', 16, 95],
       ['create:precision_mechanism', 4, 340],
+
+      // 机械动力全系基础机壳（常用工业建材）
+      ['create:andesite_casing', 16, 80],
+      ['create:copper_casing', 16, 75],
+      ['create:brass_casing', 16, 180],
+      ['create:railway_casing', 8, 160],
+      ['createcasing:zinc_casing', 16, 100],
 
       // Functional Storage：普通抽屉 + 流体抽屉 + 压缩抽屉 + 工具 + 全系升级
       ['functionalstorage:oak_1', 4, 70],

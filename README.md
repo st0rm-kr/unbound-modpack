@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.22-blueviolet?style=for-the-badge" alt="Version 0.4.22" />
+  <img src="https://img.shields.io/badge/Version-0.4.23-blueviolet?style=for-the-badge" alt="Version 0.4.23" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.22`**（**星海百味版 · Create: Additional Logistics 机械动力额外物流上架 + CarryOn 全包载具防冲突 + AE2 JEI 配方恢复 + 工业平台商店置顶**）：全包 **299 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴**，新增 **Create: Additional Logistics（机械动力：额外物流）** 并将柔性惰性传动杆、惰性齿轮/传动杆、打包机加速器、包裹编辑器、收银机与账本等 10 种核心组件上架无垠星际商行「② 机械与物流」（1,324 件商品，商店与合成并存）、完成全包实体全量审计并补齐 CarryOn 对机动车/飞机/战车/热气球/运输船/矿车/农机推车/傀儡/遗体/座椅等防误抱黑名单、新增 **AE2 JEI Integration** 恢复 AE2 充能器/压印器/世界转化等 7 大机器配方在 JEI 中的完整展示（与商店并存）、新增 **[IP] 工业平台（Industrial Platform）** 一键区块对齐铺设基地地基并置顶于「② 机械与物流」前 4 位、放宽机械动力软管滑轮无限流体池判定阈值至 2×2、移除动力冲压机「铁板 → 蒙皮板」二次冲压冲突配方、彻底修复戴森立方计划电磁轨道炮光影发射动画，并包含 **Colorful Hearts** 彩色单排血条、500+ 道炒锅配方修复、全包 1,435 条深度汉化及可用 **AE2 通用压印模板**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.23`**（**星海百味版 · 20 种 ME 无限元件全家桶 + ParCool 跑酷指南与 Silent Gear 特性全汉化 + 商行钻石与机壳上架**）：全包 **299 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴**，新增 **18 种自定义 ME 无限元件**（全覆盖方块制造机 16 种其余产出 + 熔岩 + 泥土，配独立 16×16 图标与合成配方）、完成 **ParCool 跑酷指南 34 篇文档 + 184 条词条 100% 汉化**与 **Silent Gear 62 条缺失特性说明补齐与 `<按Shift查看效果>` 引导**、商行「② 机械与物流」新增**钻石、5 种基础机壳**与 **Create: Additional Logistics** 10 种核心组件（全商行 1,330 件商品，商店与合成并存），并包含 CarryOn 全包载具防冲突黑名单、AE2 JEI 7 大机器配方恢复、[IP] 工业平台商店置顶、2×2 软管滑轮无限流体池、Colorful Hearts 彩色单排血条及全包 1,505 条深度汉化！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

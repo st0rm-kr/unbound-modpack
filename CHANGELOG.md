@@ -4,6 +4,22 @@
 
 ---
 
+## [0.4.23] - 2026-12-26
+
+### ✨ 新增 18 种 ME 无限元件 + 商行上架钻石与 5 种基础机壳 + ParCool 指南书全汉化 + Silent Gear 特性全汉化
+- **18 种自定义 ME 无限元件**（[startup_scripts/unbound_infinity_cells.js](overrides/kubejs/startup_scripts/unbound_infinity_cells.js)、[server_scripts/unbound_infinity_cells.js](overrides/kubejs/server_scripts/unbound_infinity_cells.js)）：
+  - 基于 `ExtendedAE` 原生 `extendedae:custom_infinity_cell` 注册，覆盖 **方块制造机（CobbleGen Galore）其余全部 16 种有效产出**（石头、深板岩圆石、花岗岩、闪长岩、安山岩、凝灰岩、玄武岩、下界岩、黑曜石、AE2 陨石粉、机械动力皓蓝石/绯红岩/石灰岩/赭金砂/熔渣/辉绿岩）以及 **ME 无限熔岩元件**、**ME 无限泥土元件**（与原版无限水/无限圆石合共 20 种）。
+  - 为全部 18 种元件制作独立 16×16 像素图标（复刻 ExtendedAE 原生壳体与绿色 LED，按各方块/流体色系配色），并配置对称无冲突的 AE2 合成配方（石英玻璃 + 16k 存储组件 + 钻石 + 目标原料/任意方块制造机）。
+- **无垠星际商行扩充**（[unbound_shop_seed.js](overrides/kubejs/server_scripts/unbound_shop_seed.js) 目录版本升至 `v6_diamond_and_infinity_cells_20261226`，同步预置 `overrides/ldlib2/assets/viscript_shop/shop/unbound_market.shop`，全商行 1,324 → **1,330 件商品**）：
+  - 在「**② 机械与物流**」新增 **钻石** ×4（240 银币）与机械动力全系 **5 种常用工业机壳**（安山机壳 ×16/80、铜机壳 ×16/75、黄铜机壳 ×16/180、列车机壳 ×8/160、锌机壳 ×16/100）。
+- **ParCool 跑酷指南书 100% 全汉化**：
+  - 完整汉化 `ParCool 4.0.2.0` 全部 **34 篇 Markdown 指南文档**（`overrides/kubejs/assets/parcool/parcool_guide/zh_cn/`，含新手教程、耐力、技能树、滑索、抓钩、药水、装备与全部 24 个跑酷动作说明，并顺带修复原版文档中的个别断链），同时补齐完整 184 条简体中文界面/目录/词条包（[parcool/lang/zh_cn.json](overrides/kubejs/assets/parcool/lang/zh_cn.json)）。
+- **Silent Gear 寂静装备特性全汉化与按键引导**：
+  - 在 [unbound_zh_patch/lang/zh_cn.json](overrides/kubejs/assets/unbound_zh_patch/lang/zh_cn.json) 补齐 Silent Gear 4.2.6 漏翻的 **62 条特性名称与详细作用说明**（含壁垒、防火、时运、淘金客、贪婪、猫眼夜视、自愈、锋锐、坚固、淬毒、虚空庇护、广域、风爆等 31 个特性），并将特性栏标题优化为 `特性 <按Shift查看效果>`（成品按 `Shift`、材料按 `Ctrl+Shift` 即可直接查看每个特性的中文效果说明）。
+- **8GB 实机验证**：KubeJS 6 启动 / 6 客户端 / 14 服务端脚本全部 0 报错 0 警告，`RecipeManager.hadErrorsLoading() = false`，`[UnboundUnify]` 全绿；实机验证 ME 无限元件图标/名称渲染以及商行 `② 机械与物流` 新增钻石与 5 种机壳均正常。
+
+---
+
 ## [0.4.22] - 2026-12-26
 
 ### ⚙️ 新增 Create: Additional Logistics（机械动力：额外物流），并将柔性惰性传动杆等核心组件上架无垠星际商行
