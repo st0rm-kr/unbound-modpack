@@ -11,11 +11,11 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.26-blueviolet?style=for-the-badge" alt="Version 0.4.26" />
+  <img src="https://img.shields.io/badge/Version-0.4.27-blueviolet?style=for-the-badge" alt="Version 0.4.27" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-299-ff69b4?style=for-the-badge" alt="299 Mods" />
+  <img src="https://img.shields.io/badge/Mods-300-ff69b4?style=for-the-badge" alt="300 Mods" />
   <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.26`**（**星海百味版 · 全部 6 座太空巨构全面升级 Create 6.0 自动机械电梯 + 江南环水园林府邸 V7 精装大厨房与地下零掉落清障**）：全包 **299 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,331 件商行商品**，**全部 6 类太空巨构**（含双翼对称井道共 8 套井道架构）全面升级为 **Create 6.0 科幻机械电梯**——内置 `64 RPM` 无水动力与服务端自动组装（建成即自动停靠 `1F` 开门、滚轮选层、暗线呼梯按钮、发光中文楼层牌、恒星熔炉南北双开门，且旧存档已建巨构自动无损原地升级）；并包含商店独家限定的 `63×64×55` **江南环水园林府邸 V7 蓝图**（自动下沉齐平地表 + 零掉落静默清空地下岩土/水/岩浆）、**20 种 ME 无限元件**、ParCool 指南与 Silent Gear 特性全汉化、CarryOn 全包防冲突黑名单与 Colorful Hearts 彩色单排血条！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.27`**（**星海百味版 · 300 Mod 里程碑：新增「寂静装备目录」材料特性可视化检索引擎 + 全部 6 座太空巨构 Create 6.0 自动电梯 + 江南环水园林府邸 V7**）：全包 **300 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,331 件商行商品**，新增 **寂静装备目录（Silent Gear Catalog 1.2.4）**（完整中文化 + JEI 联动，一键按部位/属性/特性反查全包寂静装备材料），全部 **6 类太空巨构**（含双翼对称井道共 8 套井道架构）配备 **Create 6.0 科幻机械电梯**（`64 RPM` 无水动力自动组装停靠 `1F`、旧存档自动无损升级），并包含商店独家限定的 `63×64×55` **江南环水园林府邸 V7 蓝图**（自动下沉齐平地表 + 零掉落静默清空地下岩土/水/岩浆）、**20 种 ME 无限元件**、ParCool 指南与 Silent Gear 特性全汉化、CarryOn 全包防冲突黑名单与 Colorful Hearts 彩色单排血条！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
