@@ -1,4 +1,4 @@
-// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v8 AE2 ME Chest Starter)
+// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v9 AE2 DISK Drives 1k-16k)
 // Uses UnboundShopSyncHelper (pure Java) + ViScriptShop + LDLib2 + BuiltInRegistries
 var $UnboundShopIO = Java.loadClass('dev.modmind.unbound_integration.compat.UnboundShopSyncHelper')
 var $VsLDLib2 = Java.loadClass('com.lowdragmc.lowdraglib2.LDLib2')
@@ -15,7 +15,7 @@ var $VsViscriptShop = Java.loadClass('com.viscriptshop.ViscriptShop')
 var $VsArrayList = Java.loadClass('java.util.ArrayList')
 var $VsBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
-var UNBOUND_MARKET_VERSION = 'v8_ae2_me_chest_starter_20261227'
+var UNBOUND_MARKET_VERSION = 'v9_ae2_disk_drives_1k_16k_20261227'
 var UNBOUND_MARKET_SEEDED = false
 var UNBOUND_MARKET_SAVED_SYNCED = false
 var UNBOUND_MARKET_BUILT_INFO = null
@@ -623,6 +623,9 @@ function seedUnboundMarket(server) {
       ['ae2:item_storage_cell_1k', 2, 190],
       ['ae2:item_storage_cell_4k', 2, 340],
       ['ae2:item_storage_cell_16k', 1, 460],
+      ['ae2things:disk_drive_1k', 1, 280],
+      ['ae2things:disk_drive_4k', 1, 460],
+      ['ae2things:disk_drive_16k', 1, 780],
       ['ae2:fluid_storage_cell_1k', 2, 190],
       ['ae2:fluid_storage_cell_4k', 1, 240],
       ['ae2:storage_bus', 4, 280],
