@@ -103,7 +103,9 @@ public final class OrbitalZoneBuilder {
         if (followProxy && world.getBlockEntity(pos) instanceof dev.modmind.unbound_mega.machine.MultiblockProxyEntity proxy)
             pos = proxy.controllerPos();
         var def = at(pos);
-        if (def == null || !buildable(def, pos)) return true;
+        if (def == null) return true;
+        if (StationLayout.forDef(def).isProtectedElevatorPos(center(def), pos)) return true;
+        if (!buildable(def, pos)) return true;
         int stage = engine.state().view(def.id()).currentStage();
         return stage == 0;
     }
@@ -166,6 +168,9 @@ public final class OrbitalZoneBuilder {
         if (level != null) reconcile(level,java.util.Set.of());
         tickets.clear();
         pressurized.clear();
+        if (net.neoforged.fml.ModList.get().isLoaded("create")) {
+            dev.modmind.unbound_mega.compat.create.StationCreateElevators.clearPending();
+        }
     }
 
     public void tick(MinecraftServer server) {
@@ -183,8 +188,14 @@ public final class OrbitalZoneBuilder {
                     layout.harvesterCorePos(core), layout.stellarForgeCorePos(core)}) {
                 if (mp != null) needed.add(new net.minecraft.world.level.ChunkPos(mp));
             }
+            if (layout.elevatorShafts() != null) {
+                for (var shaft : layout.elevatorShafts()) {
+                    needed.add(new net.minecraft.world.level.ChunkPos(layout.shaftWorldPos(core, shaft, shaft.minLocalY())));
+                }
+            }
         }
         reconcile(world,needed);
+        tickCreateElevators(world);
         for (var def : engine.definitions()) {
             var state = engine.state().view(def.id());
             if (!state.unlocked() || engine.types.get(def) == null) continue;
@@ -245,6 +256,11 @@ public final class OrbitalZoneBuilder {
             if (!assemble(world, def, 0)) return false;
         }
         placeStationMachines(world, def, layout);
+        if (!engine.state().createElevatorsUpgraded(slot) && world.hasChunkAt(core)) {
+            if (installCreateElevators(world, core, layout)) {
+                engine.state().markCreateElevatorsUpgraded(slot);
+            }
+        }
         if (solarStation(def) && world.hasChunkAt(core)) stripSolarUtilities(world, core);
         return true;
     }
@@ -390,10 +406,23 @@ public final class OrbitalZoneBuilder {
         }
         if (bundled) {
             placeStationMachines(world, def, layout);
+            if (installCreateElevators(world, core, layout)) {
+                engine.state().markCreateElevatorsUpgraded(def.zone().slotIndex());
+            }
             engine.state().markHardScifiUpgraded(def.zone().slotIndex());
             engine.state().markSpaceCityUpgraded(def.zone().slotIndex());
             engine.state().markStationSealed(def.zone().slotIndex());
         }
         return true;
+    }
+
+    private static boolean installCreateElevators(ServerLevel world, BlockPos core, StationLayout layout) {
+        if (!net.neoforged.fml.ModList.get().isLoaded("create")) return false;
+        return dev.modmind.unbound_mega.compat.create.StationCreateElevators.installAll(world, core, layout);
+    }
+
+    private static void tickCreateElevators(ServerLevel world) {
+        if (!net.neoforged.fml.ModList.get().isLoaded("create")) return;
+        dev.modmind.unbound_mega.compat.create.StationCreateElevators.tick(world);
     }
 }

@@ -49,6 +49,7 @@ public final class GlobalMegaState extends SavedData implements DysonPort {
     private final java.util.Set<Integer> sealedSlots = new java.util.HashSet<>();
     private final java.util.Set<Integer> spaceCitySlots = new java.util.HashSet<>();
     private final java.util.Set<Integer> hardScifiSlots = new java.util.HashSet<>();
+    private final java.util.Set<Integer> createElevatorSlots = new java.util.HashSet<>();
     private final java.util.Set<BlockPos> overworldDrillAnchors = new java.util.LinkedHashSet<>();
     private final java.util.Set<BlockPos> netherDrillAnchors = new java.util.LinkedHashSet<>();
 
@@ -63,6 +64,10 @@ public final class GlobalMegaState extends SavedData implements DysonPort {
     public boolean hardScifiUpgraded(int slot) { return hardScifiSlots.contains(slot); }
     public void markHardScifiUpgraded(int slot) {
         if (hardScifiSlots.add(slot)) setDirty();
+    }
+    public boolean createElevatorsUpgraded(int slot) { return createElevatorSlots.contains(slot); }
+    public void markCreateElevatorsUpgraded(int slot) {
+        if (createElevatorSlots.add(slot)) setDirty();
     }
     public java.util.Set<BlockPos> overworldDrillAnchors() { return java.util.Collections.unmodifiableSet(overworldDrillAnchors); }
     public java.util.Set<BlockPos> netherDrillAnchors() { return java.util.Collections.unmodifiableSet(netherDrillAnchors); }
@@ -215,6 +220,7 @@ public final class GlobalMegaState extends SavedData implements DysonPort {
         root.putIntArray("sealedSlots4C", sealedSlots.stream().mapToInt(Integer::intValue).toArray());
         root.putIntArray("spaceCityV6Slots", spaceCitySlots.stream().mapToInt(Integer::intValue).toArray());
         root.putIntArray("hardScifiV7Slots", hardScifiSlots.stream().mapToInt(Integer::intValue).toArray());
+        root.putIntArray("createElevatorV1Slots", createElevatorSlots.stream().mapToInt(Integer::intValue).toArray());
         root.putLongArray("overworldDrillAnchors", overworldDrillAnchors.stream().mapToLong(BlockPos::asLong).toArray());
         root.putLongArray("netherDrillAnchors", netherDrillAnchors.stream().mapToLong(BlockPos::asLong).toArray());
         var targets = new CompoundTag();
@@ -269,6 +275,7 @@ public final class GlobalMegaState extends SavedData implements DysonPort {
         for (int slot : root.getIntArray("sealedSlots4C")) state.sealedSlots.add(slot);
         for (int slot : root.getIntArray("spaceCityV6Slots")) state.spaceCitySlots.add(slot);
         for (int slot : root.getIntArray("hardScifiV7Slots")) state.hardScifiSlots.add(slot);
+        for (int slot : root.getIntArray("createElevatorV1Slots")) state.createElevatorSlots.add(slot);
         for (long packed : root.getLongArray("overworldDrillAnchors")) state.overworldDrillAnchors.add(BlockPos.of(packed));
         for (long packed : root.getLongArray("netherDrillAnchors")) state.netherDrillAnchors.add(BlockPos.of(packed));
         root.getCompound("discoveredTargets").getAllKeys().forEach(key -> state.discoveredTargets.add(ResourceLocation.parse(key)));
