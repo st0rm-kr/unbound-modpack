@@ -50,6 +50,22 @@
     },
     {
       "provider": "curseforge",
+      "projectId": "609977",
+      "versionId": "5637783",
+      "versionName": "AE2 Things v1.4.2-beta",
+      "fileName": "AE2-Things-1.4.2-beta.jar",
+      "sha256": "9725dd363cc874601737b417ddfe675e4a5ae4a6428bdeb67ac408f775eb4241",
+      "size": 66034,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/5637/783/AE2-Things-1.4.2-beta.jar"
+      ],
+      "installedAt": "2026-12-27T10:55:00.000Z",
+      "publishedAt": "2024-08-17T15:33:57.780Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
       "projectId": "1074338",
       "versionId": "7727898",
       "versionName": "ae2jeiintegration-1.2.1.jar",
@@ -62,6 +78,22 @@
       ],
       "installedAt": "2026-12-25T16:23:05.606Z",
       "publishedAt": "2026-03-08T07:35:47.497Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "1150075",
+      "versionId": "6203833",
+      "versionName": "[1.21.1] v2.0.4",
+      "fileName": "AE2MEGAThings-1.21.1-2.0.4.jar",
+      "sha256": "97537207b4c68a417a15b5a029f82e55510e0fcaa22be3c97b199bf2c7c5f7b9",
+      "size": 183840,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/6203/833/AE2MEGAThings-1.21.1-2.0.4.jar"
+      ],
+      "installedAt": "2026-12-27T10:55:00.000Z",
+      "publishedAt": "2025-02-17T17:29:46.377Z",
       "aliases": []
     },
     {
@@ -4400,6 +4432,22 @@
       ],
       "installedAt": "2026-12-20T05:17:19.823Z",
       "publishedAt": "2026-10-10T10:58:40.356Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "622112",
+      "versionId": "7952621",
+      "versionName": "4.11.0 (NeoForge 1.21.1)",
+      "fileName": "megacells-4.11.0.jar",
+      "sha256": "a386bbf12afb11729b0dcf77f64221893d250f22e6185a4d728b9799b230bc55",
+      "size": 1137276,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/7952/621/megacells-4.11.0.jar"
+      ],
+      "installedAt": "2026-12-27T10:55:00.000Z",
+      "publishedAt": "2026-04-19T20:48:16.790Z",
       "aliases": []
     },
     {
