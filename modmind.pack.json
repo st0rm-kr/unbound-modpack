@@ -11,6 +11,12 @@
       "addedAt": "2026-12-19T05:14:48.350Z"
     },
     {
+      "fileName": "AdvancedAE-1.6.12-1.21.1.jar",
+      "sha256": "a01d9718667ac13899013e91c5b0b7708b9b9db1da9b8e380772dde54bbe8f41",
+      "size": 4791255,
+      "addedAt": "2026-12-27T11:25:00.000Z"
+    },
+    {
       "fileName": "AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
       "sha256": "a24674330b8de59a02e0ebe4dd81fcff15d90e8c1cdcc32980d73c1cab050933",
       "size": 195730,
@@ -39,6 +45,12 @@
       "sha256": "fbb3f1509b632e6e0bc430bcb1ec12e2ca4a3b3a6a16b3823fcae0ebae50d65b",
       "size": 254263,
       "addedAt": "2026-12-16T16:59:10.322Z"
+    },
+    {
+      "fileName": "aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar",
+      "sha256": "68f9c2fc354bdaab7ee889f5605852d7d7e54aa9a89db7e556a252fdcebd19b9",
+      "size": 42287,
+      "addedAt": "2026-12-27T11:25:00.000Z"
     },
     {
       "fileName": "always_eat-neoforge-1.0.1.jar",
@@ -99,6 +111,12 @@
       "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
       "size": 75804,
       "addedAt": "2026-12-16T16:58:50.768Z"
+    },
+    {
+      "fileName": "appliedcreate-1.21.1-1.1.8.jar",
+      "sha256": "e05cb882fb141c6aae568fbfbb098877fc24a8dbeed0374ecf025c096432b26e",
+      "size": 442774,
+      "addedAt": "2026-12-27T11:25:00.000Z"
     },
     {
       "fileName": "appliedenergistics2-19.2.20.jar",
@@ -1347,6 +1365,12 @@
       "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
       "size": 203149,
       "addedAt": "2026-12-19T05:14:48.336Z"
+    },
+    {
+      "fileName": "polyeng-0.4.1.jar",
+      "sha256": "69e565dc00abc5881ccff6801c8a0817f479eaf871d578aefd992b9b6614a2f9",
+      "size": 20130,
+      "addedAt": "2026-12-27T11:25:00.000Z"
     },
     {
       "fileName": "polymorph-neoforge-1.1.0+1.21.1.jar",
