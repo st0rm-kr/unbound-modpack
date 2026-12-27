@@ -4,6 +4,23 @@
 
 ---
 
+## [0.4.26] - 2026-12-27
+
+### 🛗 全部 6 座太空巨构全面升级为「Create 6.0 全自动科幻机械电梯」（支持旧存档自动无损改造）
+- **全巨构 8 条井道（双翼巨构含双对称井道）全面替换为 Create 6.0 电梯**（[StationCreateElevators.java](modules/unbound_mega/src/main/java/dev/modmind/unbound_mega/compat/create/StationCreateElevators.java)、[StationLayout.java](modules/unbound_mega/src/main/java/dev/modmind/unbound_mega/core/realm/StationLayout.java)、[OrbitalZoneBuilder.java](modules/unbound_mega/src/main/java/dev/modmind/unbound_mega/core/realm/OrbitalZoneBuilder.java)、[GlobalMegaState.java](modules/unbound_mega/src/main/java/dev/modmind/unbound_mega/core/state/GlobalMegaState.java)）：
+  - **覆盖全部 6 类巨构**：
+    - 双环苍穹星港（`1F~4F`：`星港中枢` / `内环科研` / `生态生活环` / `舰桥指挥穹顶`）
+    - 戴森球高能聚能塔站（`1F~4F`：`生态水培中庭` / `船员白钢生活舱` / `聚能指挥舰桥` / `顶冠热能观察台`）
+    - 虫洞裂隙加速钻井站（西/东**双对称井道**，`1F~3F`：`亚空间科研层` / `白钢船员生活舱` / `生态穹顶花园`）
+    - 垂直尖锐型恒星汲能熔炉塔（**南北双面贯通自动玻璃移门**，`1F~4F`：`熔炉汲能中控` / `铸造大师白钢生活舱` / `全景水培生态层` / `尖顶装甲指挥舰桥`）
+    - 炽红系多层地幔深钻站（西/东**双对称井道**，`1F~3F`：`地质钻探中控` / `白钢船员生活舱` / `生态穹顶植物园`）
+    - 模块化轨道采集精炼港（`1F~4F`：`工业装卸大厅` / `矿石分拣精炼层` / `白钢船员生活层` / `360° 空管指挥塔`）
+  - **零手动组装 · 落地即乘**：每条井道顶部内置装甲封装的 `create:elevator_pulley` + `64 RPM` 无水动力驱动，巨构建成后由服务端自动触发组装并平稳降落停靠于 `1F` 开门迎宾；轿厢采用纯 `linear_chassis` 无胶外露设计、自带 `create:framed_glass_door` 自动玻璃移门、海晶灯照明与 `create:contraption_controls` 滚轮选层器，每层门外配暗线石质呼梯按钮与青色发光楼层牌，且井道纳入站体防破坏保护。
+  - **旧存档自动无损升级**：通过 `GlobalMegaState` 的 `createElevatorV1Slots` 迁移标记，玩家进入旧存档已建成的巨构时自动将原量子电梯原地升级为 Create 6.0 电梯；同时保留 `unbound_mega:quantum_elevator` 方块注册，确保零缺方块警告。
+- **离线 + 8GB 实机终验**：`unbound_mega` 离线套件 `:phaseZeroTest`（含 7 套 Unbound 字体字形覆盖校验）与 `:wave5BTest`（无 Create 依赖隔离测试）全部通过；8GB 实机运行 `/ubmega complete_all`，全部 **11 组巨构井道**（9 座实例含双翼对称井道）均以 **`64.0 RPM`** 自动组装并自动停靠 `1F` 开门，实测按钮呼梯平稳上行，零报错。
+
+---
+
 ## [0.4.25] - 2026-12-27
 
 ### 🏯 「江南环水园林府邸」V7 三大内饰深度精装 + 西翼厨房翻倍扩建 + 地下蓝图自动下沉与零掉落清障
