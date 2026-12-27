@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.29-blueviolet?style=for-the-badge" alt="Version 0.4.29" />
+  <img src="https://img.shields.io/badge/Version-0.4.30-blueviolet?style=for-the-badge" alt="Version 0.4.30" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.29`**（**星海百味版 · 307 Mods：AE2 全家桶终极补强 + 商店新手 ME 箱子极简起步套组**）：全包 **307 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,332 件商行商品**，重磅装入 **AdvancedAE（量子电脑 + 高级样板供应器 + 量子护甲）**、**Applied Create（AE2 × Create 6.0 应力存储/变速箱/动力合成器样板供应器）**、**Polymorphic Energistics（ME 终端多态配方切换）**、**AEInfinityBooster（全图 & 跨维度无线访问 ME，已全中文汉化）**，搭配既有的 **MEGA Cells + AE2 Things + AE2 MEGA Things**（`1M~256M` 超大容量与无类型上限 DISK 驱动盘）；商行新增 **ME 箱子（`ae2:chest`）** 配合水晶谐振发电机与 4k 元件供新手零门槛即插即用！并完整涵盖 **寂静装备目录**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.30`**（**星海百味版 · 307 Mods：AE2 全家桶终极补强 + 商店新手「ME 箱子 + 1k~16k 无种类上限磁盘 + 发电机」即插即用套组**）：全包 **307 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，重磅装入 **AdvancedAE（量子电脑 + 高级样板供应器 + 量子护甲）**、**Applied Create（AE2 × Create 6.0 应力存储/变速箱/动力合成器样板供应器）**、**Polymorphic Energistics（ME 终端多态配方切换）**、**AEInfinityBooster（全图 & 跨维度无线访问 ME，已全中文汉化）**，搭配既有的 **MEGA Cells + AE2 Things + AE2 MEGA Things**（`1M~256M` 超大容量与无类型上限 DISK 驱动盘）；商行上架 **ME 箱子（`ae2:chest`）+ 水晶谐振发电机 + `1k/4k/16k` 无种类上限 ME 磁盘驱动器**，新手买齐贴在一起即可零门槛秒变超大杂物箱！并完整涵盖 **寂静装备目录**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

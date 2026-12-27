@@ -4,6 +4,21 @@
 
 ---
 
+## [0.4.30] - 2026-12-27
+
+### 💽 商行「③ 能源与网络」上架 1k~16k 无种类限制 ME 磁盘驱动器（新手极简大箱子直出）
+- **商行商品新增**（[unbound_shop_seed.js](overrides/kubejs/server_scripts/unbound_shop_seed.js)、[unbound_market.shop](overrides/ldlib2/assets/viscript_shop/shop/unbound_market.shop)）：
+  - 在「③ 能源与网络」紧邻既有 ME 存储元件处新增售卖 3 款 **无 63 种类型上限** 的 ME 磁盘驱动器（DISK）：
+    - **1k ME 磁盘驱动器**（`ae2things:disk_drive_1k`，可存 1,000 件任意种类物品，**280 币**）
+    - **4k ME 磁盘驱动器**（`ae2things:disk_drive_4k`，可存 4,000 件任意种类物品，**460 币**）
+    - **16k ME 磁盘驱动器**（`ae2things:disk_drive_16k`，可存 16,000 件任意种类物品，**780 币**）
+  - 商店版本号升级至 `v9_ae2_disk_drives_1k_16k_20261227`（旧存档进图自动刷新，保留余额），全商行商品总数提升至 **1,335 件**。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**307 Mods**）；`[UnboundMarket]` 正常生成 `1,335` 件商品，KubeJS `7/6/14` 脚本 0 报错 0 警告，`[UnboundUnify]` 与 `RecipeManager.hadErrorsLoading() = false` 全绿。
+  - **实机兼容性实测通过**：将 `ME 箱子（ae2:chest）` 与 `水晶谐振发电机（ae2:crystal_resonance_generator）` 紧邻放置，成功将 `4k ME 磁盘驱动器` 放入 ME 箱子元件槽并亮绿灯直接上线使用，无需任何 ME 线缆或控制器。
+
+---
+
 ## [0.4.29] - 2026-12-27
 
 ### ⚡ 新增 4 款 AE2 顶级生态附属 + 商店补齐新手「ME 箱子 + 发电机」即插即用套组（全包 307 Mods）
