@@ -1,4 +1,4 @@
-// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v7 Jiangnan Grand Estate Blueprint)
+// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v8 AE2 ME Chest Starter)
 // Uses UnboundShopSyncHelper (pure Java) + ViScriptShop + LDLib2 + BuiltInRegistries
 var $UnboundShopIO = Java.loadClass('dev.modmind.unbound_integration.compat.UnboundShopSyncHelper')
 var $VsLDLib2 = Java.loadClass('com.lowdragmc.lowdraglib2.LDLib2')
@@ -15,7 +15,7 @@ var $VsViscriptShop = Java.loadClass('com.viscriptshop.ViscriptShop')
 var $VsArrayList = Java.loadClass('java.util.ArrayList')
 var $VsBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
-var UNBOUND_MARKET_VERSION = 'v7_jiangnan_grand_estate_blueprint_20261227'
+var UNBOUND_MARKET_VERSION = 'v8_ae2_me_chest_starter_20261227'
 var UNBOUND_MARKET_SEEDED = false
 var UNBOUND_MARKET_SAVED_SYNCED = false
 var UNBOUND_MARKET_BUILT_INFO = null
@@ -614,6 +614,7 @@ function seedUnboundMarket(server) {
       ['extendedae:ex_inscriber', 1, 460],
       ['extendedae:ex_charger', 1, 340],
       ['ae2:crystal_resonance_generator', 1, 220],
+      ['ae2:chest', 1, 240],
       ['ae2:energy_acceptor', 1, 210],
       ['ae2:drive', 1, 340],
       ['ae2:terminal', 1, 240],

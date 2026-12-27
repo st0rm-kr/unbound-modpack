@@ -21,6 +21,22 @@
       "aliases": []
     },
     {
+      "provider": "curseforge",
+      "projectId": "1084104",
+      "versionId": "8564177",
+      "versionName": "AdvancedAE-1.6.12-1.21.1",
+      "fileName": "AdvancedAE-1.6.12-1.21.1.jar",
+      "sha256": "a01d9718667ac13899013e91c5b0b7708b9b9db1da9b8e380772dde54bbe8f41",
+      "size": 4791255,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/8564/177/AdvancedAE-1.6.12-1.21.1.jar"
+      ],
+      "installedAt": "2026-12-27T11:25:00.000Z",
+      "publishedAt": "2026-08-02T20:22:34.003Z",
+      "aliases": []
+    },
+    {
       "provider": "modrinth",
       "projectId": "9NM0dXub",
       "versionId": "OWylG33I",
@@ -94,6 +110,22 @@
       ],
       "installedAt": "2026-12-27T10:55:00.000Z",
       "publishedAt": "2025-02-17T17:29:46.377Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "559313",
+      "versionId": "9483395",
+      "versionName": "2.1.2 for Neoforge 1.21.1",
+      "fileName": "aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar",
+      "sha256": "68f9c2fc354bdaab7ee889f5605852d7d7e54aa9a89db7e556a252fdcebd19b9",
+      "size": 42287,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/9483/395/aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar"
+      ],
+      "installedAt": "2026-12-27T11:25:00.000Z",
+      "publishedAt": "2026-11-06T23:31:46.46Z",
       "aliases": []
     },
     {
@@ -379,6 +411,22 @@
       ],
       "installedAt": "2026-12-16T16:58:50.246Z",
       "publishedAt": "2026-04-01T04:50:54.655Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "XmZgyZzj",
+      "versionId": "rqrW3P8C",
+      "versionName": "1.1.8",
+      "fileName": "appliedcreate-1.21.1-1.1.8.jar",
+      "sha256": "e05cb882fb141c6aae568fbfbb098877fc24a8dbeed0374ecf025c096432b26e",
+      "size": 442774,
+      "side": "both",
+      "sources": [
+        "https://cdn.modrinth.com/data/XmZgyZzj/versions/rqrW3P8C/appliedcreate-1.21.1-1.1.8.jar"
+      ],
+      "installedAt": "2026-12-27T11:25:00.000Z",
+      "publishedAt": "2026-10-24T08:23:22.757Z",
       "aliases": []
     },
     {
@@ -5195,6 +5243,22 @@
         }
       ],
       "publishedAt": "2025-12-28T21:00:18.426Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "941096",
+      "versionId": "5545923",
+      "versionName": "0.4.1 (NeoForge 1.21)",
+      "fileName": "polyeng-0.4.1.jar",
+      "sha256": "69e565dc00abc5881ccff6801c8a0817f479eaf871d578aefd992b9b6614a2f9",
+      "size": 20130,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/5545/923/polyeng-0.4.1.jar"
+      ],
+      "installedAt": "2026-12-27T11:25:00.000Z",
+      "publishedAt": "2024-07-19T14:16:28.617Z",
       "aliases": []
     },
     {

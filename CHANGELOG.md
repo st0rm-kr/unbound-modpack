@@ -4,6 +4,22 @@
 
 ---
 
+## [0.4.29] - 2026-12-27
+
+### ⚡ 新增 4 款 AE2 顶级生态附属 + 商店补齐新手「ME 箱子 + 发电机」即插即用套组（全包 307 Mods）
+- **新增 4 款 AE2 附属 Mod（已锁定至 [modmind.modpack.lock.json](modmind.modpack.lock.json) 与 [modmind.pack.json](modmind.pack.json)）**：
+  - **AdvancedAE `1.6.12`**（`AdvancedAE-1.6.12-1.21.1.jar`，CurseForge `1084104:8564177`，内置 `AE2AddonLib 1.0.3`）：新增 **量子电脑（Quantum Computer）**无限并行多核合成 CPU、支持按面精准发料的 **高级样板供应器**、自动保底库存的 **量子合成器（Quantum Crafter）**、反应室以及可插功能卡的 **量子护甲**（原生 246/246 全简体中文）。
+  - **Applied Create `1.1.8`**（`appliedcreate-1.21.1-1.1.8.jar`，Modrinth `XmZgyZzj:rqrW3P8C`）：深度打通 **AE2 × Create 6.0**，新增直接对接动力合成器阵列的 **安山/黄铜样板供应器**、**应力 P2P 通道**、**ME 变速箱**（旋转应力 ↔ ME 存储双向转换）、**动力能源接收器**、**ME 蓝图加农炮**、**空间装配器** 以及 `1k~256M` **应力存储元件**（原生 86/86 全简体中文，且自动激活与 `ExtendedAE` / `AdvancedAE` / `JEI` 的联动）。
+  - **Polymorphic Energistics `0.4.1`**（`polyeng-0.4.1.jar`，CurseForge `941096:5545923`）：为 AE2 合成终端与样板编码终端接入 `Polymorph` 多态配方切换，彻底解决 300+ Mod 大包在 ME 终端里的同料多配方冲突。
+  - **AEInfinityBooster `2.1.2`**（`aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar`，CurseForge `559313:9483395`）：新增 **无限增幅卡** 与 **跨维度卡**，支持在下界、末地、太空轨道巨构及环世界全维度无线访问主世界 ME 网络；同步补齐 26/26 条完整简体中文汉化（[overrides/kubejs/assets/aeinfinitybooster/lang/zh_cn.json](overrides/kubejs/assets/aeinfinitybooster/lang/zh_cn.json)）。
+- **商店补齐新手 AE2 极简大箱子方案**（[unbound_shop_seed.js](overrides/kubejs/server_scripts/unbound_shop_seed.js)、[unbound_market.shop](overrides/ldlib2/assets/viscript_shop/shop/unbound_market.shop)）：
+  - 在「③ 能源与网络」新增售卖 **ME 箱子（`ae2:chest`，240 币）**，紧邻既有 **水晶谐振发电机（`ae2:crystal_resonance_generator`，220 币）** 与 **4k ME 物品存储元件（`ae2:item_storage_cell_4k`）**，休闲新手买齐三件贴在一起即可秒变超大箱子，零网络布线门槛；全商行商品扩充至 **1,332 件**，并将商店版本升级至 `v8_ae2_me_chest_starter_20261227`（旧存档进入自动无损同步）。
+- **同类物品四层统一审计 & 8GB 实机验证**：
+  - 经全包比对，4 款新 Mod 均无任何重复作物/原料/基础金属，无需改动四层统一脚本。
+  - ModMind 构建通过（**307 个 Mod**）；8GB 实机启动零报错，KubeJS `7/6/14` 脚本 0 报错 0 警告，`[UnboundUnify]`（220 组 2,660 项标签绑定、1,714 条配方统一）与 `RecipeManager.hadErrorsLoading() = false` 全绿，`[UnboundMarket]` 正常生成 1,332 件商品，实机发放 `ME 箱子`、`水晶谐振发电机`、`量子电脑核心`、`高级扩展样板供应器`、`跨维度卡`、`黄铜样板供应器`、`ME 变速箱`、`256M 应力存储元件` 贴图渲染正常。
+
+---
+
 ## [0.4.28] - 2026-12-27
 
 ### 💾 新增 AE2 超大容量与无类型限制存储扩展：「MEGA Cells」+「AE2 Things」+「AE2 MEGA Things」（全包 303 Mods）
