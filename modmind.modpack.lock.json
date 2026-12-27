@@ -2512,6 +2512,22 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "5IIKsxiL",
+      "versionId": "KM1ZKFXI",
+      "versionName": "4.07-1.21.1",
+      "fileName": "ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+      "sha256": "3bbbda1f92d6a0e212bc96b4f2a77345b2e8b51e6689f779e527d868ee48eaf3",
+      "size": 223299,
+      "side": "client",
+      "sources": [
+        "https://cdn.modrinth.com/data/5IIKsxiL/versions/KM1ZKFXI/ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar"
+      ],
+      "installedAt": "2026-12-27T12:08:00.000Z",
+      "publishedAt": "2026-12-10T13:02:47.476Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "2JAUNCL4",
       "versionId": "ZTfOTZtM",
       "versionName": "1.21.1-2.6.0",

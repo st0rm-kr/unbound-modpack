@@ -4,6 +4,19 @@
 
 ---
 
+## [0.4.31] - 2026-12-27
+
+### 🔇 新增「超级消音器（Extreme Sound Muffler 4.07）」+ 完整简体中文汉化（全包 308 Mods）
+- **新增客户端 QoL Mod**：装入 `ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar`（Modrinth `5IIKsxiL:KM1ZKFXI`，已同步锁定至 [modmind.modpack.lock.json](modmind.modpack.lock.json) 与 [modmind.pack.json](modmind.pack.json)）。
+  - 打开背包（`E`）点击人物框右上角**红色斜杠小喇叭按钮**（或在按键设置中绑定快捷键）即可打开消音器面板。
+  - 支持在「最近 / 全部 / 模组 / 方块」列表中精准搜索并单独静音或调低任意音效音量（如搜索 `railgun` 一键关闭或调小戴森立方计划电磁弹射声音 `dysoncubeproject:railgun`），并支持按**区域锚点（Anchors）**仅在指定基地范围内消音。
+- **完整简体中文补全**：原版 JAR 未含 `zh_cn.json`（0/97），新增 [overrides/kubejs/assets/extremesoundmuffler/lang/zh_cn.json](overrides/kubejs/assets/extremesoundmuffler/lang/zh_cn.json) 完成 **97/97 条目 100% 汉化**。
+- **同类物品四层统一审计 & 8GB 实机验证**：
+  - 纯客户端 UI 模组，无新增物品/方块/配方，无需改动四层统一脚本。
+  - ModMind 构建通过（**308 Mods**）；8GB 实机启动零报错，KubeJS `7/6/14` 脚本 0 报错 0 警告，`[UnboundUnify]` 与 `RecipeManager.hadErrorsLoading() = false` 全绿，实机验证生存背包内消音器图标渲染与主界面弹窗交互正常。
+
+---
+
 ## [0.4.30] - 2026-12-27
 
 ### 💽 商行「③ 能源与网络」上架 1k~16k 无种类限制 ME 磁盘驱动器（新手极简大箱子直出）
