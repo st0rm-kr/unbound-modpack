@@ -4,6 +4,18 @@
 
 ---
 
+## [0.4.28] - 2026-12-27
+
+### 💾 新增 AE2 超大容量与无类型限制存储扩展：「MEGA Cells」+「AE2 Things」+「AE2 MEGA Things」（全包 303 Mods）
+- **新增 Mod（已锁定至 [modmind.modpack.lock.json](modmind.modpack.lock.json) 与 [modmind.pack.json](modmind.pack.json)）**：
+  - **MEGA Cells `4.11.0`**（`megacells-4.11.0.jar`，CurseForge `622112:7952621`）：在 AE2 原生 `1k~256k` 之上新增 **`1M / 4M / 16M / 64M / 256M`** 物品/流体/便携存储元件、同规格 **`1M~256M` 巨型合成存储器（MEGA CPU）**、单种物品近乎无限存储的 **MEGA 散装物品存储元件（Bulk Cell）**（搭配压缩卡与解压模块自动互通方块/锭/粒，实机自动收集 `431` 条压缩链）以及高通量 MEGA 接口/样板供应器与超级致密能源元件，并与整合包既有 `ExtendedAE` 晶体装配器/电路切片机原生联动。
+  - **AE2 Things `1.4.2-beta`**（`AE2-Things-1.4.2-beta.jar`，CurseForge `609977:5637783`）：`AE2 MEGA Things` 前置模组，引入无 63 种类型上限的 **`1k ~ 256k` ME DISK 驱动盘**；同步补齐其唯一缺失的创造标签汉化键（[overrides/kubejs/assets/ae2things/lang/zh_cn.json](overrides/kubejs/assets/ae2things/lang/zh_cn.json)）。
+  - **AE2 MEGA Things `2.0.4`**（`AE2MEGAThings-1.21.1-2.0.4.jar`，CurseForge `1150075:6203833`）：将无类型限制 DISK 驱动盘拓展至 **`1M ~ 256M` 物品与流体 DISK 驱动盘**（`1k~256M` 全档位覆盖，零种类上限）。
+- **同类物品四层统一审计**：经全包 300 模组比对，三款模组新增的均为专属存储元件/驱动盘、处理器与 MEGA 专属合金（`sky_steel` / `sky_bronze` / `sky_osmium`），**无任何重复作物/基础原料/金属**，无需改动四层统一脚本；三款模组中文翻译现已 **100% 完整覆盖**（MEGA Cells 134/134、AE2 MEGA Things 32/32、AE2 Things 12/12）。
+- **8GB 实机验证**：ModMind 构建通过（**303 个 Mod**）；8GB 实机启动零报错，KubeJS `7/6/14` 脚本 0 报错 0 警告，`[UnboundUnify]`（220 组 2,660 项标签绑定、1,714 条配方统一）全绿，`RecipeManager.hadErrorsLoading() = false`，实机发放 `256M MEGA 物品存储元件`、`MEGA 散装物品存储元件`、`256k/256M 物品与流体 DISK 驱动盘` 及 `256M 巨型合成存储器` 贴图渲染正常。
+
+---
+
 ## [0.4.27] - 2026-12-27
 
 ### 📖 新增「寂静装备目录（Silent Gear Catalog 1.2.4）」（全包迈入 300 Mod）

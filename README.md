@@ -11,11 +11,11 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.27-blueviolet?style=for-the-badge" alt="Version 0.4.27" />
+  <img src="https://img.shields.io/badge/Version-0.4.28-blueviolet?style=for-the-badge" alt="Version 0.4.28" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-300-ff69b4?style=for-the-badge" alt="300 Mods" />
+  <img src="https://img.shields.io/badge/Mods-303-ff69b4?style=for-the-badge" alt="303 Mods" />
   <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.27`**（**星海百味版 · 300 Mod 里程碑：新增「寂静装备目录」材料特性可视化检索引擎 + 全部 6 座太空巨构 Create 6.0 自动电梯 + 江南环水园林府邸 V7**）：全包 **300 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,331 件商行商品**，新增 **寂静装备目录（Silent Gear Catalog 1.2.4）**（完整中文化 + JEI 联动，一键按部位/属性/特性反查全包寂静装备材料），全部 **6 类太空巨构**（含双翼对称井道共 8 套井道架构）配备 **Create 6.0 科幻机械电梯**（`64 RPM` 无水动力自动组装停靠 `1F`、旧存档自动无损升级），并包含商店独家限定的 `63×64×55` **江南环水园林府邸 V7 蓝图**（自动下沉齐平地表 + 零掉落静默清空地下岩土/水/岩浆）、**20 种 ME 无限元件**、ParCool 指南与 Silent Gear 特性全汉化、CarryOn 全包防冲突黑名单与 Colorful Hearts 彩色单排血条！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.28`**（**星海百味版 · 303 Mods：新增 AE2「MEGA Cells + AE2 Things + AE2 MEGA Things」1M~256M 超大容量与无类型限制 DISK 存储体系 + 寂静装备目录 + 太空巨构 Create 6.0 自动电梯**）：全包 **303 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,331 件商行商品**，新增 **MEGA Cells 4.11.0 + AE2 Things + AE2 MEGA Things**（支持 `1M~256M` 超大容量物品/流体元件、无 63 种类型上限的 `1k~256M` DISK 驱动盘、`1M~256M` 巨型合成存储器与带自动压缩解压的散装存储元件，全中文 100% 汉化）、**寂静装备目录（Silent Gear Catalog 1.2.4）**，全部 **6 类太空巨构**（含双翼对称井道共 8 套井道架构）配备 **Create 6.0 科幻机械电梯**（`64 RPM` 无水动力自动组装停靠 `1F`、旧存档自动无损升级），并包含商店独家限定的 `63×64×55` **江南环水园林府邸 V7 蓝图**（自动下沉齐平地表 + 零掉落静默清空地下岩土/水/岩浆）、**20 种 ME 无限元件**、ParCool 指南与 Silent Gear 特性全汉化、CarryOn 全包防冲突黑名单与 Colorful Hearts 彩色单排血条！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
@@ -81,7 +81,7 @@
 4. **自研量子磁悬浮电梯** — 专为多层空间站与垂直基地打造：垂直对齐自动组网（±128 格），站立按空格/潜行丝滑升降，右键弹出极简数字楼层盘一键直达，附带平滑升降动画与专属光效 HUD。
 5. **双体系任务与百科引导（「无垠日志」22 章节 227 节点 + 「FTB 模组百科」9 章节 76 词条）** — **FTB 任务书**提供完全零前置、零门槛的大模组分类玩法指南（随时可查神化/寂静/汤姆存储/机械动力生物科技/永恒之门/TaCZ/太空巨构怎么玩，不发奖励）；**无垠日志**则收编全包主线成长树、全部任务奖励与全服巨构进度追踪，内置 JEI 配方直达与拼音首字母搜索。
 6. **极致画质管线（Voxy 超远视距 + 四大深空适配光影 + DLSS）** — 独家打通 **Iris 光影 + Voxy 超远 LOD 视距 + Unbound 深空宇宙天空 + NVIDIA DLSS / 帧生成** 协同渲染，在太空站也能开光影欣赏璀璨银河与戴森球，无残影无穿模。
-7. **完整科技 × 战斗 × 生活闭环** — 机械动力 6.0 全家桶（含生物科技、蒸汽铁轨、工厂物流、附魔工业）、AE2 + ExtendedAE + Powah + Flux Networks、神化 + 寂静装备 + 46 格超大饰品墙、TaCZ + 三大科幻/蒸汽/赛博枪包、永恒之门波次挑战、末世劫/莫兹/毁灭巨兽全套 Boss 与十余款美食乐事拓展。
+7. **完整科技 × 战斗 × 生活闭环** — 机械动力 6.0 全家桶（含生物科技、蒸汽铁轨、工厂物流、附魔工业）、AE2 + ExtendedAE + MEGA Cells + AE2 MEGA Things + Powah + Flux Networks、神化 + 寂静装备 + 46 格超大饰品墙、TaCZ + 三大科幻/蒸汽/赛博枪包、永恒之门波次挑战、末世劫/莫兹/毁灭巨兽全套 Boss 与十余款美食乐事拓展。
 
 ---
 
@@ -215,7 +215,7 @@
 
 ### ⚙️ 机械动力与工业科技
 - **机械动力生态**：`Create 6.0`、`Create: Steam 'n' Rails`（蒸汽与铁轨）、`Create: Biotech`（生物科技）、`Create: Enchantment Industry`（附魔工业）、`Create: Dragons Plus`、`Create: Connected`、`Create Factory Logistics`、`Create: Integrated Farming`、`Create Encased`、`Create: Interiors`、`Create Crafts & Additions`、`Create: Cyber Goggles`、`Create Big Cannons`、`Apokinetics`（神化动力学）
-- **数字物流与能源**：`Applied Energistics 2`、`ExtendedAE`、`AE2WTLib`（无线通用终端）、`Tom's Simple Storage`（汤姆的简易存储 · 休闲零门槛过渡仓储）、`Powah`、`Flux Networks`、`Functional Storage`、`Sophisticated Backpacks / Storage`、`Pipez`、`Cobblegen Galore`、`Hostile Neural Networks`、`SecurityCraft`
+- **数字物流与能源**：`Applied Energistics 2`、`ExtendedAE`、`MEGA Cells`（1M~256M 超大容量元件、散装元件与巨型合成 CPU）、`AE2 Things` + `AE2 MEGA Things`（1k~256M 无类型上限 DISK 驱动盘）、`AE2WTLib`（无线通用终端）、`Tom's Simple Storage`（汤姆的简易存储 · 休闲零门槛过渡仓储）、`Powah`、`Flux Networks`、`Functional Storage`、`Sophisticated Backpacks / Storage`、`Pipez`、`Cobblegen Galore`、`Hostile Neural Networks`、`SecurityCraft`
 
 ### ⚔️ 装备锻造、现代枪械与 Boss 悬赏
 - **装备与养成**：`Apotheosis`（神化）、`Apothic Enchanting / Spawners / Flux`（通量神化）、`Silent Gear`（寂静装备）、`Simply Swords` + `Simply Cataclysm`、`Protection Pixel`（机素防护动力甲）、`Relics` + `Artifacts` + `RAR-Compat` + `More Curios Slots`（46 格超大饰品墙）、`Modular Golems`、`Better Combat`、`ParCool!`

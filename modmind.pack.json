@@ -17,10 +17,22 @@
       "addedAt": "2026-12-17T14:20:04.259Z"
     },
     {
+      "fileName": "AE2-Things-1.4.2-beta.jar",
+      "sha256": "9725dd363cc874601737b417ddfe675e4a5ae4a6428bdeb67ac408f775eb4241",
+      "size": 66034,
+      "addedAt": "2026-12-27T10:55:00.000Z"
+    },
+    {
       "fileName": "ae2jeiintegration-1.2.1.jar",
       "sha256": "2989c5d762d3f14a58b4db6519daaff81e719dff3445a2b39328948ac23e548b",
       "size": 91710,
       "addedAt": "2026-12-25T16:23:05.606Z"
+    },
+    {
+      "fileName": "AE2MEGAThings-1.21.1-2.0.4.jar",
+      "sha256": "97537207b4c68a417a15b5a029f82e55510e0fcaa22be3c97b199bf2c7c5f7b9",
+      "size": 183840,
+      "addedAt": "2026-12-27T10:55:00.000Z"
     },
     {
       "fileName": "ae2wtlib-19.6.1.jar",
@@ -1113,6 +1125,12 @@
       "sha256": "1d38611a0830fef982dd1718e50a7b820329c1ab49e4dec1492a359758a2f622",
       "size": 514998,
       "addedAt": "2026-12-20T05:17:38.215Z"
+    },
+    {
+      "fileName": "megacells-4.11.0.jar",
+      "sha256": "a386bbf12afb11729b0dcf77f64221893d250f22e6185a4d728b9799b230bc55",
+      "size": 1137276,
+      "addedAt": "2026-12-27T10:55:00.000Z"
     },
     {
       "fileName": "MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar",
