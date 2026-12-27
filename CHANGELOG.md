@@ -4,6 +4,17 @@
 
 ---
 
+## [0.4.27] - 2026-12-27
+
+### 📖 新增「寂静装备目录（Silent Gear Catalog 1.2.4）」（全包迈入 300 Mod）
+- **新增 Mod**：装入 [silentgearcatalog-1.2.4.jar](mods/silentgearcatalog-1.2.4.jar)（CurseForge `1686839:10104604`，已同步锁定至 [modmind.modpack.lock.json](modmind.modpack.lock.json) 与 [modmind.pack.json](modmind.pack.json)）。
+  - 游戏内中文名为 **「寂静装备目录」**（`silentgearcatalog:catalog`），配方为 **1× 材料之书（`silentgear:material_book`）居中 + 四周 4× 金锭**，手持右键即可打开可视化检索界面。
+  - 原生内置完整简体中文（52/52 条目 100% 汉化）与 JEI 联动：支持按部位、等阶、基础值/倍率/综合值、特性数量对全整合包所有寂静装备材料排序筛选，点击任意特性可一键反查所有带该特性的材料，左/右键图标直达 JEI 配方与用途。
+- **同类物品四层统一审计**：经全量 JAR 核查，该 Mod 仅新增工具书 `silentgearcatalog:catalog`，**无任何重复原料/作物/金属**，无需改动四层统一脚本。
+- **8GB 实机验证**：ModMind 构建通过（**300 个 Mod**）；8GB 实机启动零报错，KubeJS 7 启动 / 6 客户端 / 14 服务端脚本 0 报错 0 警告，`[UnboundUnify]`（220 组 2,660 项标签绑定、1,714 条配方统一）全绿，`RecipeManager.hadErrorsLoading() = false`，实机发放与图标渲染正常。
+
+---
+
 ## [0.4.26] - 2026-12-27
 
 ### 🛗 全部 6 座太空巨构全面升级为「Create 6.0 全自动科幻机械电梯」（支持旧存档自动无损改造）

@@ -5661,6 +5661,22 @@
       "aliases": []
     },
     {
+      "provider": "curseforge",
+      "projectId": "1686839",
+      "versionId": "10104604",
+      "versionName": "silentgearcatalog-1.2.4.jar",
+      "fileName": "silentgearcatalog-1.2.4.jar",
+      "sha256": "8dfbd3438bd4f5ce9ba97a6ccef4e86a5cda6ca36ad24f2e6dcb6f0862e27138",
+      "size": 120685,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/10104/604/silentgearcatalog-1.2.4.jar"
+      ],
+      "installedAt": "2026-12-27T07:45:00.000Z",
+      "publishedAt": "2026-12-07T02:22:29.203Z",
+      "aliases": []
+    },
+    {
       "provider": "modrinth",
       "projectId": "iAWmQpER",
       "versionId": "JcufHZkm",

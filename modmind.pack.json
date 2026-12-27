@@ -1475,6 +1475,12 @@
       "addedAt": "2026-12-18T18:02:06.583Z"
     },
     {
+      "fileName": "silentgearcatalog-1.2.4.jar",
+      "sha256": "8dfbd3438bd4f5ce9ba97a6ccef4e86a5cda6ca36ad24f2e6dcb6f0862e27138",
+      "size": 120685,
+      "addedAt": "2026-12-27T07:45:00.000Z"
+    },
+    {
       "fileName": "simplycataclysm-1.0.2+1.21.1+neoforge.jar",
       "sha256": "eabcec8178fd05f24d1213d6649888fda6ba9df7b3b6cfebb5a719913b2a14a0",
       "size": 272904,
