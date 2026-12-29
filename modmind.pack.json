@@ -1157,6 +1157,12 @@
       "addedAt": "2026-12-27T10:55:00.000Z"
     },
     {
+      "fileName": "merequester-neoforge-1.21.1-1.5.1.jar",
+      "sha256": "6175b1b848a8f1a6d7ded62da224d183a5554eb4feedf366b1552eb969e3adc7",
+      "size": 187816,
+      "addedAt": "2026-12-29T16:02:00.000Z"
+    },
+    {
       "fileName": "MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar",
       "sha256": "30168fb9ca7b303504c1b61fbf84a16648cfed6896f76144c46e46ad0bf0564e",
       "size": 35218210,

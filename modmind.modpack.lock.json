@@ -4515,6 +4515,22 @@
       "aliases": []
     },
     {
+      "provider": "modrinth",
+      "projectId": "E6BFl96N",
+      "versionId": "aDF1ew8Y",
+      "versionName": "1.21.1-1.5.1+neoforge",
+      "fileName": "merequester-neoforge-1.21.1-1.5.1.jar",
+      "sha256": "6175b1b848a8f1a6d7ded62da224d183a5554eb4feedf366b1552eb969e3adc7",
+      "size": 187816,
+      "side": "both",
+      "sources": [
+        "https://cdn.modrinth.com/data/E6BFl96N/versions/aDF1ew8Y/merequester-neoforge-1.21.1-1.5.1.jar"
+      ],
+      "installedAt": "2026-12-29T16:02:00.000Z",
+      "publishedAt": "2026-11-20T11:00:57.766630Z",
+      "aliases": []
+    },
+    {
       "provider": "curseforge",
       "projectId": "1669444",
       "versionId": "9049617",
