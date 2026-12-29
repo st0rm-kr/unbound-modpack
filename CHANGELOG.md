@@ -4,6 +4,24 @@
 
 ---
 
+## [0.4.34] - 2026-12-30
+
+### ✨ 附魔台内置「免费一键刷新」按钮（兼容原版 / 神化 / 渡鸦）+ 打通亚麻纤维全途径加工
+- **附魔台免费一键刷新（内置于 `unbound_integration`）**：
+  - 在原版附魔台、神化附魔台（`ApothEnchantmentScreen`）与渡鸦附魔台（`RavenEnchantmentScreen`）顶部新增 **「↻ 刷新」** 按钮（精准排布于神化 `?` 信息页签左侧，零遮挡、零错位）。
+  - 点击即向服务端发送 `unbound_integration:enchant_reroll` 网络包（[EnchantRerollNetwork.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/enchant/EnchantRerollNetwork.java)、[EnchantRerollClient.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/client/EnchantRerollClient.java)），**0 经验、0 青金石消耗**直接重置附魔种子并同步刷新 3 栏附魔词条、符文与神化全部线索提示。
+- **打通寂静装备「亚麻纤维（`silentgear:flax_fiber`）」获取与加工路线**（[unbound_industry.js](overrides/kubejs/server_scripts/unbound_industry.js)）：
+  - 针对野外最常见的补充模组亚麻（`supplementaries:flax`）无法直接产出寂静装备亚麻纤维的痛点，新增 3 条加工配方与 1 组种子互转：
+    - **工作台**：`2× 补充模组亚麻 → 2× 亚麻纤维`（零冲突保留 `1× 亚麻 → 线` 与 `3×3 → 亚麻块`）
+    - **农夫乐事砧板刀切**：`1× 补充模组亚麻 + 任意厨刀 → 2× 亚麻纤维`
+    - **机械动力石磨**：`1× 补充模组亚麻 → 2× 亚麻纤维`（额外 50% 概率 +1）
+    - **双亚麻种子双向 1:1 互转**：`supplementaries:flax_seeds ⇄ silentgear:flax_seeds`（保留各自种植机制，随时切换）
+- **8GB 实机验证**：
+  - ModMind 编译与打包通过（**311 Mods**）；KubeJS `7/6/14` 脚本 0 报错 0 警告，新增 5 条亚麻配方全部加载成功（`0 failed recipes`），`[UnboundUnify]` 与 `RecipeManager.hadErrorsLoading() = false` 全绿。
+  - 实机搭建 15 书架神化附魔台，放入钻石镐与 64 青金石并截图前后对比：点击顶部 **「↻ 刷新」** 按钮后，附魔种子即时刷新（`0 → 1596477264`）、附魔档位从 `[10, …, 30]`（`效率 III`）即时变为 `[9, 23, 30]`（`耐久 III`），符文与神化线索完整同步且青金石与经验 0 消耗。
+
+---
+
 ## [0.4.33] - 2026-12-30
 
 ### 📦 新增 AE2 自动保底补货扩展「ME Requester 1.5.1」+ 完整简体中文汉化（全包 311 Mods）

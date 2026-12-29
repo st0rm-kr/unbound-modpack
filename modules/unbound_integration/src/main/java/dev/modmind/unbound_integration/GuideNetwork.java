@@ -1,5 +1,6 @@
 package dev.modmind.unbound_integration;
 
+import dev.modmind.unbound_integration.enchant.EnchantRerollNetwork;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
@@ -61,6 +62,7 @@ final class GuideNetwork {
                 GuideServer.get(p.server).action(p,r);
         });
         channel.playToClient(Part.TYPE,Part.CODEC,(part,c) -> ClientGuide.receive(c.player().getUUID(),part));
+        EnchantRerollNetwork.registerOn(channel);
     }
 
     static void send(ServerPlayer player, GuideModel.Snapshot view) {
