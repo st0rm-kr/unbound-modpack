@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.33-blueviolet?style=for-the-badge" alt="Version 0.4.33" />
+  <img src="https://img.shields.io/badge/Version-0.4.34-blueviolet?style=for-the-badge" alt="Version 0.4.34" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.33`**（**星海百味版 · 311 Mods：新增「ME Requester 自动保底补货」+ 开启 HNN 全金属/矿石方块数据模型 + 新增「时间之瓶」与「加速火把」**）：全包 **311 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，新增 **ME Requester 1.5.1**（ME 请求器 / 请求终端 / 无线请求终端，仓库缺货自动向 AE2 合成 CPU 下单补齐，全中文补全），正式启用 **Hostile Neural Networks 方块数据模型**并扩充至 **34 种矿石/金属模型（覆盖 75 种主世界/下界/末地/太空行星矿石）**，同步装入 **Time in a Bottle 6.5.4**（时间之瓶全汉化）与 **Torcherino 24.0.6**（加速火把），并完整搭载 **Extreme Sound Muffler**、**AE2 终极生态全家桶**、商行 **ME 箱子 + 无种类上限磁盘驱动器**、**寂静装备目录**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.34`**（**星海百味版 · 311 Mods：附魔台内置免费一键刷新 + 亚麻纤维加工打通 + ME Requester + HNN 全金属方块模型 + 时间之瓶/加速火把**）：全包 **311 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，内置 **原版/神化/渡鸦三附魔台通用免费「↻ 刷新」按钮** 与 **亚麻 → 亚麻纤维全途径加工/种子互转**，并完整搭载 **ME Requester 1.5.1**（仓库缺货自动保底补货）、**34 种 HNN 全金属/矿石方块数据模型**、**Time in a Bottle 6.5.4**、**Torcherino 24.0.6**、**Extreme Sound Muffler**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

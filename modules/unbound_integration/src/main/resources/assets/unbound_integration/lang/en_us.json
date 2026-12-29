@@ -31,5 +31,7 @@
   "mega.unbound_integration.recipe": "JEI recipes",
   "mega.unbound_integration.no_recipe": "Recipe lookup unavailable",
   "mega.unbound_integration.top": "Top five contributors",
-  "mega.unbound_integration.no_contributors": "No contributions recorded."
+  "mega.unbound_integration.no_contributors": "No contributions recorded.",
+  "unbound_integration.enchant.reroll": "↻ Reroll",
+  "unbound_integration.enchant.reroll.tooltip": "Freely reroll enchanting table offers (Vanilla / Apothic / Raven)"
 }

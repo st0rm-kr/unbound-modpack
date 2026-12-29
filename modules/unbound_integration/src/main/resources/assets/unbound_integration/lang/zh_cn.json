@@ -31,5 +31,7 @@
   "mega.unbound_integration.recipe": "JEI 配方",
   "mega.unbound_integration.no_recipe": "暂无可用的配方查询",
   "mega.unbound_integration.top": "贡献碑铭 · 前五名",
-  "mega.unbound_integration.no_contributors": "暂无贡献记录"
+  "mega.unbound_integration.no_contributors": "暂无贡献记录",
+  "unbound_integration.enchant.reroll": "↻ 刷新",
+  "unbound_integration.enchant.reroll.tooltip": "免费一键刷新附魔台词条（兼容原版 / 神化 / 渡鸦附魔台）"
 }

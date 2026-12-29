@@ -12,6 +12,7 @@
     "SolCarrotMaxHealthMixin",
     "BearnaiseMixerMixin", "IngredientTagSourceMixin", "RecipeUnifierMixin", "SliceAndDiceIngredientMixin",
     "MerchantOfferAccessor", "VillagerOffersMixin",
+    "EnchantmentMenuAccessor", "PlayerEnchantSeedAccessor",
     "PrefabAsyncBuildClearMixin"
   ],
   "client": ["JournalBox", "JournalChapterMixin", "JournalFrameMixin",
