@@ -1,0 +1,37 @@
+{
+  "itemGroup.merequester.tab": "ME 请求器",
+
+  "item.merequester.requester_terminal": "ME 请求终端",
+  "item.merequester.wireless_requester_terminal": "无线请求终端",
+  "block.merequester.requester": "ME 请求器",
+
+  "key.ae2.wireless_requester_terminal": "打开无线请求终端",
+
+  "gui.merequester.requester_terminal": "ME 请求终端",
+  "gui.merequester.no_requesters": "没有找到 ME 请求器",
+
+  "tooltip.merequester.requester_desc": "在需要时通过发起合成，自动保持物品与流体的库存。必须连接到 ME 网络，并可通过 ME 请求终端统一管理。破坏后会清空配置，可用内存卡复制设置。",
+
+  "tooltip.merequester.shift_for_more": "按住 %s 查看更多信息",
+  "tooltip.merequester.enter_to_submit": "按 %s 提交更改",
+
+  "tooltip.merequester.whole_number": "必须是整数！",
+  "tooltip.merequester.locked": "已锁定！请求正在进行中。",
+
+  "tooltip.merequester.toggle": "请求开关",
+  "tooltip.merequester.amount": "保底库存",
+  "tooltip.merequester.batch": "单次批量",
+  "tooltip.merequester.submit": "提交更改",
+  "tooltip.merequester.status": "请求状态",
+
+  "tooltip.merequester.idle": "空闲",
+  "tooltip.merequester.idle_desc": "当库存已达到目标数量，或网络中没有该物品/流体的合成样板时，请求器处于空闲状态。",
+  "tooltip.merequester.missing": "缺少材料",
+  "tooltip.merequester.missing_desc": "系统缺少合成所需的原料。原料补齐后将自动继续。",
+  "tooltip.merequester.cpu": "无可用 CPU",
+  "tooltip.merequester.cpu_desc": "系统找不到适合本次合成的合成 CPU。有空闲 CPU 后将自动继续。",
+  "tooltip.merequester.link": "合成中",
+  "tooltip.merequester.link_desc": "系统当前正在合成所请求的物品或流体。",
+  "tooltip.merequester.export": "导出中",
+  "tooltip.merequester.export_desc": "请求器正尝试将合成结果导回系统。若长时间停留在此状态，请检查网络是否有足够存储空间。"
+}

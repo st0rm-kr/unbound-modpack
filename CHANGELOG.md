@@ -4,6 +4,19 @@
 
 ---
 
+## [0.4.33] - 2026-12-30
+
+### 📦 新增 AE2 自动保底补货扩展「ME Requester 1.5.1」+ 完整简体中文汉化（全包 311 Mods）
+- **新增 Mod**：装入 **ME Requester `1.21.1-1.5.1`**（`merequester-neoforge-1.21.1-1.5.1.jar`，Modrinth `E6BFl96N:aDF1ew8Y`，已同步锁定至 [modmind.modpack.lock.json](modmind.modpack.lock.json) 与 [modmind.pack.json](modmind.pack.json)）。
+  - **ME 请求器（`merequester:requester`）**：接入 ME 网络后可配置 5 条库存保底规则（目标物品/流体 + 保底库存量 + 单次合成批量），当仓库存量低于阈值时自动向合成 CPU 下单发起合成，工作台与机器加工样板全支持。
+  - **ME 请求终端（`merequester:requester_terminal`） & 无线请求终端（`merequester:wireless_requester_terminal`）**：集中查看与编辑全网所有 ME 请求器，并与整合包既有 `ae2wtlib 19.6.1` 原生联动，可合入无线通用终端随身调控。
+- **完整简体中文补全**：补齐原版 `zh_cn.json` 缺失的 4 条词条（无线请求终端、快捷键、无可用 CPU 状态提示），写入 [overrides/kubejs/assets/merequester/lang/zh_cn.json](overrides/kubejs/assets/merequester/lang/zh_cn.json)（27/27 条目 100% 汉化）。
+- **同类物品统一审计 & 8GB 实机验证**：
+  - 仅注册 3 件 AE2 专属功能元件，无重复基础原料或配方冲突，无需改动四层统一表。
+  - ModMind 构建通过（**311 Mods**）；8GB 实机启动零报错，KubeJS `7/6/14` 脚本 0 报错 0 警告，`[UnboundUnify]`（220 组 2,660 项标签绑定、1,714 条配方统一）与 `RecipeManager.hadErrorsLoading() = false` 全绿，`[hostilenetworks]` 成功注册并同步全部 **71 个数据模型（含全部 34 个方块数据模型）**；实机发放并验证 `ME 请求器`、`ME 请求终端`、`无线请求终端`、`时间之瓶`、`加速火把`、`二重压缩加速火把`、`青金石矿/绯红铁矿/钛铁矿数据模型` 全部正常渲染与生效。
+
+---
+
 ## [0.4.32] - 2026-12-29
 
 ### ⛏️ 开启 HNN 方块数据模型 + 全包 34 种金属/矿石方块模型全覆盖 + 新增「时间之瓶」与「加速火把」（全包 310 Mods）
