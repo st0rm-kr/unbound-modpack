@@ -4,6 +4,24 @@
 
 ---
 
+## [0.4.32] - 2026-12-29
+
+### ⛏️ 开启 HNN 方块数据模型 + 全包 34 种金属/矿石方块模型全覆盖 + 新增「时间之瓶」与「加速火把」（全包 310 Mods）
+- **启用 Hostile Neural Networks（敌对神经网络）方块数据模型**：
+  - 新增 [overrides/config/hostilenetworks.cfg](overrides/config/hostilenetworks.cfg) 开启 `B:"Enable Block Data Models"=true`，原生解锁 **9 种原版矿石方块模型**（含**青金石矿 → 16× 青金石**、煤/铜/铁/金/红石/钻石/绿宝石/下界石英），彻底打通青金石等矿物的自动化量产路径。
+- **全包 34 种金属/矿石方块数据模型覆盖 75 种矿石方块**（[overrides/kubejs/data/hostilenetworks/data_models/blocks/](overrides/kubejs/data/hostilenetworks/data_models/blocks/)）：
+  - **8 个原版矿石变体补全**：保留原版掉落与耗电，追加 `Meadow` 高山矿石与 `Unbound` 潮汐/行星矿石变体，任意变体均可右键调谐与挖掘升级。
+  - **8 个主世界 / 下界 / 末地新增金属模型**：**远古残骸**（下界合金碎片）、**锌矿**（Create）、**绯红铁矿**（Silent Gear，含黑石变体）、**蔚蓝银矿**（Silent Gear）、**方铅矿**（Superb Warfare + Unbound 三变体合一，统一产出标准 `unbound:raw_galena`）、**银矿**（Superb Warfare）、**白钨矿**（Superb Warfare）、**晶质铀矿**（Powah 全 6 种贫/普通/富/深板岩变体）。
+  - **17 个 Unbound 太空行星金属模型**：钛铁矿、铱矿、太空朱砂矿（含朱砂壳）、铋矿、锇铱矿（含 r过程铂矿）、r过程铀矿、四方镍纹石矿、精金矿、致密铁矿、幽魂铁矿、铜绿矿、风骨矿、核铁矿、琥珀金矿、铁岩矿、孔雀矿、环金矿（星金），均配置对应行星基底岩石掉落。
+  - 补全全部 25 个新增模型的中英文图鉴词条（[zh_cn.json](overrides/kubejs/assets/hostilenetworks/lang/zh_cn.json)、[en_us.json](overrides/kubejs/assets/hostilenetworks/lang/en_us.json)）。
+- **新增 2 款主流 Tick 加速 Mod（已锁定至 [modmind.modpack.lock.json](modmind.modpack.lock.json) 与 [modmind.pack.json](modmind.pack.json)）**：
+  - **Time in a Bottle `6.5.4`**（`tiab-neoforge-6.5.4.jar`，Modrinth `LQdpBqdS:rG10hU1G`）：随身自动储存游玩时间，右键模拟室等任意方块即可消耗存量时间开启 `2× ~ 256×` 爆发加速；同步补全缺失的中文词条（[overrides/kubejs/assets/tiab/lang/zh_cn.json](overrides/kubejs/assets/tiab/lang/zh_cn.json)，4/4 完整汉化）。
+  - **Torcherino `24.0.6`**（`Torcherino-neoforge-1.21-24.0.6.jar`，Modrinth `nrYJaijm:e19toaIH`）：新增加速火把、压缩/二重压缩加速火把、加速南瓜灯与加速灯笼，插在机器旁即可自定义范围与倍率持续加速（原生 18/18 完整简体中文）。
+- **同类物品统一审计与静态校验**：
+  - 经全包比对，`Time in a Bottle` 与 `Torcherino` 均只注册独立功能道具/火把，配方仅消耗原版材料，无重复原料或配方冲突；34 个 HNN 方块数据模型静态校验 0 错误（75 个方块零重复认领，所有方块/物品 ID 均实存且全部产出标准统一物品）。
+
+---
+
 ## [0.4.31] - 2026-12-27
 
 ### 🔇 新增「超级消音器（Extreme Sound Muffler 4.07）」+ 完整简体中文汉化（全包 308 Mods）

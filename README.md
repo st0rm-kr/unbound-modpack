@@ -11,11 +11,11 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.31-blueviolet?style=for-the-badge" alt="Version 0.4.31" />
+  <img src="https://img.shields.io/badge/Version-0.4.32-blueviolet?style=for-the-badge" alt="Version 0.4.32" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-308-ff69b4?style=for-the-badge" alt="308 Mods" />
+  <img src="https://img.shields.io/badge/Mods-310-ff69b4?style=for-the-badge" alt="310 Mods" />
   <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.31`**（**星海百味版 · 308 Mods：新增「超级消音器 Extreme Sound Muffler」全汉化 + AE2 全家桶终极补强 + 商店新手 ME 箱子/无种类上限磁盘套组**）：全包 **308 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，新增 **Extreme Sound Muffler 4.07**（97/97 全简体中文汉化，背包一键精准静音/调节电磁弹射、机械动力、农场等任意单条音效，支持区域锚点消音），并完整搭载 **AdvancedAE + Applied Create + Polymorphic Energistics + AEInfinityBooster + MEGA Cells + AE2 Things + AE2 MEGA Things**、商行 **ME 箱子 + 水晶谐振发电机 + `1k/4k/16k` 无种类上限 ME 磁盘驱动器**、**寂静装备目录**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.32`**（**星海百味版 · 310 Mods：开启 HNN 全金属/矿石方块数据模型 + 新增「时间之瓶」与「加速火把」Tick 加速生态**）：全包 **310 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，正式启用 **Hostile Neural Networks 方块数据模型**并扩充至 **34 种矿石/金属模型（覆盖 75 种主世界/下界/末地/太空行星矿石，含青金石、远古残骸、绯红铁、蔚蓝银、锌、铅、银、钨、铀及全部 17 种 Unbound 星际金属）**，同步装入 **Time in a Bottle 6.5.4**（时间之瓶全汉化）与 **Torcherino 24.0.6**（加速火把），并完整搭载 **Extreme Sound Muffler**、**AE2 终极生态全家桶**、商行 **ME 箱子 + 无种类上限磁盘驱动器**、**寂静装备目录**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
