@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:ring_gold_ore",
+    "name_color":  "#FFD94A",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  1024,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:trojan_regolith"
+                  },
+    "trivia":  "hostilenetworks.trivia.ring_gold_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:star_gold",
+                                 "count":  6
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

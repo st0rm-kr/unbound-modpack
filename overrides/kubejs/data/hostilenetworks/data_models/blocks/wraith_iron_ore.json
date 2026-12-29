@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:wraith_iron_ore",
+    "name_color":  "#5CC2C9",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  768,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:ash_rock"
+                  },
+    "trivia":  "hostilenetworks.trivia.wraith_iron_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:raw_wraith_iron",
+                                 "count":  8
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

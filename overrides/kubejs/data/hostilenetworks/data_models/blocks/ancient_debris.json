@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "minecraft:ancient_debris",
+    "name_color":  "#6B4C3B",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  1024,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "minecraft:netherrack"
+                  },
+    "trivia":  "hostilenetworks.trivia.ancient_debris",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "minecraft:netherite_scrap",
+                                 "count":  4
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

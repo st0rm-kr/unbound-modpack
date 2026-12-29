@@ -1,0 +1,37 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "superbwarfare:galena_ore",
+    "variants":  [
+                     "superbwarfare:deepslate_galena_ore",
+                     "unbound:galena_ore"
+                 ],
+    "name_color":  "#6E768A",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  256,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "minecraft:cobblestone"
+                  },
+    "trivia":  "hostilenetworks.trivia.galena_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:raw_galena",
+                                 "count":  12
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

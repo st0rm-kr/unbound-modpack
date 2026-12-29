@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:iridium_ore",
+    "name_color":  "#C2D1E0",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  768,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:mercury_rock"
+                  },
+    "trivia":  "hostilenetworks.trivia.iridium_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:raw_iridium",
+                                 "count":  8
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}
