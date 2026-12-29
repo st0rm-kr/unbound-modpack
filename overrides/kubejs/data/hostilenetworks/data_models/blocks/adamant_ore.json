@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:adamant_ore",
+    "name_color":  "#D9923B",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  1024,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:forge_slag"
+                  },
+    "trivia":  "hostilenetworks.trivia.adamant_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:raw_adamant",
+                                 "count":  6
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

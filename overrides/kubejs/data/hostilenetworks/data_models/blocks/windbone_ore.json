@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:windbone_ore",
+    "name_color":  "#DDD5C1",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  512,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:spire_stone"
+                  },
+    "trivia":  "hostilenetworks.trivia.windbone_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:raw_windbone",
+                                 "count":  10
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

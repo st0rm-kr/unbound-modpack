@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:nucleite_ore",
+    "name_color":  "#9B6BFF",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  1024,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:typhon_deeprock"
+                  },
+    "trivia":  "hostilenetworks.trivia.nucleite_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:raw_nucleite",
+                                 "count":  6
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

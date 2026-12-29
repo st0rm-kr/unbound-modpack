@@ -1,0 +1,36 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:cinnabar_ore",
+    "variants":  [
+                     "unbound:cinnabar_crust"
+                 ],
+    "name_color":  "#E0483E",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  512,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:mercury_rock"
+                  },
+    "trivia":  "hostilenetworks.trivia.cinnabar_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:raw_cinnabar",
+                                 "count":  10
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:bismuth_ore",
+    "name_color":  "#B46CE6",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  512,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:venus_rock"
+                  },
+    "trivia":  "hostilenetworks.trivia.bismuth_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:bismuth_crystal",
+                                 "count":  10
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

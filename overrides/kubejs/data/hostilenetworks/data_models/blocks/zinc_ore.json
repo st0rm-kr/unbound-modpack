@@ -1,0 +1,36 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "create:zinc_ore",
+    "variants":  [
+                     "create:deepslate_zinc_ore"
+                 ],
+    "name_color":  "#9BB8A8",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  256,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "minecraft:cobblestone"
+                  },
+    "trivia":  "hostilenetworks.trivia.zinc_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "create:raw_zinc",
+                                 "count":  12
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

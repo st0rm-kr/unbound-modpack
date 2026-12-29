@@ -6477,6 +6477,22 @@
       "aliases": []
     },
     {
+      "provider": "modrinth",
+      "projectId": "LQdpBqdS",
+      "versionId": "rG10hU1G",
+      "versionName": "6.5.4",
+      "fileName": "tiab-neoforge-6.5.4.jar",
+      "sha256": "0beb4ff1d81facfe9039e8d657a75836d1e8c13c137c90b491cc07e763f26325",
+      "size": 77755,
+      "side": "both",
+      "sources": [
+        "https://cdn.modrinth.com/data/LQdpBqdS/versions/rG10hU1G/tiab-neoforge-6.5.4.jar"
+      ],
+      "installedAt": "2026-12-29T14:48:00.000Z",
+      "publishedAt": "2026-01-31T15:21:07.730695Z",
+      "aliases": []
+    },
+    {
       "provider": "curseforge",
       "projectId": "287342",
       "versionId": "9627555",
@@ -6601,6 +6617,22 @@
         }
       ],
       "publishedAt": "2026-12-18T07:07:33.423Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "nrYJaijm",
+      "versionId": "e19toaIH",
+      "versionName": "24.0.6",
+      "fileName": "Torcherino-neoforge-1.21-24.0.6.jar",
+      "sha256": "8fab8b288593fbee57e240da5e49157f6ac134bdf4e0f27c50bc1242df99436f",
+      "size": 136151,
+      "side": "both",
+      "sources": [
+        "https://cdn.modrinth.com/data/nrYJaijm/versions/e19toaIH/Torcherino-neoforge-1.21-24.0.6.jar"
+      ],
+      "installedAt": "2026-12-29T14:48:00.000Z",
+      "publishedAt": "2025-07-20T10:22:39.333206Z",
       "aliases": []
     },
     {

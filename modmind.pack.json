@@ -1679,6 +1679,12 @@
       "addedAt": "2026-12-22T17:23:08.754Z"
     },
     {
+      "fileName": "tiab-neoforge-6.5.4.jar",
+      "sha256": "0beb4ff1d81facfe9039e8d657a75836d1e8c13c137c90b491cc07e763f26325",
+      "size": 77755,
+      "addedAt": "2026-12-29T14:48:00.000Z"
+    },
+    {
       "fileName": "titanium-1.21-4.0.56.jar",
       "sha256": "1484deb188aa48ce52a321f1dbd08db6b8ae1e604a4bc3148cdf0db460f9bea7",
       "size": 613233,
@@ -1695,6 +1701,12 @@
       "sha256": "f27782b0646f6214d214b75b8eda4c9f00ff34959fddcf10e7de953a02e89056",
       "size": 22055,
       "addedAt": "2026-12-20T05:18:56.271Z"
+    },
+    {
+      "fileName": "Torcherino-neoforge-1.21-24.0.6.jar",
+      "sha256": "8fab8b288593fbee57e240da5e49157f6ac134bdf4e0f27c50bc1242df99436f",
+      "size": 136151,
+      "addedAt": "2026-12-29T14:48:00.000Z"
     },
     {
       "fileName": "trashslot-neoforge-1.21.1-21.1.11.jar",

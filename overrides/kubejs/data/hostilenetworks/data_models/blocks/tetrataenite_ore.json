@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:tetrataenite_ore",
+    "name_color":  "#7E94A8",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  768,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:nickel_iron"
+                  },
+    "trivia":  "hostilenetworks.trivia.tetrataenite_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:raw_tetrataenite",
+                                 "count":  8
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}

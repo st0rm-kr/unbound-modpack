@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "hostilenetworks:block_data_models_enabled"
+                                }
+                            ],
+    "type":  "hostilenetworks:block_data_model",
+    "block":  "unbound:electrum_ore",
+    "name_color":  "#E8D26B",
+    "display":  {
+                    "scale":  3
+                },
+    "sim_cost":  512,
+    "input":  {
+                  "item":  "hostilenetworks:prediction_matrix"
+              },
+    "base_drop":  {
+                      "id":  "unbound:tidestone"
+                  },
+    "trivia":  "hostilenetworks.trivia.electrum_ore",
+    "fabricator_drops":  [
+                             {
+                                 "id":  "unbound:raw_electrum",
+                                 "count":  10
+                             }
+                         ],
+    "upgrade_conditions":  [
+                               {
+                                   "condition":  "minecraft:reference",
+                                   "name":  "hostilenetworks:not_silk_touch"
+                               }
+                           ]
+}
