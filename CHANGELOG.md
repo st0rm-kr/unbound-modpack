@@ -4,6 +4,20 @@
 
 ---
 
+## [0.4.41] - 2026-12-31
+
+### 💧 打通 ExtendedAE「ME装罐机（ME Canner）」原生空玻璃瓶 ⇄ 水瓶双向自动灌装
+- **内置功能增强**（[ExtendedAeCanerBottleMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/ExtendedAeCanerBottleMixin.java)、[unbound_integration.mixins.json](modules/unbound_integration/src/main/resources/unbound_integration.mixins.json)、[build.gradle](modules/unbound_integration/build.gradle)）：
+  - 针对原版空玻璃瓶未注册为标准流体容器导致 ExtendedAE `ME装罐机` 无法灌水瓶的痛点，新增双向支持：
+    - **填充模式（FILL）**：`1× 空玻璃瓶 + 250 mB 水 → 1× 水瓶`（消耗 80 AE），与 `ME装罐机` 原生的 `ICraftingMachine` 自动回吐完全衔接——**直接把 ME 样板供应器贴在 ME装罐机上**，写一条处理样板即可直接从 **ME 无限水元件** 1 刻秒灌水瓶（连带原生的水桶/熔岩桶灌装，彻底零管道、零机械动力！）。
+    - **排空模式（EMPTY）**：`1× 水瓶 → 1× 空玻璃瓶 + 250 mB 水`（消耗 80 AE，且严格校验为纯净水瓶，不会误排空其他药水）。
+- **FTB 百科同步**：已在第 10 章酿造节点（[zh_cn.snbt](overrides/config/ftbquests/quests/lang/zh_cn.snbt) / [en_us.snbt](overrides/config/ftbquests/quests/lang/en_us.snbt)）补充 `ME装罐机` 自动灌水瓶/水桶/熔岩桶用法提示。
+- **8GB 实机端到端验证**：
+  - ModMind 编译与全部完整性任务通过（**316 Mods**）；KubeJS `7/6/14` 脚本 0 报错 0 警告、`[UnboundUnify]` 与 `RecipeManager.hadErrorsLoading() = false` 全绿。
+  - 实机放置 `extendedae:caner` + 顶面 `ae2:creative_energy_cell`，实测排空模式将 `1× 水瓶` 精准拆解为 `1× minecraft:glass_bottle + 250 mB minecraft:water`，切回填充模式立即触发 `[UnboundFix] ExtendedAE ME Canner glass bottle <-> water bottle (250 mB) support active.` 并将 `250 mB 水 + 空玻璃瓶` 瞬间灌回标准 `minecraft:potion[potion_contents={potion:"minecraft:water"}]`。
+
+---
+
 ## [0.4.40] - 2026-12-30
 
 ### 🧪 替换自动酿造模组：移除粗糙的「Advanced Brewing Stands」，换装精致成熟的「Easy Brewing 1.3.1」（全包 316 Mods）
