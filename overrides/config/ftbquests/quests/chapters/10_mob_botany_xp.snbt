@@ -120,5 +120,17 @@
 			x: 3d
 			y: 2d
 		}
+		{
+			icon: {
+				id: "advancedbrewing:netherite_brewing_stand"
+			}
+			id: "3100100000000000"
+			tasks: [{
+				id: "4100100100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: 4d
+		}
 	]
 }

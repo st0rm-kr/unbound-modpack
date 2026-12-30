@@ -4,6 +4,22 @@
 
 ---
 
+## [0.4.39] - 2026-12-30
+
+### 🧪 新增 AE2 直连自动酿造模组「Advanced Brewing Stands 2.0.0」+ 全量简体中文汉化 + FTB 指南（全包 316 Mods）
+- **新增 Mod**：装入 **Advanced Brewing Stands `2.0.0`**（`AdvancedBrewing-Stands-2.0.0-NeoForge-1.21.1.jar`，CurseForge `1689507:8849458`，零前置依赖，已同步锁定至 [modmind.modpack.lock.json](modmind.modpack.lock.json) 与 [modmind.pack.json](modmind.pack.json)，全包 **315 → 316 Mods**）。
+  - **5 级提速进阶酿造台**：铁 / 金 / 钻石 / 绿宝石 / 下界合金酿造台，逐级加快酿造速度，兼容全部原版与模组药水配方。
+  - **AE2 零折腾直连自动化**：ME 样板供应器直接贴在进阶酿造台上即可自动将瓶子与原料送入正确槽位（无需分顶面/侧面与中转箱），且**酿造期间自动锁定抽取**，另一面直贴 ME 输入总线即可无误抽回成品。
+  - **三大升级插件（每台 2 插件槽）**：`能源插件`（消耗 FE 电力替代烈焰粉）、`水箱插件`（内置 9,000 mB 水箱接水管自动灌装空玻璃瓶）、`容量插件`（每个 +3 瓶位，单次最多 1 份原料同时酿 **9 瓶**）。
+- **完整简体中文汉化 & FTB 百科更新**：
+  - 原版仅含英/法双语，新增 [overrides/kubejs/assets/advancedbrewing/lang/zh_cn.json](overrides/kubejs/assets/advancedbrewing/lang/zh_cn.json) 完整翻译全部 15 条方块/物品/插件/Tooltip/界面词条（**15/15 = 100%**）。
+  - 在 FTB 百科第 10 章新增「进阶酿造台（AE2 直连自动酿药）」玩法节点（[10_mob_botany_xp.snbt](overrides/config/ftbquests/quests/chapters/10_mob_botany_xp.snbt)，全书 **11 章 · 97 节点**，ModMind FTB 诊断 `0` 报错）。
+- **同类物品统一审计 & 8GB 实机验证**：
+  - 仅注册 8 件专属进阶酿造台与插件，**0 重复基础原料/作物/金属**。
+  - ModMind 锁文件核验通过（`309/309, errors: []`）且构建通过（**316 Mods**）；8GB 实机启动加载 `26,096` 条配方、KubeJS `7/6/14` 脚本 0 报错 0 警告、`[UnboundUnify]`（220 组 2,660 项标签绑定、1,719 条配方统一）、`[UnboundFix]` 线程安全补丁与 `RecipeManager.hadErrorsLoading() = false` 全绿；实机 `/give` 全部 5 级酿造台与 3 种插件并截图验收渲染正常。
+
+---
+
 ## [0.4.38] - 2026-12-30
 
 ### 🐛 恶性 Bug 热修复：彻底根治单人游玩「点方块无响应 + 保存退出永久卡死」服务端线程死循环
