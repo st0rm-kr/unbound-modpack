@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.35-blueviolet?style=for-the-badge" alt="Version 0.4.35" />
+  <img src="https://img.shields.io/badge/Version-0.4.36-blueviolet?style=for-the-badge" alt="Version 0.4.36" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.35`**（**星海百味版 · 315 Mods：Mob Grinding Utils + Botany Pots/Trees + Cognition + 附魔台一键刷新 + ME Requester**）：全包 **315 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，新增 **Mob Grinding Utils**（棉签取样制任意刷怪蛋/全套刷怪塔，146/146 全汉化）、**Botany Pots + Botany Trees**（漏斗花盆零卡顿量产甘蔗/纸/木材/作物）与 **Cognition 经验方尖碑**（`#c:experience` 全包经验流体互通），并内置 **原版/神化/渡鸦附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 全金属/矿石方块数据模型**、**Time in a Bottle / Torcherino**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.36`**（**星海百味版 · 315 Mods：FTB 自动化新章 + 近期模组全量 100% 汉化 + Mob Grinding Utils + Botany Pots/Trees + Cognition**）：全包 **315 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，FTB 百科扩展至 **10 章 85 节点**（新增第 10 章详解 **Mob Grinding Utils / Botany Pots & Trees / Cognition** 玩法），并补齐 **Mob Grinding Utils（146/146）、Extreme Sound Muffler（97/97）、Time in a Bottle（4/4）** 等近期功能模组 100% 简体中文汉化；同时内置 **原版/神化/渡鸦附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 全金属/矿石方块数据模型**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
