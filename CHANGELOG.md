@@ -4,6 +4,26 @@
 
 ---
 
+## [0.4.35] - 2026-12-30
+
+### 🌱 装入刷怪蛋/盆栽/经验自动化四件套「Mob Grinding Utils + Botany Pots + Botany Trees + Cognition」（全包 315 Mods）
+- **新增 4 个轻量高实用自动化 Mod**（已同步锁定至 [modmind.modpack.lock.json](modmind.modpack.lock.json) 与 [modmind.pack.json](modmind.pack.json)，所需前置 `Bookshelf 21.1.81`、`Prickle 21.1.11`、`GeckoLib 4.9.6` 整合包已原生具备，全包 **311 → 315 Mods**）：
+  - **Mob Grinding Utils `1.1.10+mc1.21.1`**（CurseForge `254241:6804869`）：
+    - **刷怪蛋自由制作链**：用 **生物棉签（`mob_grinding_utils:mob_swab`）** 右键任意目标生物取样 → 与桶装液态经验 + 种子合成 **转基因鸡饲料（`mob_grinding_utils:gm_chicken_feed`）** → 喂鸡后直接炸出该生物的**原版刷怪蛋**，搭配神化刷怪笼随心改写任意指定怪物刷怪笼。
+    - 附带 **生物粉碎机（`saw`，支持抢夺/斩首/锋利升级）**、**吸收漏斗（物品+液态经验同步吸入）**、**恐怖泥土（`dreadful_dirt` 敌对怪高速刷怪土）** 与 **惬意泥土（友好动物刷怪土）**。
+  - **Botany Pots `21.1.44`**（Modrinth `U6BUTZ7K:RjHfHgSn`）+ **Botany Trees `21.1.7`**（Modrinth `mvs7RoIW:aKBCDOy9`）：
+    - **漏斗花盆（`botanypots:terracotta_hopper_botany_pot` 等）** 放在箱子、功能性抽屉或 ME 接口上方即可单格全自动循环种植并导出作物与树苗：放甘蔗/亚麻/木头即可零操作、极低 TPS 稳定量产纸张、亚麻纤维、原木与各类农作物（支持搭配农夫乐事沃土等加速土壤）。
+  - **Cognition（Experience Obelisk）`2.4.13`**（CurseForge `579484:8406272`）：
+    - **经验方尖碑（`cognition:experience_obelisk`）**：海量无损存取经验、一键存取 1/10/全部等级、范围内自动吸附掉落经验球并自带经验修补与被动经验泉喷吐机制。
+    - 与 Mob Grinding Utils 流体经验及精妙核心液态经验原生共享 `#c:experience` 标签（同时收录 `cognition:cognitium_source`、`mob_grinding_utils:fluid_xp`、`sophisticatedcore:xp_still`），管道无缝互通。
+- **简体中文补全**：
+  - `Botany Pots`（238/238）与 `Cognition`（194/192）原生汉化完备；针对 `Mob Grinding Utils` 原生 `zh_cn.json` 仅覆盖 55/146 条的问题，新增 [overrides/kubejs/assets/mob_grinding_utils/lang/zh_cn.json](overrides/kubejs/assets/mob_grinding_utils/lang/zh_cn.json) 补齐全部 93 条缺失翻译（**146/146 100% 汉化**）。
+- **同类物品四层统一审计 & 8GB 实机验证**：
+  - 全量扫描 4 个新 Mod 注册物品：均为刷怪塔机器/升级件、花盆与经验方尖碑专属功能道具，**0 重复基础作物/金属/原料**，且新增的 Botany Pots/Trees 配方由 `[UnboundUnify]` 自动纳入输入/输出统一（1,714 → **1,719 条配方**，220 组 2,660 项标签绑定）。
+  - ModMind 构建通过（**315 Mods**）；8GB 实机测试会话加载 `26,088` 条配方零统一错误、KubeJS `7/6/14` 脚本 0 报错 0 警告、`RecipeManager.hadErrorsLoading() = false`、新 Mod 零报错；实机 `/give` 并发放 `生物棉签`、`转基因鸡饲料`、`生物粉碎机`、`吸收漏斗`、`恐怖泥土`、`漏斗花盆`、`经验方尖碑`、`经验泉` 全部渲染与功能正常。
+
+---
+
 ## [0.4.34] - 2026-12-30
 
 ### ✨ 附魔台内置「免费一键刷新」按钮（兼容原版 / 神化 / 渡鸦）+ 打通亚麻纤维全途径加工

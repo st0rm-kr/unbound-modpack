@@ -886,6 +886,62 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "U6BUTZ7K",
+      "versionId": "RjHfHgSn",
+      "versionName": "21.1.44",
+      "fileName": "botanypots-neoforge-1.21.1-21.1.44.jar",
+      "sha256": "45b23ac195511f724f62ab5f0c2d7a1c2c2403ff324a7403a1142e28a7d65edd",
+      "size": 1068816,
+      "side": "both",
+      "sources": [
+        "https://cdn.modrinth.com/data/U6BUTZ7K/versions/RjHfHgSn/botanypots-neoforge-1.21.1-21.1.44.jar"
+      ],
+      "installedAt": "2026-12-30T04:38:00.000Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "uy4Cnpcm",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "aaRl8GiW",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-06-13T19:59:14.459Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "mvs7RoIW",
+      "versionId": "aKBCDOy9",
+      "versionName": "21.1.7",
+      "fileName": "botanytrees-neoforge-1.21.1-21.1.7.jar",
+      "sha256": "72060638703da61e868d5d52674c580a58ed68cfc80a99697d360f8ed0092678",
+      "size": 341853,
+      "side": "both",
+      "sources": [
+        "https://cdn.modrinth.com/data/mvs7RoIW/versions/aKBCDOy9/botanytrees-neoforge-1.21.1-21.1.7.jar"
+      ],
+      "installedAt": "2026-12-30T04:38:00.000Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "uy4Cnpcm",
+          "kind": "required"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "aaRl8GiW",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-06-02T21:53:15.037Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "YgrSDjlb",
       "versionId": "S8WJQLG4",
       "versionName": "3.1.2",
@@ -1134,6 +1190,34 @@
       ],
       "installedAt": "2026-12-13T14:49:27.919Z",
       "publishedAt": "2025-11-27T19:07:15.577Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "579484",
+      "versionId": "8406272",
+      "versionName": "Cognition-v2.4.13-1.21.1.jar",
+      "fileName": "Cognition-v2.4.13-1.21.1.jar",
+      "sha256": "aac0e35ca5ac111b547bfbb8e9249d6261db1d3145fb32ade764c7696ae46191",
+      "size": 658793,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/8406/272/Cognition-v2.4.13-1.21.1.jar"
+      ],
+      "installedAt": "2026-12-30T04:38:00.000Z",
+      "dependencies": [
+        {
+          "provider": "curseforge",
+          "projectId": "388172",
+          "kind": "required"
+        },
+        {
+          "provider": "curseforge",
+          "projectId": "309927",
+          "kind": "optional"
+        }
+      ],
+      "publishedAt": "2026-07-10T13:51:28.093Z",
       "aliases": []
     },
     {
@@ -4604,6 +4688,22 @@
         }
       ],
       "publishedAt": "2026-04-29T18:11:06.051Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "254241",
+      "versionId": "6804869",
+      "versionName": "mob_grinding_utils-1.1.10+mc1.21.1.jar",
+      "fileName": "mob_grinding_utils-1.1.10+mc1.21.1.jar",
+      "sha256": "9781e7a5cffc53a9b2879160aef0d39a7e416d7f4b5805240ca03eaff5f4ed06",
+      "size": 1370085,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/6804/869/mob_grinding_utils-1.1.10%2Bmc1.21.1.jar"
+      ],
+      "installedAt": "2026-12-30T04:38:00.000Z",
+      "publishedAt": "2025-07-23T22:45:05.413Z",
       "aliases": []
     },
     {
