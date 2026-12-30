@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.37-blueviolet?style=for-the-badge" alt="Version 0.4.37" />
+  <img src="https://img.shields.io/badge/Version-0.4.38-blueviolet?style=for-the-badge" alt="Version 0.4.38" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.37`**（**星海百味版 · 315 Mods：FTB 百科 11 章 96 节点 + Unbound 全套机器分区指南 + 近期模组 100% 汉化**）：全包 **315 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，FTB 百科扩展至 **11 章 96 节点**（新增 **Unbound 机械与工业设备全览** 独立章，分 10 大功能区详解水培喷灌、斥力护盾、经验方尖碑/无惩罚自动附魔、激光采矿、四大核堆、量子货运与行星改造；以及第 10 章详解 **Mob Grinding Utils / Botany Pots & Trees / Cognition**），近期功能模组全量 **100% 简体中文汉化**；同时内置 **附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 方块数据模型**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.38`**（**星海百味版 · 315 Mods：根治 Dungeon's Delight 服务端死循环卡死热修 + FTB 百科 11 章 96 节点**）：全包 **315 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，内置 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁**（根治单人游玩长时间运行后点方块无响应/保存退出永久卡死的恶性 `WeakHashMap` 死循环 Bug）；FTB 百科扩展至 **11 章 96 节点**（含 **Unbound 机械与工业设备全览** 独立章及 **Mob Grinding Utils / Botany Pots & Trees / Cognition** 专题章），近期功能模组全量 **100% 简体中文汉化**；同时内置 **附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 方块数据模型**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

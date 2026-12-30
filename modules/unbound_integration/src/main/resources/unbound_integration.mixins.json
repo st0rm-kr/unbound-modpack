@@ -13,7 +13,8 @@
     "BearnaiseMixerMixin", "IngredientTagSourceMixin", "RecipeUnifierMixin", "SliceAndDiceIngredientMixin",
     "MerchantOfferAccessor", "VillagerOffersMixin",
     "EnchantmentMenuAccessor", "PlayerEnchantSeedAccessor",
-    "PrefabAsyncBuildClearMixin"
+    "PrefabAsyncBuildClearMixin",
+    "DungeonsDelightRottenHeartSyncMixin"
   ],
   "client": ["JournalBox", "JournalChapterMixin", "JournalFrameMixin",
     "JournalSearchMixin", "JournalResultMixin", "JournalScreenMixin", "JournalMemoryMixin",

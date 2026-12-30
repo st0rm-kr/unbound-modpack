@@ -4,6 +4,20 @@
 
 ---
 
+## [0.4.38] - 2026-12-30
+
+### 🐛 恶性 Bug 热修复：彻底根治单人游玩「点方块无响应 + 保存退出永久卡死」服务端线程死循环
+- **根因定位（实机 `jstack` 堆栈实锤）**：
+  - `Dungeon's Delight 1.5.2` 的 `RottenHeartManager` 使用了一个**非线程安全的全局静态 `WeakHashMap`**，而该类会在每次创建任意 `LivingEntity`（构造函数调用 `setHealth()`）时被触发。
+  - 在单人集成服下，`Server thread`（刷怪/实体生成）与 `Render thread`（客户端实体同步）并发读写同一个 `WeakHashMap` 时，会触发经典 Java `WeakHashMap` 并发扩容链表成环，导致 **`Server thread` 永久陷入 `WeakHashMap.get` 100% CPU 死循环**——表现为玩家仍可自由走动，但所有方块交互/打开容器毫无响应，点击保存退出时 Xaero 地图清理线程与主线程等待服务端而永久卡死。
+- **根治修复**（[DungeonsDelightRottenHeartSyncMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/DungeonsDelightRottenHeartSyncMixin.java)、[unbound_integration.mixins.json](modules/unbound_integration/src/main/resources/unbound_integration.mixins.json)、[build.gradle](modules/unbound_integration/build.gradle)）：
+  - 在 `unbound_integration` 中新增 MixinExtras `@WrapMethod` 线程安全锁，对 `RottenHeartManager.get` 与 `RottenHeartManager.save` 全程加锁串行化（无嵌套锁、零死锁风险、保留原 WeakHashMap GC 回收机制），从根源彻底杜绝并发扩容成环。
+- **8GB 实机验证**：
+  - ModMind 编译及全部完整性任务（`:prefabPatchIntegrity`、`:journalRegression`、`:megaJournalWithApi`）通过（**315 Mods**）。
+  - 8GB 实机日志明确输出 `[UnboundFix] Thread-safe guard active for Dungeon's Delight RottenHeartManager.get/save`，KubeJS `7/6/14` 脚本 0 报错 0 警告，`[UnboundUnify]` 与 `RecipeManager.hadErrorsLoading() = false` 全绿；实机高频召唤多种生物（发光鱿鱼/僵尸/骷髅）并干净停止会话，全部瞬间响应零异常。
+
+---
+
 ## [0.4.37] - 2026-12-30
 
 ### 📖 新增 FTB 百科独立章节「Unbound 机械与工业设备全览」（全书 11 章 · 96 节点）
