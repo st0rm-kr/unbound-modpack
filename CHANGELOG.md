@@ -4,6 +4,23 @@
 
 ---
 
+## [0.4.36] - 2026-12-30
+
+### 📖 新增 FTB 百科第 10 章「刷怪塔、盆栽与经验自动化」+ 近期功能模组全量 100% 汉化
+- **FTB 模组百科新增第 10 章**（归属「◈ 工业与星海」分组，全书扩展至 **10 章 · 85 个零前置百科节点**，[10_mob_botany_xp.snbt](overrides/config/ftbquests/quests/chapters/10_mob_botany_xp.snbt)、[zh_cn.snbt](overrides/config/ftbquests/quests/lang/zh_cn.snbt)、[en_us.snbt](overrides/config/ftbquests/quests/lang/en_us.snbt)）：
+  - **刷怪、盆栽与经验自动化总览**：梳理四件套分工及与神化刷怪笼、AE2/抽屉、时间之瓶/加速火把的联动路线。
+  - **Mob Grinding Utils（3 节点）**：手把手教学「怪物棉签取样 → GM鸡饲料喂鸡出刷怪蛋 → 改写神化刷怪笼」四步闭环；详解诅咒之土/欣喜之土、遮光防爆玻璃、末影抑制器、怪物捣碎器（满级抢夺/斩首/锋利）与吸收漏斗（物品+液体XP双路输出）；说明奇异水槽/巨型储罐、经验固化机与生物刷怪器用法。
+  - **Botany Pots & Botany Trees（2 节点）**：详解漏式植物盆栽坐箱子/抽屉/ME 接口实现甘蔗（纸张）、亚麻与各类作物零卡顿量产，搭配沃土/闲手诅咒/加速手段；介绍盆栽全自动林场布局。
+  - **Cognition 经验方尖碑（3 节点）**：详解经验方尖碑无损存取、记忆石板远程提取、开悟/幸运护符与全包 `#c:experience` 经验流体管道互通；教学噬菌体+琼脂书架被动经验农场与调试权杖绑定经验泉秒修经验修补装备；梳理分子重组仪、精密祛魔台（精准剥离诅咒/附魔）及海神/地狱/混沌药剂等实用道具。
+- **全量简体中文汉化补齐（7 个近期新增模组全部达成 100% 汉化）**：
+  - 复核确认 `Botany Pots`（238/238）、`Cognition`（192/192）、`Torcherino`（18/18）、`Mob Grinding Utils`（146/146，含前版补齐的 93 条）与 `ME Requester`（27/27）全部无英文遗漏。
+  - 补齐 **Time in a Bottle（时间之瓶）** 残留英文词条（[overrides/kubejs/assets/tiab/lang/zh_cn.json](overrides/kubejs/assets/tiab/lang/zh_cn.json)，4/4 = 100%）。
+  - 完整汉化 **Extreme Sound Muffler（超级消音器）** 全部 97 条界面、按键、锚点与配置文本（[overrides/kubejs/assets/extremesoundmuffler/lang/zh_cn.json](overrides/kubejs/assets/extremesoundmuffler/lang/zh_cn.json)，97/97 = 100%）。
+- **校验结果**：
+  - ModMind FTB Quests 诊断零报错（`chapterCount: 10, questCount: 85, diagnosticCount: 0`）；ModMind 项目构建通过（**315 Mods**）。
+
+---
+
 ## [0.4.35] - 2026-12-30
 
 ### 🌱 装入刷怪蛋/盆栽/经验自动化四件套「Mob Grinding Utils + Botany Pots + Botany Trees + Cognition」（全包 315 Mods）
