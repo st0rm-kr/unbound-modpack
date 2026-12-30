@@ -227,6 +227,18 @@
       "addedAt": "2026-12-17T14:15:27.506Z"
     },
     {
+      "fileName": "botanypots-neoforge-1.21.1-21.1.44.jar",
+      "sha256": "45b23ac195511f724f62ab5f0c2d7a1c2c2403ff324a7403a1142e28a7d65edd",
+      "size": 1068816,
+      "addedAt": "2026-12-30T04:37:04.954Z"
+    },
+    {
+      "fileName": "botanytrees-neoforge-1.21.1-21.1.7.jar",
+      "sha256": "72060638703da61e868d5d52674c580a58ed68cfc80a99697d360f8ed0092678",
+      "size": 341853,
+      "addedAt": "2026-12-30T04:37:04.953Z"
+    },
+    {
       "fileName": "bountifulfares-neoforge-1.21.1-3.1.2.jar",
       "sha256": "21a4b12198f88d315effdb955777c3cc404afc05a11d6995ecfd20e622a6d5b4",
       "size": 8320345,
@@ -309,6 +321,12 @@
       "sha256": "3f1ecc4a10f5ca398de2a254a491ae14638818650c40d3211a3eeb2caea095b6",
       "size": 87631,
       "addedAt": "2026-12-13T14:49:27.936Z"
+    },
+    {
+      "fileName": "Cognition-v2.4.13-1.21.1.jar",
+      "sha256": "aac0e35ca5ac111b547bfbb8e9249d6261db1d3145fb32ade764c7696ae46191",
+      "size": 658793,
+      "addedAt": "2026-12-30T04:37:04.955Z"
     },
     {
       "fileName": "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
@@ -1185,6 +1203,12 @@
       "sha256": "616881ef219807f24962a461afa1fe10eab7989099779b4650bbceca48213344",
       "size": 390203,
       "addedAt": "2026-12-22T17:23:08.736Z"
+    },
+    {
+      "fileName": "mob_grinding_utils-1.1.10+mc1.21.1.jar",
+      "sha256": "9781e7a5cffc53a9b2879160aef0d39a7e416d7f4b5805240ca03eaff5f4ed06",
+      "size": 1370085,
+      "addedAt": "2026-12-30T04:37:04.965Z"
     },
     {
       "fileName": "modernfix-neoforge-5.28.0+mc1.21.1.jar",

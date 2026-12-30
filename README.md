@@ -11,11 +11,11 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.34-blueviolet?style=for-the-badge" alt="Version 0.4.34" />
+  <img src="https://img.shields.io/badge/Version-0.4.35-blueviolet?style=for-the-badge" alt="Version 0.4.35" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-311-ff69b4?style=for-the-badge" alt="311 Mods" />
+  <img src="https://img.shields.io/badge/Mods-315-ff69b4?style=for-the-badge" alt="315 Mods" />
   <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.34`**（**星海百味版 · 311 Mods：附魔台内置免费一键刷新 + 亚麻纤维加工打通 + ME Requester + HNN 全金属方块模型 + 时间之瓶/加速火把**）：全包 **311 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，内置 **原版/神化/渡鸦三附魔台通用免费「↻ 刷新」按钮** 与 **亚麻 → 亚麻纤维全途径加工/种子互转**，并完整搭载 **ME Requester 1.5.1**（仓库缺货自动保底补货）、**34 种 HNN 全金属/矿石方块数据模型**、**Time in a Bottle 6.5.4**、**Torcherino 24.0.6**、**Extreme Sound Muffler**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.35`**（**星海百味版 · 315 Mods：Mob Grinding Utils + Botany Pots/Trees + Cognition + 附魔台一键刷新 + ME Requester**）：全包 **315 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，新增 **Mob Grinding Utils**（棉签取样制任意刷怪蛋/全套刷怪塔，146/146 全汉化）、**Botany Pots + Botany Trees**（漏斗花盆零卡顿量产甘蔗/纸/木材/作物）与 **Cognition 经验方尖碑**（`#c:experience` 全包经验流体互通），并内置 **原版/神化/渡鸦附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 全金属/矿石方块数据模型**、**Time in a Bottle / Torcherino**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 自动科幻电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
