@@ -7291,6 +7291,23 @@
       ],
       "publishedAt": "2025-03-06T20:03:51.120Z",
       "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "1689507",
+      "versionId": "8849458",
+      "versionName": "AdvancedBrewing-Stands-2.0.0-NeoForge-1.21.1.jar",
+      "fileName": "AdvancedBrewing-Stands-2.0.0-NeoForge-1.21.1.jar",
+      "sha256": "b5ae7cfa47d3dd0c10b644ca932d1cb3a9a5f54e45d1419d3de4bd43fe0c6657",
+      "size": 56889,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/8849/458/AdvancedBrewing-Stands-2.0.0-NeoForge-1.21.1.jar"
+      ],
+      "installedAt": "2026-12-30T15:14:00.000Z",
+      "dependencies": [],
+      "publishedAt": "2026-09-10T09:21:44.427Z",
+      "aliases": []
     }
   ]
 }

@@ -11,11 +11,11 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.38-blueviolet?style=for-the-badge" alt="Version 0.4.38" />
+  <img src="https://img.shields.io/badge/Version-0.4.39-blueviolet?style=for-the-badge" alt="Version 0.4.39" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-315-ff69b4?style=for-the-badge" alt="315 Mods" />
+  <img src="https://img.shields.io/badge/Mods-316-ff69b4?style=for-the-badge" alt="316 Mods" />
   <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.38`**（**星海百味版 · 315 Mods：根治 Dungeon's Delight 服务端死循环卡死热修 + FTB 百科 11 章 96 节点**）：全包 **315 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，内置 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁**（根治单人游玩长时间运行后点方块无响应/保存退出永久卡死的恶性 `WeakHashMap` 死循环 Bug）；FTB 百科扩展至 **11 章 96 节点**（含 **Unbound 机械与工业设备全览** 独立章及 **Mob Grinding Utils / Botany Pots & Trees / Cognition** 专题章），近期功能模组全量 **100% 简体中文汉化**；同时内置 **附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 方块数据模型**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.39`**（**星海百味版 · 316 Mods：进阶酿造台 AE2 直连自动酿药 + 服务端死循环热修 + FTB 百科 11 章 97 节点**）：全包 **316 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，新增 **Advanced Brewing Stands 2.0.0**（5 级提速、能源/水箱/容量插件、AE2 样板供应器直连不误抽，100% 汉化），内置 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁** 根治单人服务端死循环卡死；FTB 百科扩展至 **11 章 97 节点**（含 **Unbound 机械与工业设备全览** 独立章及 **Mob Grinding Utils / Botany Pots & Trees / Cognition / 进阶酿造台** 专题章），近期功能模组全量 **100% 简体中文汉化**；同时内置 **附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 方块数据模型**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

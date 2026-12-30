@@ -1,0 +1,17 @@
+{
+  "itemGroup.advancedbrewing": "进阶酿造台",
+  "container.advancedbrewing.brewing_stand": "进阶酿造台",
+  "block.advancedbrewing.iron_brewing_stand": "铁酿造台",
+  "block.advancedbrewing.gold_brewing_stand": "金酿造台",
+  "block.advancedbrewing.diamond_brewing_stand": "钻石酿造台",
+  "block.advancedbrewing.emerald_brewing_stand": "绿宝石酿造台",
+  "block.advancedbrewing.netherite_brewing_stand": "下界合金酿造台",
+  "item.advancedbrewing.capacity_augment": "容量插件",
+  "item.advancedbrewing.energy_augment": "能源插件",
+  "item.advancedbrewing.water_augment": "水箱插件",
+  "tooltip.advancedbrewing.brew_time": "酿造耗时：%s 秒",
+  "tooltip.advancedbrewing.speed": "酿造速度：原版酿造台的 ×%s",
+  "tooltip.advancedbrewing.automation": "原生兼容 AE2 / RS2 自动化样板",
+  "gui.advancedbrewing.energy": "能量：%s FE",
+  "gui.advancedbrewing.water": "水量：%s mB"
+}
