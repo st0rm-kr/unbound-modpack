@@ -4,6 +4,23 @@
 
 ---
 
+## [0.4.40] - 2026-12-30
+
+### 🧪 替换自动酿造模组：移除粗糙的「Advanced Brewing Stands」，换装精致成熟的「Easy Brewing 1.3.1」（全包 316 Mods）
+- **移除 Mod**：彻底卸载 `Advanced Brewing Stands 2.0.0`（GUI 简陋且上游漏注册 NeoForge `Capabilities.ItemHandler.BLOCK` 导致 AE2 样板供应器无法推入原料），并清理对应本地化覆盖文件与锁文件记录。
+- **换装 Mod**：装入 **Easy Brewing（简易酿造）`1.3.1+1.21.1-neoforge`**（Modrinth `DusK80tO:cWb5uNbt`，零必需前置依赖，已同步锁定至 [modmind.modpack.lock.json](modmind.modpack.lock.json) 与 [modmind.pack.json](modmind.pack.json)，全包维持 **316 Mods**）：
+  - **高级酿造台（`easybrewing:item_brewing_station`）**：精美原版风格贴图与 3D 模型渲染，将**燃料、瓶子、原料、成品输出**四类槽位彻底分离（成品进入独立 `OutputItemStackHandler`，**永不提前误抽半成品**）。
+  - **面板 6 面可视化配置 & 原生能力注册**：右侧提供顶/底/前/后/左/右 6 个按钮点击设置每面槽位，原生正确注册 `Capabilities.ItemHandler.BLOCK` 并内置 **机械动力动力臂** 兼容，完美适配 AE2（瓶子面常驻水瓶/粗制药水 + 原料面直怼 ME 样板供应器 + 输出面直怼 ME 输入总线）。
+  - **速度 / 产量升级 & 药水堆叠**：支持 `速度升级 I~III`、`产量升级 I~II` 以及原生可配置**药水堆叠**。
+- **100% 简体中文补全 & FTB 百科同步**：
+  - 原版已内置简体中文，新增 [overrides/kubejs/assets/easybrewing/lang/zh_cn.json](overrides/kubejs/assets/easybrewing/lang/zh_cn.json) 补齐缺失的 6 条方位按钮翻译（顶/底/正/背/左/右侧，**24/24 = 100%**）。
+  - 同步更新 FTB 百科第 10 章节点为「简易酿造（Easy Brewing）：高级酿造台与自动酿药」（[10_mob_botany_xp.snbt](overrides/config/ftbquests/quests/chapters/10_mob_botany_xp.snbt)，全书 **11 章 · 97 节点**，ModMind FTB 诊断 `0` 报错）。
+- **同类物品统一审计 & 8GB 实机验证**：
+  - 仅注册 7 件专属酿造台与升级件，**0 重复基础原料/作物/金属**。
+  - ModMind 锁文件核验通过（`309/309, errors: []`）且构建通过（**316 Mods**）；8GB 实机加载 `26,095` 条配方、KubeJS `7/6/14` 脚本 0 报错 0 警告、`[UnboundUnify]`、`[UnboundFix]` 与 `RecipeManager.hadErrorsLoading() = false` 全绿；实机 `/give` 全部 7 件物品并放置 `高级酿造台` 截图验收，3D 模型与图标渲染精美正常。
+
+---
+
 ## [0.4.39] - 2026-12-30
 
 ### 🧪 新增 AE2 直连自动酿造模组「Advanced Brewing Stands 2.0.0」+ 全量简体中文汉化 + FTB 指南（全包 316 Mods）
