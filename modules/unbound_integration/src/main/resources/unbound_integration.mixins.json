@@ -14,7 +14,8 @@
     "MerchantOfferAccessor", "VillagerOffersMixin",
     "EnchantmentMenuAccessor", "PlayerEnchantSeedAccessor",
     "PrefabAsyncBuildClearMixin",
-    "DungeonsDelightRottenHeartSyncMixin"
+    "DungeonsDelightRottenHeartSyncMixin",
+    "ExtendedAeCanerBottleMixin"
   ],
   "client": ["JournalBox", "JournalChapterMixin", "JournalFrameMixin",
     "JournalSearchMixin", "JournalResultMixin", "JournalScreenMixin", "JournalMemoryMixin",
