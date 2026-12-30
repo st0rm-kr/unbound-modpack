@@ -122,7 +122,7 @@
 		}
 		{
 			icon: {
-				id: "advancedbrewing:netherite_brewing_stand"
+				id: "easybrewing:item_brewing_station"
 			}
 			id: "3100100000000000"
 			tasks: [{

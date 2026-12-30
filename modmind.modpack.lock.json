@@ -7293,20 +7293,20 @@
       "aliases": []
     },
     {
-      "provider": "curseforge",
-      "projectId": "1689507",
-      "versionId": "8849458",
-      "versionName": "AdvancedBrewing-Stands-2.0.0-NeoForge-1.21.1.jar",
-      "fileName": "AdvancedBrewing-Stands-2.0.0-NeoForge-1.21.1.jar",
-      "sha256": "b5ae7cfa47d3dd0c10b644ca932d1cb3a9a5f54e45d1419d3de4bd43fe0c6657",
-      "size": 56889,
+      "provider": "modrinth",
+      "projectId": "DusK80tO",
+      "versionId": "cWb5uNbt",
+      "versionName": "1.3.1+1.21.1-neoforge",
+      "fileName": "easybrewing-1.3.1+1.21.1-neoforge.jar",
+      "sha256": "059fefb4a5d17dc0ee20be14b364c5947ab2b28c0a1087d563671f164f38d654",
+      "size": 142268,
       "side": "both",
       "sources": [
-        "https://edge.forgecdn.net/files/8849/458/AdvancedBrewing-Stands-2.0.0-NeoForge-1.21.1.jar"
+        "https://cdn.modrinth.com/data/DusK80tO/versions/cWb5uNbt/easybrewing-1.3.1%2B1.21.1-neoforge.jar"
       ],
-      "installedAt": "2026-12-30T15:14:00.000Z",
+      "installedAt": "2026-12-30T15:52:00.000Z",
       "dependencies": [],
-      "publishedAt": "2026-09-10T09:21:44.427Z",
+      "publishedAt": "2026-06-07T16:07:50.702Z",
       "aliases": []
     }
   ]
