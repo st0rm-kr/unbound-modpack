@@ -33,5 +33,9 @@
   "mega.unbound_integration.top": "Top five contributors",
   "mega.unbound_integration.no_contributors": "No contributions recorded.",
   "unbound_integration.enchant.reroll": "↻ Reroll",
-  "unbound_integration.enchant.reroll.tooltip": "Freely reroll enchanting table offers (Vanilla / Apothic / Raven)"
+  "unbound_integration.enchant.reroll.tooltip": "Freely reroll enchanting table offers (Vanilla / Apothic / Raven)",
+  "gui.unbound_integration.jei.caner_fill": "ME Canner · Fluid Filling",
+  "gui.unbound_integration.jei.caner_fill.hint": "Fill Mode · 80 AE · Direct Pattern Provider",
+  "gui.unbound_integration.jei.caner_empty": "ME Canner · Fluid Emptying",
+  "gui.unbound_integration.jei.caner_empty.hint": "Empty Mode · 80 AE · Direct Pattern Provider"
 }

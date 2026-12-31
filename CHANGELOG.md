@@ -4,6 +4,21 @@
 
 ---
 
+## [0.4.42] - 2026-12-31
+
+### 🧪 修复「高级酿造台」普通药水无法触发酿造 + 补齐「ME装罐机」JEI 专属配方页（全包 316 Mods）
+- **根治 Easy Brewing「高级酿造台」无法酿造普通药水 Bug**（[hearthandharvest-common.toml](overrides/config/hearthandharvest-common.toml)）：
+  - **根因定位**：`炉火与丰收（Hearth & Harvest 1.4.3）` 默认启用 `stackWaterBottles = true`，其 `WaterBottleMixin` 拦截 `ItemStack.getMaxStackSize()` 时仅给水瓶返回 `16`，同时硬编码给所有非水瓶的 `minecraft:potion`（粗制药水、迅捷药水等）强制 `return 1`，覆盖掉了 `Easy Brewing` 的 `PotionItemMixin`（16 堆叠）。导致高级酿造台模拟往输出槽塞入 3 瓶普通药水成品时因槽位上限为 `1 < 3` 而拒绝启动酿造。
+  - **无侵入配置修复**：将 `overrides/config/hearthandharvest-common.toml` 中 `stackWaterBottles` 设为 `false`，把水瓶与全部药水的 16 堆叠统一交回 `Easy Brewing` 接管。
+- **新增 ExtendedAE「ME装罐机（ME Canner）」JEI 专属配方分类**（[MeCanerJeiPlugin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/client/jei/MeCanerJeiPlugin.java)、[build.gradle](modules/unbound_integration/build.gradle)、[zh_cn.json](modules/unbound_integration/src/main/resources/assets/unbound_integration/lang/zh_cn.json)、[en_us.json](modules/unbound_integration/src/main/resources/assets/unbound_integration/lang/en_us.json)）：
+  - 在 JEI 中为 `extendedae:caner` 补齐 **「ME装罐机 · 流体灌装」** 与 **「ME装罐机 · 流体排空」** 两类配方页（共注册 **181 条** 配方，覆盖 `空玻璃瓶 + 250 mB 水 ⇄ 水瓶` 以及全部有效源流体的 `空桶 + 1000 mB 流体 ⇄ 流体桶`）。
+  - 在 JEI 中查 `水瓶` / `水桶` / `熔岩桶` 用途或配方，或对着 `ME装罐机` 按 `U` 均可直达，并支持 AE2 样板编码终端 `+` 按钮直接一键填入样板。
+- **8GB 实机端到端验证**：
+  - ModMind 构建通过（**316 Mods**）；KubeJS `7/6/14` 脚本 0 报错 0 警告、`[UnboundUnify]`（`220 组 / 2660 标签绑定 / 2383 输入 + 409 输出`）与 `[UnboundJEI] Registered 181 ExtendedAE ME Canner fill/empty JEI recipes.` 全绿。
+  - 实机验证：`minecraft:potion[water]` 与 `minecraft:potion[awkward]` 均可正常 16 堆叠；高级酿造台内 `7× 水瓶 + 1× 地狱疣` 顺利酿出 `3× 粗制药水`（剩余 `4× 水瓶`），`3× 粗制药水 + 1× 糖` 顺利酿出 `3× 迅捷药水`。
+
+---
+
 ## [0.4.41] - 2026-12-31
 
 ### 💧 打通 ExtendedAE「ME装罐机（ME Canner）」原生空玻璃瓶 ⇄ 水瓶双向自动灌装
