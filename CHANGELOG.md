@@ -4,6 +4,18 @@
 
 ---
 
+## [0.4.44] - 2027-01-01
+
+### ✨ 允许附魔台（含神化附魔台）直接附出「闲手诅咒」（`botanypots:idle_hands`）
+- **新增魔咒标签补全**（[in_enchanting_table.json](overrides/kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json)）：
+  - 原版 `Botany Pots` 仅将 **闲手诅咒（`botanypots:idle_hands`）**（放进漏式植物盆内采集时永久不消耗工具耐久）放入村民交易标签 `#minecraft:tradeable`，导致普通附魔台与神化附魔台均无法附出。
+  - 现将其以非覆盖方式追加至 `#minecraft:in_enchanting_table`（`required: false`），神化附魔台、原版附魔台以及 Create 附魔工业烈焰人附魔师均可正常在 **魔咒能量 25~50** 区间对书或锄头/剪刀直接附出「闲手诅咒」。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**316 Mods**），KubeJS `7/6/14` 脚本 0 报错 0 警告、`[UnboundUnify]` 与 `[UnboundJEI]` 全绿。
+  - 实机执行 `/neoforge tags minecraft:enchantment query botanypots:idle_hands` 确认已挂载 `minecraft:in_enchanting_table`、`botanypots:negate_harvest_damage`、`create_enchantment_industry:blaze_enchanter/enchanting` 等全部 6 个标签。
+
+---
+
 ## [0.4.43] - 2027-01-01
 
 ### 🎬 修复鼓风机思索（Ponder）演示动画崩溃（含 Create: Dragons Plus 批量染色等全部鼓风机场景）
