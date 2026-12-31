@@ -4,6 +4,18 @@
 
 ---
 
+## [0.4.43] - 2027-01-01
+
+### 🎬 修复鼓风机思索（Ponder）演示动画崩溃（含 Create: Dragons Plus 批量染色等全部鼓风机场景）
+- **根因定位**：打开 `create:encased_fan`（鼓风机）思索动画时，Ponder 会一次性编译挂载在鼓风机上的全部场景（含 `Create: Dragons Plus` 批量染色与 `Create: Enchantment Industry 2.4.2` 的神化联动场景 `CEIAXPonderScenes.bulkSalvaging`）；而 **Apotheosis 8.9.0** 将旧版稀有/神话拆解材料字段 `Apoth.Items.RARE_MATERIAL` / `MYTHIC_MATERIAL` 重命名为 `LUMINOUS_CRYSTAL_SHARD` / `GODFORGED_PEARL`，导致编译 `bulkSalvaging` 时抛出 `NoSuchFieldError`，连带使整个鼓风机思索窗口无法打开并在 JEI 中触发「获取原料提示框时崩溃」。
+- **内置兼容性补丁**（[CeiApotheosisPonderFixMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/CeiApotheosisPonderFixMixin.java)、[unbound_integration.mixins.json](modules/unbound_integration/src/main/resources/unbound_integration.mixins.json)）：
+  - 在 `unbound_integration` 新增客户端 `@Pseudo` Mixin，精准将 `CEIAXPonderScenes.bulkSalvaging` 与 `lambda$bulkSalvaging$4` 对旧字段的 `GETSTATIC` 访问重定向至 `apotheosis:luminous_crystal_shard` 与 `apotheosis:godforged_pearl`（带向后兼容回退）。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**316 Mods**），KubeJS `7/6/14` 脚本 0 报错 0 警告、`[UnboundUnify]` 与 `[UnboundJEI]`（181 条 ME 装罐机配方）全绿。
+  - 实机对 `create:encased_fan` 长按 `W` 打开思索界面，日志确认触发 `[UnboundFix] Redirected Create: Enchantment Industry Ponder Apoth.Items rarity material fields for Apotheosis 8.9.0 compatibility.`，零 `NoSuchFieldError`，鼓风机全部思索动画（含批量染色、批量拆解等）顺利渲染打开。
+
+---
+
 ## [0.4.42] - 2026-12-31
 
 ### 🧪 修复「高级酿造台」普通药水无法触发酿造 + 补齐「ME装罐机」JEI 专属配方页（全包 316 Mods）

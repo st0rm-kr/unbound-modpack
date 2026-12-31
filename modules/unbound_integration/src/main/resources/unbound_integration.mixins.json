@@ -24,6 +24,6 @@
     "HandsOnDelightBookSearchMixin", "HandsOnJeiBookmarkLayoutMixin",
     "HandsOnRecipeBookStateMixin", "FramedDoubleBlockModelMixin",
     "CarryOnRenderStabilityMixin", "ShippingBoxTooltipPolishMixin",
-    "PrefabPreviewAutoSinkMixin"],
+    "PrefabPreviewAutoSinkMixin", "CeiApotheosisPonderFixMixin"],
   "injectors": {"defaultRequire": 1}
 }
