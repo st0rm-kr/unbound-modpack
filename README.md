@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.42-blueviolet?style=for-the-badge" alt="Version 0.4.42" />
+  <img src="https://img.shields.io/badge/Version-0.4.43-blueviolet?style=for-the-badge" alt="Version 0.4.43" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.42`**（**星海百味版 · 316 Mods：ME装罐机 181 条 JEI 配方页 + 高级酿造台堆叠冲突修复**）：全包 **316 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，为 ExtendedAE **ME装罐机** 内置 **空玻璃瓶 + 250 mB 水 ⇄ 水瓶** 双向自动灌装与 **181 条 JEI 流体灌装/排空配方页**（支持 AE2 样板编码终端一键填样板），修复 `炉火与丰收` 与 `Easy Brewing 1.3.1` 的药水堆叠冲突确保高级酿造台全配方正常酿造，并搭载 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁** 根治单人服务端死循环卡死；FTB 百科扩展至 **11 章 97 节点**（含 **Unbound 机械与工业设备全览** 独立章），近期功能模组全量 **100% 简体中文汉化**；同时内置 **附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 方块数据模型**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.43`**（**星海百味版 · 316 Mods：鼓风机思索动画崩溃修复 + ME装罐机 181 条 JEI 配方页 + 高级酿造台修复**）：全包 **316 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，新增 `CeiApotheosisPonderFixMixin` 修复 **Create: Enchantment Industry 2.4.2 × Apotheosis 8.9.0** 字段重命名导致的鼓风机思索（Ponder）动画（含 Create: Dragons Plus 批量染色等全部场景）打开崩溃，为 ExtendedAE **ME装罐机** 内置 **空玻璃瓶 + 250 mB 水 ⇄ 水瓶** 双向自动灌装与 **181 条 JEI 流体灌装/排空配方页**，修复 `炉火与丰收` 与 `Easy Brewing 1.3.1` 的药水堆叠冲突，并搭载 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁** 根治单人服务端死循环卡死；FTB 百科扩展至 **11 章 97 节点**（含 **Unbound 机械与工业设备全览** 独立章），近期功能模组全量 **100% 简体中文汉化**；同时内置 **附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 方块数据模型**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
