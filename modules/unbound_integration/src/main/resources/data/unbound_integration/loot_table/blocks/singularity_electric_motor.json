@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "unbound_integration:singularity_electric_motor"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "unbound_integration:blocks/singularity_electric_motor"
+}

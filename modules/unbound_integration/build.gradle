@@ -54,7 +54,21 @@ sourceSets {
         runtimeClasspath += sourceSets.main.runtimeClasspath
     }
 }
+def createJarJarDir = file("${buildDir}/extractedCreateDeps")
+if (!file("${createJarJarDir}/flywheel-neoforge-1.21.1-1.0.6.jar").exists()
+        || !file("${createJarJarDir}/ponder-neoforge-1.0.82+mc1.21.1.jar").exists()) {
+    copy {
+        from(zipTree('libs/modmind/create-1.21.1-6.0.10.jar')) {
+            include 'META-INF/jarjar/flywheel-*.jar', 'META-INF/jarjar/ponder-*.jar'
+            eachFile { it.path = it.name }
+            includeEmptyDirs = false
+        }
+        into createJarJarDir
+    }
+}
+
 dependencies {
+    compileOnly fileTree(dir: createJarJarDir, include: '*.jar')
     compileOnly files('../../mods/butchercraft-2.6.5.jar')
     compileOnly files('../../mods/muffins_ovenapi-neoforge-1.21.1+0.1.0.jar')
     compileOnly files('../../mods/neoforge-dungeonsdelight-1.21.1-1.5.2.jar')

@@ -6,6 +6,7 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.fml.loading.FMLLoader;
+import dev.modmind.unbound_integration.motor.SingularityMotorRegistry;
 import dev.modmind.unbound_integration.prefab.PrefabUndergroundSupport;
 import dev.modmind.unbound_integration.unify.TradeUnification;
 import dev.modmind.unbound_integration.unify.UnifyDropLootModifier;
@@ -24,6 +25,7 @@ public final class ModMindEntry {
         IEventBus game = NeoForge.EVENT_BUS;
         FrontierTab.register(modBus);
         JournalItem.register(modBus, game);
+        SingularityMotorRegistry.register(modBus);
         UnifyDropLootModifier.register(modBus);
         UnifyDropLootModifier.registerGameEvents(game);
         TradeUnification.register(game);

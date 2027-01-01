@@ -1,0 +1,6 @@
+{
+  "parent": "unbound_integration:block/singularity_electric_motor/block",
+  "textures": {
+    "coil": "unbound_integration:block/singularity_electric_motor/coil_active"
+  }
+}
