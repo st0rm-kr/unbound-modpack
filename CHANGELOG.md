@@ -4,6 +4,23 @@
 
 ---
 
+## [0.5.6] - 2027-01-01
+
+### 🔫 新增「神化：现代诸神黄昏（Apotheosis Modern Ragnarok: Zero）」打通 TaCZ 枪械神化养成
+- **新增模组**（**318 → 319 Mods**）：
+  - 安装 **`Apotheosis Modern Ragnarok: Zero 8.2.1`**（`apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0_hotfix-8.2.1.jar`，内置 JarJar `GunsmithLib 7.5.1`），专为本包 `TaCZ 1.2.0-hotfix2` + `Apotheosis 8.9.0` 打造，**自带 100% 原生简体中文汉化**（AMR 165/165 词条 + GunsmithLib 53/53 词条）。
+  - **神化重铸、稀有度与枪械专属词条**：TaCZ 枪械可直接放入重铸台获取常见至神话品级与宝石镶嵌槽，并按枪械类型（全枪械 / 栓动 / 非栓动 / 连发 / 霰弹）抽取专属词条（如**大容量弹匣、轻量化、肾上腺素、后台自动换弹、节俭不耗弹、冰/火元素子弹、破甲/流血/重伤、爆头爆炸、魔法子弹**等）。
+  - **神化宝石与新宝石**：新增 **马格南宝石（Gem of the Magnum）**，并扩展 17 项核心宝石对枪械类别的额外加成（`extra_gem_bonuses`）。
+  - **枪械专属魔咒与原版/神化附魔兼容**：新增 8 种可直接通过神化附魔台获取的枪械魔咒（**称手、稳重、投影魔术、求生本能、激流勇进、应急护具、临死一搏、完美招架**），并开放枪械打上 **抢夺（Looting）、时之知识（Knowledge of the Ages）、清道夫（Scavenger）、捕捉（Capturing）**。
+- **全包重复物品审计**：
+  - 逐项核查 AMR 与内置 GunsmithLib 新增内容（仅含独特道具 `izanagi_object`、马格南宝石与两种装饰性粒子方块 `gun_steel_block` / `giga_ammo_block`），**无任何重复原料/作物/金属冲突**，无需额外四层去重改动。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**319 Mods**），`modmind.modpack.lock.json` 校验通过（`312/312` 零冲突）。
+  - 8GB 实机测试会话加载零报错：Apotheosis 成功注册 `129 affixes / 17 extra_gem_bonuses / 34 gems`，KubeJS `7/6/16` 脚本 `0 errors and 0 warnings`、`Added 887 recipes ... with 0 failed recipes`，`[UnboundUnify]`（`2413` 输入 / `409` 输出）与 `[UnboundJEI]`（`184` ME 装罐机配方）正常。
+  - 实机对 TaCZ `AKM` 执行 `/apoth reforge apotheosis:mythic` 与附魔实测，确认成功写入 `apotheosis:mythic` 神话品级、`3` 个宝石槽与 `7` 条枪械词条（`sundering / studious / adrenalinic / large_capacity / cold_damage / background_reload / lightweight`），且 `ergonomic III / stability III / projection_magic III / looting III` 全部正常生效。
+
+---
+
 ## [0.5.5] - 2027-01-01
 
 ### 🔫 新增 TaCZ「全类型创造弹药盒」后期合成配方
