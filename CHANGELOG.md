@@ -4,6 +4,24 @@
 
 ---
 
+## [0.5.2] - 2027-01-01
+
+### 🍶 修复「赣味乐事」米酒等 6 项遗留失效配方并打通双米酒标签互通
+- **根因定位**：`gan_delight_reborn` 2.3.04 将米酒（`gan_delight_reborn:sweet_wine`）与米粉、米面团、豆浆、碱水粑、油条等配方遗留在了 1.20.1 旧路径 `data/gan_delight_reborn/recipes/`（复数）下（且部分文件含 `farmersdelight:rice米` 拼写错误或 `minecraft:air` 占位符），导致 1.21.1 仅加载单数 `recipe/` 时全部失效、无法合成。
+- **恢复 6 条核心配方**（[unbound_villager_trade_recipes.js](overrides/kubejs/server_scripts/unbound_villager_trade_recipes.js)）：
+  - **米酒（`4× gan_delight_reborn:sweet_wine`）**：工作台四周 `8× #c:crops/rice` + 中心 `1× minecraft:water_bucket`（还原原作者配方）。
+  - **米粉（`4× gan_delight_reborn:rice_noodles`）**：`2× #c:crops/rice + 1× minecraft:water_bucket`。
+  - **米面团（`3× gan_delight_reborn:rice_dough`）**：`3× #c:crops/rice + 1× minecraft:water_bucket`。
+  - **豆浆（`2× gan_delight_reborn:soya_milk`）**：`2× #c:crops/soybean + 1× minecraft:bowl + 1× minecraft:water_bucket`。
+  - **碱水粑（`2× gan_delight_reborn:alkali_rice_cake`）**：`gan_delight_reborn:edible_alkali + #c:crops/rice + minecraft:water_bucket`。
+  - **油条（`2× gan_delight_reborn:you_tiao`）**：`#c:doughs/wheat + gan_delight_reborn:edible_alkali + #c:foods/cooking_oil + #c:salts`。
+- **双米酒 `tagOnly` 互通**：
+  - 在 [ItemUnification.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/unify/ItemUnification.java)、[unify_items.js](overrides/kubejs/server_scripts/unify_items.js) 与 [unbound_wok_bridge.js](overrides/kubejs/server_scripts/unbound_wok_bridge.js) 中为 **`brewinandchewin:rice_wine`** 与 **`gan_delight_reborn:sweet_wine`** 绑定共享标签 `#c:drinks/rice_wine` / `#c:foods/rice_wine`——既保留两种饮品（保护 Spice of Life 吃新食物加血量上限），又让任意一种米酒都能直接用于全部赣菜与 11 道炒锅配方（自动改写 27 处配方输入）。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**318 Mods**），KubeJS `7/6/16` 脚本全部 `0 errors and 0 warnings`、`Added 886 recipes ... with 0 failed recipes`，实机验证 `gan_delight_reborn:sweet_wine` 与 `brewinandchewin:rice_wine` 双标签生效且 `unbound:villager_trade/gan_sweet_wine` 正常解锁。
+
+---
+
 ## [0.5.1] - 2027-01-01
 
 ### ⚡ 自研无应力上限高阶动力方块「奇点电动马达（Singularity Electric Motor）」

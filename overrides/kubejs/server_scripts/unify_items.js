@@ -236,6 +236,7 @@ const UNIFY_GROUPS = [
   { tags: ['c:ores/salt'], tagOnly: ['bakeries:salt_ore', 'bakeries:deepslate_salt_ore', 'expandeddelight:salt_ore', 'expandeddelight:deepslate_salt_ore', 'meadow:alpine_salt_ore'] },
   { tags: ['c:ores/lead'], tagOnly: ['superbwarfare:galena_ore', 'superbwarfare:deepslate_galena_ore', 'unbound:galena_ore'] },
   { tags: ['c:buckets/honey', 'the_bumblezone:buckets/honey'], tagOnly: ['create:honey_bucket', 'the_bumblezone:honey_bucket'] },
+  { tags: ['c:drinks/rice_wine', 'c:foods/rice_wine'], tagOnly: ['brewinandchewin:rice_wine', 'gan_delight_reborn:sweet_wine'] },
 ]
 
 ServerEvents.tags('item', event => {
