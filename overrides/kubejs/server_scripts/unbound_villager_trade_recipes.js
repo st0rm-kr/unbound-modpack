@@ -129,6 +129,55 @@ ServerEvents.recipes(event => {
     'minecraft:bone_meal'
   ])
 
+  // --- 赣味乐事遗留在 1.20.1 旧目录 recipes/ 导致 1.21.1 失效的核心原料/基础菜配方修复 ---
+  // 米酒（甘酒）：8× 稻米 + 1× 水桶 → 4× 米酒（还原原作者 making_rice_wine_2.json，且与饮酒作乐米酒共享 #c:drinks/rice_wine）
+  addShaped('gan_sweet_wine', '4x gan_delight_reborn:sweet_wine', [
+    'RRR',
+    'RWR',
+    'RRR'
+  ], {
+    R: '#c:crops/rice',
+    W: 'minecraft:water_bucket'
+  })
+
+  // 米粉：2× 稻米 + 水桶 → 4× 米粉（还原 making_rice_noodles_2.json）
+  addShapeless('gan_rice_noodles', '4x gan_delight_reborn:rice_noodles', [
+    '#c:crops/rice',
+    '#c:crops/rice',
+    'minecraft:water_bucket'
+  ])
+
+  // 米面团：3× 稻米 + 水桶 → 3× 米面团（还原 making_rice_dough_2.json）
+  addShapeless('gan_rice_dough', '3x gan_delight_reborn:rice_dough', [
+    '#c:crops/rice',
+    '#c:crops/rice',
+    '#c:crops/rice',
+    'minecraft:water_bucket'
+  ])
+
+  // 豆浆：2× 大豆 + 碗 + 水桶 → 2× 豆浆（还原 making_soya_milk.json）
+  addShapeless('gan_soya_milk', '2x gan_delight_reborn:soya_milk', [
+    '#c:crops/soybean',
+    '#c:crops/soybean',
+    'minecraft:bowl',
+    'minecraft:water_bucket'
+  ])
+
+  // 碱水粑：食用碱 + 稻米 + 水桶 → 2× 碱水粑（修复 making_alkali_rice_cake_2.json 中 farmersdelight:rice米 拼写错误）
+  addShapeless('gan_alkali_rice_cake', '2x gan_delight_reborn:alkali_rice_cake', [
+    'gan_delight_reborn:edible_alkali',
+    '#c:crops/rice',
+    'minecraft:water_bucket'
+  ])
+
+  // 油条：小麦面团 + 食用碱 + 食用油 + 盐 → 2× 油条（修复 making_you_tiao_2.json 中的 minecraft:air 占位符）
+  addShapeless('gan_you_tiao', '2x gan_delight_reborn:you_tiao', [
+    '#c:doughs/wheat',
+    'gan_delight_reborn:edible_alkali',
+    '#c:foods/cooking_oil',
+    '#c:salts'
+  ])
+
   // =========================================================================
   // 3. 原版 Minecraft 村民交易专属经典道具（包内尚无合成配方）
   // =========================================================================

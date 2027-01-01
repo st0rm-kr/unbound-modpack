@@ -393,6 +393,8 @@ public final class ItemUnification {
         tagOnly(inputTag, "c:soaps", List.of("supplementaries:soap", "butchercraft:soap"));
         // Distinct world fluid blocks (Create liquid honey vs Bumblezone climbable honey fluid); interop via tagOnly
         tagOnly(inputTag, "c:buckets/honey", List.of("create:honey_bucket", "the_bumblezone:honey_bucket"));
+        // Distinct rice wine drinks (protects Spice of Life variety) while allowing both in all cooking recipes
+        tagOnly(inputTag, "c:drinks/rice_wine", List.of("brewinandchewin:rice_wine", "gan_delight_reborn:sweet_wine"));
 
         // ===== 5. Duplicate Storage Crates, Bags & Bales (Resolves 35 Exact 3x3 Collisions) =====
         unify(inputTag, outputCanon, "c:storage_blocks/garlic", "dumplings_delight:garlic_crate",
