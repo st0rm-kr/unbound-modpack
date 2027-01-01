@@ -1493,6 +1493,12 @@
       "addedAt": "2026-12-18T18:02:06.594Z"
     },
     {
+      "fileName": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+      "size": 484332,
+      "addedAt": "2027-01-01T09:24:41.141Z"
+    },
+    {
       "fileName": "rhino-2101.2.7-build.85.jar",
       "sha256": "95df92ce578b2504cb16d8c9fc285303bf062eb15452246a18e57b7cf091c19a",
       "size": 882075,
@@ -1713,6 +1719,12 @@
       "sha256": "b685a7027cc06c3a9d90a1b4963e699fde1613964b54b59fc7afcd3bba5e97f4",
       "size": 1727989,
       "addedAt": "2026-12-22T17:23:08.754Z"
+    },
+    {
+      "fileName": "the_bumblezone-7.20.5+1.21.1-neoforge.jar",
+      "sha256": "8ed6f613cba7342c5152d8cc467969b0685c54be0636e7eedc92d17382a1ebc2",
+      "size": 83657022,
+      "addedAt": "2027-01-01T09:24:41.232Z"
     },
     {
       "fileName": "tiab-neoforge-6.5.4.jar",

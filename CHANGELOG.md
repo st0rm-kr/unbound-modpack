@@ -4,6 +4,22 @@
 
 ---
 
+## [0.5.0] - 2027-01-01
+
+### 🐝 新增蜜蜂主题维度模组「黄蜂领域（The Bumblezone）」
+- **新增模组（316 → 318 Mods）**：
+  - **The Bumblezone（黄蜂领域）** `7.20.5+1.21.1-neoforge`：完整的巨型蜂巢维度，内含十余种蜂巢群系、远古神殿与试炼圣所、蜂后交易体系、蜜蜂坐骑（Beehemoth）、蜂刺长矛与晶体盾、蜂王浆/糖水/蜂蜜流体、原生自带完整简体中文汉化，以及内置 JEI / Curios / Create / Lootr / Friends & Foes 联动兼容。
+  - **Resourceful Lib** `3.0.12`：The Bumblezone 必需前置库。
+  - **进入方式**：在主世界找到任意蜂巢或蜂箱（Bee Nest / Beehive），向其投掷一颗**末影珍珠（Ender Pearl）**即可传送进入黄蜂领域；向下挖穿底部或向上挖穿顶部即可返回主世界。
+- **四层物品/流体统一（遵循 UNBOUND 铁律）**：
+  - 全量扫描 The Bumblezone 159 项物品与流体并比对全包既有 316 个模组，定位唯一跨模组重复项 **`the_bumblezone:honey_bucket` ⇄ `create:honey_bucket`**（均译作“蜂蜜桶”）。
+  - 鉴于两者放置/盛取的是**物理机制完全不同的独立世界流体**（机械动力液态蜂蜜 vs 黄蜂领域可攀爬蜂蜜流体），采用 `tagOnly` 标签互通模式同步至 [ItemUnification.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/unify/ItemUnification.java) 与 [unify_items.js](overrides/kubejs/server_scripts/unify_items.js)：共享 `#c:buckets/honey` 与 `#the_bumblezone:buckets/honey`（流体侧同步共享 `#c:honey`），并自动将 `the_bumblezone:honey_bucket/to_honey_block`、`to_honey_bottle` 等硬编码配方输入重写为 `#c:buckets/honey`，保留两者独立盛放/放置机制且配方 100% 互通。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**318 Mods**），8GB 实机测试会话启动零崩溃，KubeJS `7/6/16` 脚本全部 `0 errors and 0 warnings`、`Added 880 recipes, removed 41 recipes ... with 0 failed recipes`，`[UnboundUnify]` 统一 221 组 / 1722 条配方，The Bumblezone 零配方解析报错，`the_bumblezone:jei_plugin` 加载正常。
+  - 实机验证 `the_bumblezone:honey_bucket` 标签与 `/execute in the_bumblezone:the_bumblezone run tp @s 0 100 0` 维度传送：黄蜂领域区块生成正常，Iris 光影、Voxy 超远视距与 Xaero 地图均平稳切换零异常。
+
+---
+
 ## [0.4.49] - 2027-01-01
 
 ### 🧭 简化「探险家指南针（Explorer's Compass）」合成配方
