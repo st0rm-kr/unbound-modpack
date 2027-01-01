@@ -4,6 +4,17 @@
 
 ---
 
+## [0.4.49] - 2027-01-01
+
+### 🧭 简化「探险家指南针（Explorer's Compass）」合成配方
+- **调整配方**（[unbound_industry.js](overrides/kubejs/server_scripts/unbound_industry.js)）：
+  - 移除原模组自带的「探险家指南针 + 指南针 → 探险家指南针」套娃重置配方（避免在 JEI 中造成误导，重置坐标可直接在指南针 GUI 内点击完成）。
+  - 将原配方四角 `4× 蜘蛛网 + 4× 裂纹石砖` 调整为常规前期友好配方：**`4× 线（#c:strings） + 4× 铁锭（#c:ingots/iron） + 1× 指南针（minecraft:compass）`**。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**316 Mods**），KubeJS `7/6/16` 脚本 0 报错 0 警告，`Added 880 recipes, removed 41 recipes ... with 0 failed recipes`，`[UnboundUnify]` 全绿。
+
+---
+
 ## [0.4.48] - 2027-01-01
 
 ### 🚀 补齐「船体肋骨」等 4 个 Unbound 轨道/巨构前置结构方块合成配方（全量可量产）

@@ -172,4 +172,19 @@ ServerEvents.recipes(event => {
       L: 'minecraft:glowstone'
     }).id('unbound:industry/gilded_furnace_lamp')
   }
+
+  // 简化探险家指南针配方：移除易迷惑的“自己合自己”重置配方，并将四角蜘蛛网 + 裂纹石砖替换为 4× 线 + 4× 铁锭 + 1× 指南针
+  if (Item.exists('explorerscompass:explorerscompass')) {
+    event.remove({ id: 'explorerscompass:explorers_compass' })
+    event.remove({ id: 'explorerscompass:repair_explorers_compass' })
+    event.shaped('explorerscompass:explorerscompass', [
+      'SIS',
+      'ICI',
+      'SIS'
+    ], {
+      S: '#c:strings',
+      I: '#c:ingots/iron',
+      C: 'minecraft:compass'
+    }).id('explorerscompass:explorers_compass')
+  }
 })
