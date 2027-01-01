@@ -4,6 +4,20 @@
 
 ---
 
+## [0.5.4] - 2027-01-01
+
+### 🧊 根治「GeckoLib × Physics Mod」发光生物死亡触发渲染线程永久自死锁
+- **现场与根因定位**（`jstack` 实机堆栈确诊）：
+  - 当附近存在带有 `AutoGlowingGeoLayer` 自发光贴图的 GeckoLib 生物（典型如 Hybrid Aquatic 发光深海鱼类/乌贼、各类 Boss）首次在玩家未曾渲染其发光贴图前死亡时，客户端在 `Render thread` 的 `ReentrantBlockableEventLoop.doRunTask`（`ClientboundEntityEventPacket.handle`）内触发 `PhysicsMod.blockifyEntity` 渲染死亡碎块。
+  - 此时 `reentrantCount > 0` 使 `Minecraft.scheduleExecutables()` 返回 `true`，而 GeckoLib 4.9.6 的 `AutoGlowingTexture.loadTexture(AutoGlowingTexture.java:92)` 执行了 `minecraft.submit(...).get()`——将贴图查询排入 `Render thread` 自身队列末尾后又把 `Render thread` 永久阻塞在 `.get()` 上，导致客户端画面彻底定格死锁。
+- **精准修复**（[GeckoLibAutoGlowingDeadlockMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/GeckoLibAutoGlowingDeadlockMixin.java)）：
+  - 重定向 `AutoGlowingTexture.loadTexture` 中的 `Minecraft.submit(Supplier)`：当检测到已在渲染主线程（`minecraft.isSameThread()`）时直接内联执行 `supplier.get()` 并返回已完成 `CompletableFuture`，非主线程调用保持原样，彻底消除自死锁。
+- **8GB 实机复现验证**：
+  - ModMind 构建通过（**318 Mods**），KubeJS `7/6/16` 脚本 `0 errors and 0 warnings`、0 失败配方。
+  - 在玩家视野外（未缓存发光贴图前）批量生成并立即击杀 `hybrid_aquatic:anglerfish / flashlight_fish / firefly_squid / barreleye` 实测触发该路径，客户端零卡死、帧率与指令响应完全正常。
+
+---
+
 ## [0.5.3] - 2027-01-01
 
 ### 🛡️ 修复高护甲值（>20）HUD 护甲条显示异常（升级为彩色多层护甲条 + 总护甲数值）
