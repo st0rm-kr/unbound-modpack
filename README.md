@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.45-blueviolet?style=for-the-badge" alt="Version 0.4.45" />
+  <img src="https://img.shields.io/badge/Version-0.4.46-blueviolet?style=for-the-badge" alt="Version 0.4.46" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.45`**（**星海百味版 · 316 Mods：认知 ⇄ 液态经验原生管道双向互通 + CEI 灌注机崩服修复 + 闲手诅咒可附魔**）：全包 **316 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，现已全链路打通 **Cognition 认知（`20 mB = 1 XP`）⇄ 机械动力液态经验（`1 mB = 1 XP`）** 原生管道双向 20:1 无损互通（支持经验方尖碑、CEI 烈焰人附魔室/锻造室/打印机/经验舱口/灌注机/经验灯笼与 Create: Biotech 经验泵/经验母岩/唤魔者附魔室，并附工作盆搅拌换算配方与 CEI 灌注机 `ApothicEnchanting 1.6.4` 崩服修复），已将植物盆无损采集专属附魔 **「闲手诅咒（`botanypots:idle_hands`）」** 补入 `#minecraft:in_enchanting_table`（神化附魔台直接可附），新增 `CeiApotheosisPonderFixMixin` 修复 **Create: Enchantment Industry 2.4.2 × Apotheosis 8.9.0** 导致的鼓风机思索动画崩溃，为 ExtendedAE **ME装罐机** 内置 **空玻璃瓶 + 250 mB 水 ⇄ 水瓶** 双向自动灌装与 **181 条 JEI 流体灌装/排空配方页**，修复 `炉火与丰收` 与 `Easy Brewing 1.3.1` 的药水堆叠冲突，并搭载 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁** 根治单人服务端死循环卡死；FTB 百科扩展至 **11 章 97 节点**（含 **Unbound 机械与工业设备全览** 独立章），近期功能模组全量 **100% 简体中文汉化**；同时内置 **附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 方块数据模型**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.46`**（**星海百味版 · 316 Mods：村民专属调料/道具全量可合成 + 认知 ⇄ 液态经验原生管道互通 + 闲手诅咒可附魔**）：全包 **316 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，已为 **烧烤乐事（孜然粉/辣椒粉/蜂蜜芥末酱/布法罗酱/烤肉酱）、赣味乐事（五香粉/椒盐/芝麻/香油/陈皮/莲藕/蒜苗）及原版钟/鞍/地球旗帜图案** 补齐 17 条可合成配方（彻底告别强刷村民），全链路打通 **Cognition 认知（`20 mB = 1 XP`）⇄ 机械动力液态经验（`1 mB = 1 XP`）** 原生管道双向 20:1 无损互通（附 CEI 灌注机 `ApothicEnchanting 1.6.4` 崩服修复），将植物盆无损采集专属附魔 **「闲手诅咒（`botanypots:idle_hands`）」** 补入 `#minecraft:in_enchanting_table`，新增 `CeiApotheosisPonderFixMixin` 修复鼓风机思索动画崩溃，为 ExtendedAE **ME装罐机** 内置 **空玻璃瓶 + 250 mB 水 ⇄ 水瓶** 双向自动灌装与 **181 条 JEI 流体灌装/排空配方页**，修复 `炉火与丰收` 与 `Easy Brewing 1.3.1` 的药水堆叠冲突，并搭载 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁**；FTB 百科扩展至 **11 章 97 节点**（含 **Unbound 机械与工业设备全览** 独立章），近期功能模组全量 **100% 简体中文汉化**；同时内置 **附魔台免费「↻ 刷新」按钮**、**亚麻纤维加工打通**、**ME Requester 1.5.1**、**34 种 HNN 方块数据模型**、**AE2 终极生态全家桶**、全部 **6 类太空巨构 Create 6.0 电梯**、`63×64×55` **江南环水园林府邸 V7 蓝图** 与 **20 种 ME 无限元件**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

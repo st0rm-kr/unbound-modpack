@@ -4,6 +4,33 @@
 
 ---
 
+## [0.4.46] - 2027-01-01
+
+### 🧂 为村民交易专属调料/食材与经典原版道具补齐可合成配方（共 17 条）
+- **新增配方脚本**（[unbound_villager_trade_recipes.js](overrides/kubejs/server_scripts/unbound_villager_trade_recipes.js)）：全量复用整合包 `#c:...` 统一标签与 `Item.exists` 守卫，覆盖原本必须刷村民才能获取的无配方物品：
+  - **烧烤乐事（Barbeque's Delight）5 种 1 级屠夫专属调料**：
+    - **孜然粉**（`barbequesdelight:cumin_powder`）：`玻璃瓶 + 2× 小麦种子 + #c:foods/pepper_powder + #c:salts`
+    - **辣椒粉**（`barbequesdelight:chili_powder`）：`玻璃瓶 + 2× #c:crops/chili_pepper + #c:salts`
+    - **蜂蜜芥末酱**（`barbequesdelight:honey_mustard_sauce`）：`蜂蜜瓶 + #c:foods/vinegar + 小麦种子 + #c:salts`
+    - **布法罗酱**（`barbequesdelight:buffalo_sauce`）：`玻璃瓶 + #c:crops/chili_pepper + #c:foods/butter + #c:foods/vinegar + #c:crops/garlic`
+    - **烤肉酱**（`barbequesdelight:barbeque_sauce`）：`玻璃瓶 + #c:crops/tomato + #c:foods/vinegar + 糖 + #c:crops/onion`
+  - **赣味乐事（Gan Delight Reborn）7 种村民专属调料与食材**：
+    - **五香粉**（`2×`）：`#c:foods/cinnamon + #c:foods/pepper_powder + #c:crops/chili_pepper + #c:foods/ginger + #c:salts`
+    - **椒盐**（`2×`）：`#c:salts + #c:foods/pepper_powder`
+    - **芝麻**（`4×`）：`小麦种子 + 甜菜种子 + 骨粉`
+    - **香油**（`1×`）：`玻璃瓶 + 2× 芝麻 + #c:foods/cooking_oil`
+    - **陈皮**（`2×`）：熔炉 / 烟熏炉 / 营火烘烤 `#c:fruits/orange`
+    - **莲藕**（`2×`）：`睡莲 + 泥巴 + 骨粉`
+    - **蒜苗**（`2×`）：`#c:crops/garlic + 骨粉`
+  - **原版 Minecraft 村民交易专属经典道具（3 种）**：
+    - **钟**（`minecraft:bell`）：`3× 木棍 + 5× #c:ingots/gold + 1× #c:nuggets/gold`
+    - **鞍**（`minecraft:saddle`）：`5× #c:leathers + 1× #c:ingots/iron + 2× #c:strings`
+    - **地球旗帜图案**（`minecraft:globe_banner_pattern`）：`纸 + 指南针 + 绿宝石`
+- **8GB 实机验证**：
+  - ModMind 构建通过（**316 Mods**），KubeJS `7/6/15` 脚本 0 报错 0 警告，`[UnboundRecipes] Registered 17 villager-trade-only item crafting recipes`，`Added 853 recipes ... with 0 failed recipes`，`[UnboundUnify]` 与 `[UnboundJEI]` 全绿。
+
+---
+
 ## [0.4.45] - 2027-01-01
 
 ### 🔁 打通 Cognition「认知」⇄ 机械动力「液态经验」原生管道双向 20:1 互通（附修复 CEI 灌注机崩服 Bug）
