@@ -11,11 +11,11 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.5.5-blueviolet?style=for-the-badge" alt="Version 0.5.5" />
+  <img src="https://img.shields.io/badge/Version-0.5.6-blueviolet?style=for-the-badge" alt="Version 0.5.6" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-318-ff69b4?style=for-the-badge" alt="318 Mods" />
+  <img src="https://img.shields.io/badge/Mods-319-ff69b4?style=for-the-badge" alt="319 Mods" />
   <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.5.5`**（**星海奇点版 · 318 Mods：全类型创造弹药盒合成 + GeckoLib 自死锁根治 + 高护甲彩色护甲条 + 奇点电动马达 + 黄蜂领域**）：全包 **318 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，已新增 TaCZ **「全类型创造弹药盒」** 后期合成配方（`4× 下界合金锭 + 2× 下界之星 + 2× 钻石块 + 1× 弹药盒`）；通过 `GeckoLibAutoGlowingDeadlockMixin` 彻底根治 **GeckoLib 4.9.6 × Physics Mod** 在发光生物死亡碎块渲染时引发的客户端渲染线程重入自死锁；为 **Detail Armor Bar** 补齐 **>20 高护甲 7 阶彩色多层叠加护甲条 + 左侧精确总护甲数值**（与 Colorful Hearts 风格统一）；修复 `gan_delight_reborn` 遗留在 1.20.1 旧目录导致失效的 **米酒、米粉、米面团、豆浆、碱水粑、油条** 6 条核心配方并打通双米酒 `#c:drinks/rice_wine` 全菜谱互通；在 `unbound_integration` 内自研无应力上限高阶动力方块 **「奇点电动马达（Singularity Electric Motor）」**；实装全新蜜蜂主题巨型蜂巢维度 **「黄蜂领域（The Bumblezone 7.20.5）」**；并包含 **探险家指南针配方简化**、**船体肋骨** 等 4 个轨道/巨构前置方块可量产配方、**22 条机械动力石磨/粉碎轮遗漏粉末/矿石配方**、**Cognition 认知 ⇄ 机械动力液态经验** 管道原生 20:1 双向互通与 ExtendedAE **ME装罐机** 自动灌装；FTB 百科扩展至 **11 章 97 节点**，近期功能模组全量 **100% 简体中文汉化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.5.6`**（**星海神枪版 · 319 Mods：TaCZ 枪械神化联动 AMR + 全类型创造弹药盒 + GeckoLib 死锁根治 + 高护甲彩色护甲条 + 奇点电动马达 + 黄蜂领域**）：全包 **319 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，已实装 **`Apotheosis Modern Ragnarok: Zero 8.2.1`**（内置 `GunsmithLib 7.5.1`），正式打通 **TaCZ 现代枪械 × 神化（Apotheosis）** 养成体系——支持枪械重铸/神话稀有度、宝石镶嵌（含马格南宝石与 17 项核心宝石枪械加成）、后台换弹/大容量/元素弹药等枪械专属词条及 8 种枪械附魔（并开放枪械打上抢夺/时之知识/清道夫/捕捉）；新增 TaCZ **「全类型创造弹药盒」** 后期合成配方（`4× 下界合金锭 + 2× 下界之星 + 2× 钻石块 + 1× 弹药盒`）；通过 `GeckoLibAutoGlowingDeadlockMixin` 彻底根治 **GeckoLib 4.9.6 × Physics Mod** 在发光生物死亡碎块渲染时引发的客户端渲染线程重入自死锁；为 **Detail Armor Bar** 补齐 **>20 高护甲 7 阶彩色多层叠加护甲条 + 左侧精确总护甲数值**（与 Colorful Hearts 风格统一）；修复 `gan_delight_reborn` 6 条核心配方并打通双米酒 `#c:drinks/rice_wine` 全菜谱互通；自研无应力上限 **「奇点电动马达」** 并实装全新蜜蜂维度 **「黄蜂领域（The Bumblezone 7.20.5）」**；FTB 百科扩展至 **11 章 97 节点**，全量 **100% 简体中文汉化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
@@ -219,7 +219,7 @@
 
 ### ⚔️ 装备锻造、现代枪械与 Boss 悬赏
 - **装备与养成**：`Apotheosis`（神化）、`Apothic Enchanting / Spawners / Flux`（通量神化）、`Silent Gear`（寂静装备）、`Simply Swords` + `Simply Cataclysm`、`Protection Pixel`（机素防护动力甲）、`Relics` + `Artifacts` + `RAR-Compat` + `More Curios Slots`（46 格超大饰品墙）、`Modular Golems`、`Better Combat`、`ParCool!`
-- **现代军工与载具**：`TaCZ (Timeless & Classics Guns: Zero)` + **三大精选枪包**（`Applied Armorer` AE2 科幻军械 / `Cyber Armorer` 赛博朋克军械 / `Create Armorer` 蒸汽军械）+ `Curios for Ammo Box`、`LesRaisins Tactical`、`Bullet Armor Enchant`、`Superb Warfare`（卓越战备）
+- **现代军工与载具**：`TaCZ (Timeless & Classics Guns: Zero)` + `Apotheosis Modern Ragnarok: Zero`（TaCZ 枪械神化重铸、词条、宝石与附魔联动）+ **三大精选枪包**（`Applied Armorer` AE2 科幻军械 / `Cyber Armorer` 赛博朋克军械 / `Create Armorer` 蒸汽军械）+ `Curios for Ammo Box`、`LesRaisins Tactical`、`Bullet Armor Enchant`、`Superb Warfare`（卓越战备）
 - **Boss 悬赏与波次试炼**：`L_Ender's Cataclysm`（末世劫）、`Mowzie's Mobs`（莫兹生物）、`Bosses of Mass Destruction`（毁灭巨兽）、`Block Factory's Bosses`、`Gateways to Eternity`（永恒之门 · ATM 同款波次传送门挑战）
 
 ### 🌾 田园美食、生态与载具
