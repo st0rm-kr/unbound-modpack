@@ -11,11 +11,11 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.49-blueviolet?style=for-the-badge" alt="Version 0.4.49" />
+  <img src="https://img.shields.io/badge/Version-0.5.0-blueviolet?style=for-the-badge" alt="Version 0.5.0" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-316-ff69b4?style=for-the-badge" alt="316 Mods" />
+  <img src="https://img.shields.io/badge/Mods-318-ff69b4?style=for-the-badge" alt="318 Mods" />
   <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.49`**（**星海百味版 · 316 Mods：探险家指南针配方简化 + 轨道基站前置可量产 + 粉碎轮粉末补齐**）：全包 **316 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，已将 **探险家指南针** 配方简化为 **`4× 线 + 4× 铁锭 + 1× 指南针`** 并清除易迷惑的套娃重置配方，补齐 **船体肋骨（`unbound:hull_rib`）** 等 4 个轨道/巨构核心前置结构方块的工业合成配方（全系 18 种轨道基站与恒星熔炉核心 100% 可量产），补齐 **22 条机械动力石磨/粉碎轮遗漏配方**（恩特罗粉、破碎奇点粉、寂静装备全系金属粉/矿石、Powah 晶质铀矿、胡椒粉/菅米粉/红薯粉），为 **烧烤乐事、赣味乐事及原版钟/鞍/地球旗帜图案** 补齐 17 条村民专属物品可合成配方，全链路打通 **Cognition 认知（`20 mB = 1 XP`）⇄ 机械动力液态经验（`1 mB = 1 XP`）** 原生管道双向 20:1 无损互通（附 CEI 灌注机崩服修复），将 **「闲手诅咒（`botanypots:idle_hands`）」** 补入 `#minecraft:in_enchanting_table`，修复鼓风机思索动画崩溃，为 ExtendedAE **ME装罐机** 内置 **空玻璃瓶 ⇄ 水瓶** 双向自动灌装与 **181 条 JEI 配方页**，修复 `炉火与丰收` 与 `Easy Brewing 1.3.1` 的药水堆叠冲突，并搭载 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁**；FTB 百科扩展至 **11 章 97 节点**（含 **Unbound 机械与工业设备全览** 独立章），近期功能模组全量 **100% 简体中文汉化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.5.0`**（**星海蜂域版 · 318 Mods：新增黄蜂领域维度 + 蜂蜜桶标签互通**）：全包 **318 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，正式实装全新蜜蜂主题巨型蜂巢维度 **「黄蜂领域（The Bumblezone 7.20.5）」**（向蜂巢/蜂箱投掷末影珍珠即可进入，内含蜂后交易、远古圣所、巨蜂坐骑与专属装备，已完成与机械动力蜂蜜桶的 `#c:buckets/honey` 标签配方互通及 Iris/Voxy 实机维度切换验证）；同时包含 **探险家指南针配方简化**、**船体肋骨（`unbound:hull_rib`）** 等 4 个轨道/巨构前置方块可量产配方、**22 条机械动力石磨/粉碎轮遗漏粉末/矿石配方**、**17 条村民专属调料/道具可合成配方**、**Cognition 认知 ⇄ 机械动力液态经验** 管道原生 20:1 双向互通、**「闲手诅咒」附魔台补全**、ExtendedAE **ME装罐机** 空玻璃瓶⇄水瓶自动灌装与 **184 条 JEI 配方页**；FTB 百科扩展至 **11 章 97 节点**（含 **Unbound 机械与工业设备全览** 独立章），近期功能模组全量 **100% 简体中文汉化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

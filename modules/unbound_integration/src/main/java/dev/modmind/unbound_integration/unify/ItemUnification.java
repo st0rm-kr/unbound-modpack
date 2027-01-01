@@ -391,6 +391,8 @@ public final class ItemUnification {
         tagOnly(inputTag, "c:stones/limestone", List.of("create:limestone", "meadow:limestone"));
         tagOnly(inputTag, "c:storage_blocks/straw", List.of("farmersdelight:straw_bale", "kaleidoscope_cookery:straw_block"));
         tagOnly(inputTag, "c:soaps", List.of("supplementaries:soap", "butchercraft:soap"));
+        // Distinct world fluid blocks (Create liquid honey vs Bumblezone climbable honey fluid); interop via tagOnly
+        tagOnly(inputTag, "c:buckets/honey", List.of("create:honey_bucket", "the_bumblezone:honey_bucket"));
 
         // ===== 5. Duplicate Storage Crates, Bags & Bales (Resolves 35 Exact 3x3 Collisions) =====
         unify(inputTag, outputCanon, "c:storage_blocks/garlic", "dumplings_delight:garlic_crate",

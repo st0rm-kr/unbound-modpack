@@ -2,7 +2,7 @@
   "version": 1,
   "minecraftVersion": "1.21.1",
   "loader": "neoforge",
-  "generatedAt": "2026-12-26T05:28:34.582Z",
+  "generatedAt": "2027-01-01T09:24:41.107Z",
   "mods": [
     {
       "provider": "modrinth",
@@ -113,22 +113,6 @@
       "aliases": []
     },
     {
-      "provider": "curseforge",
-      "projectId": "559313",
-      "versionId": "9483395",
-      "versionName": "2.1.2 for Neoforge 1.21.1",
-      "fileName": "aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar",
-      "sha256": "68f9c2fc354bdaab7ee889f5605852d7d7e54aa9a89db7e556a252fdcebd19b9",
-      "size": 42287,
-      "side": "both",
-      "sources": [
-        "https://edge.forgecdn.net/files/9483/395/aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar"
-      ],
-      "installedAt": "2026-12-27T11:25:00.000Z",
-      "publishedAt": "2026-11-06T23:31:46.46Z",
-      "aliases": []
-    },
-    {
       "provider": "modrinth",
       "projectId": "pNabrMMw",
       "versionId": "2qu7ZbnL",
@@ -149,6 +133,22 @@
         }
       ],
       "publishedAt": "2026-12-13T00:59:58.156Z",
+      "aliases": []
+    },
+    {
+      "provider": "curseforge",
+      "projectId": "559313",
+      "versionId": "9483395",
+      "versionName": "2.1.2 for Neoforge 1.21.1",
+      "fileName": "aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar",
+      "sha256": "68f9c2fc354bdaab7ee889f5605852d7d7e54aa9a89db7e556a252fdcebd19b9",
+      "size": 42287,
+      "side": "both",
+      "sources": [
+        "https://edge.forgecdn.net/files/9483/395/aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar"
+      ],
+      "installedAt": "2026-12-27T11:25:00.000Z",
+      "publishedAt": "2026-11-06T23:31:46.46Z",
       "aliases": []
     },
     {
@@ -2396,6 +2396,22 @@
       ],
       "installedAt": "2026-12-17T15:12:17.780Z",
       "publishedAt": "2026-09-18T10:24:00.867Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
+      "projectId": "DusK80tO",
+      "versionId": "cWb5uNbt",
+      "versionName": "1.3.1+1.21.1-neoforge",
+      "fileName": "easybrewing-1.3.1+1.21.1-neoforge.jar",
+      "sha256": "059fefb4a5d17dc0ee20be14b364c5947ab2b28c0a1087d563671f164f38d654",
+      "size": 142268,
+      "side": "both",
+      "sources": [
+        "https://cdn.modrinth.com/data/DusK80tO/versions/cWb5uNbt/easybrewing-1.3.1%2B1.21.1-neoforge.jar"
+      ],
+      "installedAt": "2026-12-30T15:52:00.000Z",
+      "publishedAt": "2026-06-07T16:07:50.702Z",
       "aliases": []
     },
     {
@@ -5695,6 +5711,22 @@
       "aliases": []
     },
     {
+      "provider": "modrinth",
+      "projectId": "G1hIVOrD",
+      "versionId": "x99nCLTm",
+      "versionName": "3.0.12",
+      "fileName": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+      "size": 484332,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar"
+      ],
+      "installedAt": "2027-01-01T09:24:25.255Z",
+      "publishedAt": "2024-12-08T04:44:13.631452Z",
+      "aliases": []
+    },
+    {
       "provider": "curseforge",
       "projectId": "416294",
       "versionId": "8218748",
@@ -6594,6 +6626,34 @@
     },
     {
       "provider": "modrinth",
+      "projectId": "38tpSycf",
+      "versionId": "vFO7yT81",
+      "versionName": "7.20.5+1.21.1-neoforge",
+      "fileName": "the_bumblezone-7.20.5+1.21.1-neoforge.jar",
+      "sha256": "8ed6f613cba7342c5152d8cc467969b0685c54be0636e7eedc92d17382a1ebc2",
+      "size": 83657022,
+      "side": "unknown",
+      "sources": [
+        "https://cdn.modrinth.com/data/38tpSycf/versions/vFO7yT81/the_bumblezone-7.20.5%2B1.21.1-neoforge.jar"
+      ],
+      "installedAt": "2027-01-01T09:24:41.092Z",
+      "dependencies": [
+        {
+          "provider": "modrinth",
+          "projectId": "Q2OqKxDG",
+          "kind": "optional"
+        },
+        {
+          "provider": "modrinth",
+          "projectId": "G1hIVOrD",
+          "kind": "required"
+        }
+      ],
+      "publishedAt": "2026-12-26T15:51:48.392269Z",
+      "aliases": []
+    },
+    {
+      "provider": "modrinth",
       "projectId": "LQdpBqdS",
       "versionId": "rG10hU1G",
       "versionName": "6.5.4",
@@ -7290,23 +7350,6 @@
         }
       ],
       "publishedAt": "2025-03-06T20:03:51.120Z",
-      "aliases": []
-    },
-    {
-      "provider": "modrinth",
-      "projectId": "DusK80tO",
-      "versionId": "cWb5uNbt",
-      "versionName": "1.3.1+1.21.1-neoforge",
-      "fileName": "easybrewing-1.3.1+1.21.1-neoforge.jar",
-      "sha256": "059fefb4a5d17dc0ee20be14b364c5947ab2b28c0a1087d563671f164f38d654",
-      "size": 142268,
-      "side": "both",
-      "sources": [
-        "https://cdn.modrinth.com/data/DusK80tO/versions/cWb5uNbt/easybrewing-1.3.1%2B1.21.1-neoforge.jar"
-      ],
-      "installedAt": "2026-12-30T15:52:00.000Z",
-      "dependencies": [],
-      "publishedAt": "2026-06-07T16:07:50.702Z",
       "aliases": []
     }
   ]

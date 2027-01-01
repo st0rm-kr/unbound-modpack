@@ -235,6 +235,7 @@ const UNIFY_GROUPS = [
   { tags: ['c:tools/knife', 'c:tools/knives', 'farmersdelight:tools/knives', 'bakery:knives'], tagOnly: ['bakeries:bread_knife', 'bakery:bread_knife'] },
   { tags: ['c:ores/salt'], tagOnly: ['bakeries:salt_ore', 'bakeries:deepslate_salt_ore', 'expandeddelight:salt_ore', 'expandeddelight:deepslate_salt_ore', 'meadow:alpine_salt_ore'] },
   { tags: ['c:ores/lead'], tagOnly: ['superbwarfare:galena_ore', 'superbwarfare:deepslate_galena_ore', 'unbound:galena_ore'] },
+  { tags: ['c:buckets/honey', 'the_bumblezone:buckets/honey'], tagOnly: ['create:honey_bucket', 'the_bumblezone:honey_bucket'] },
 ]
 
 ServerEvents.tags('item', event => {
