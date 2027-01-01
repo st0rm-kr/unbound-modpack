@@ -187,4 +187,30 @@ ServerEvents.recipes(event => {
       C: 'minecraft:compass'
     }).id('explorerscompass:explorers_compass')
   }
+
+  // TaCZ 全类型创造弹药盒：4× 下界合金锭 + 2× 下界之星 + 2× 钻石块 + 1× 任意弹药盒 → 全类型创造弹药盒（无限供应全枪械弹药）
+  if (Item.exists('tacz:ammo_box')) {
+    event.custom({
+      type: 'minecraft:crafting_shaped',
+      category: 'equipment',
+      pattern: [
+        'NSN',
+        'DAD',
+        'NSN'
+      ],
+      key: {
+        N: { tag: 'c:ingots/netherite' },
+        S: { item: 'minecraft:nether_star' },
+        D: { item: 'minecraft:diamond_block' },
+        A: { item: 'tacz:ammo_box' }
+      },
+      result: {
+        id: 'tacz:ammo_box',
+        count: 1,
+        components: {
+          'minecraft:custom_data': '{AllTypeCreative:1b}'
+        }
+      }
+    }).id('unbound:industry/tacz_all_type_creative_ammo_box')
+  }
 })

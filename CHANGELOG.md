@@ -4,6 +4,18 @@
 
 ---
 
+## [0.5.5] - 2027-01-01
+
+### 🔫 新增 TaCZ「全类型创造弹药盒」后期合成配方
+- **新增工作台 3×3 合成配方**（[unbound_industry.js](overrides/kubejs/server_scripts/unbound_industry.js)）：
+  - 配方 ID：`unbound:industry/tacz_all_type_creative_ammo_box`
+  - 材料：四角 **`4× 下界合金锭（#c:ingots/netherite）`** + 上下 **`2× 下界之星（minecraft:nether_star）`** + 左右 **`2× 钻石块（minecraft:diamond_block）`** + 中心 **`1× 任意弹药盒（tacz:ammo_box）`**
+  - 产物：**`1× 全类型创造弹药盒`**（`tacz:ammo_box` + `minecraft:custom_data: "{AllTypeCreative:1b}"`），可直接无限供应所有枪械弹药并装配至饰品弹药盒槽位。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**318 Mods**），KubeJS `7/6/16` 脚本 `0 errors and 0 warnings`、`Added 887 recipes ... with 0 failed recipes`，实机 `/recipe give @s unbound:industry/tacz_all_type_creative_ammo_box` 正常解锁。
+
+---
+
 ## [0.5.4] - 2027-01-01
 
 ### 🧊 根治「GeckoLib × Physics Mod」发光生物死亡触发渲染线程永久自死锁
