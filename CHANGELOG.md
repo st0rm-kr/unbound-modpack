@@ -4,6 +4,28 @@
 
 ---
 
+## [0.4.47] - 2027-01-01
+
+### ⚙️ 补齐机械动力「粉碎轮 / 石磨」遗漏粉末与矿石配方（共 22 条）
+- **新增机械动力粉碎兼容脚本**（[unbound_create_crushing_compat.js](overrides/kubejs/server_scripts/unbound_create_crushing_compat.js)）：全量排查全包 316 个 Mod 后，为以下遗漏的晶体/金属/矿石/食材粉末补齐机械动力配方（严格零冲突，保留 Create 煤炭→染料与 Create: Biotech 煤炭→碳粉等既有配方）：
+  - **AE2 附属晶体 / 奇点磨粉（`create:milling`，石磨 + 粉碎轮双支持，与 Create 原生 AE2 4 种晶体粉一致）**：
+    - **恩特罗水晶（`#c:gems/entro`）→ `1× 恩特罗粉`（`extendedae:entro_dust`）**
+    - **破碎奇点（`advanced_ae:shattered_singularity`）→ `1× 破碎奇点粉`（`advanced_ae:quantum_infused_dust`）**
+  - **寂静装备（Silent Gear）全系金属锭 / 粗矿 / 原矿粉碎（`create:crushing`，彻底告别手工锤子逐个敲粉）**：
+    - 6 种金属锭（`深红铁 / 深红钢 / 烈焰金 / 蔚蓝银 / 蔚蓝琥珀金 / 泰伦钢`）→ `1× 对应金属粉`
+    - 2 种粗矿（`深红粗铁 / 蔚蓝粗银`）→ `1× 金属粉 + 50% 金属粉 + 75% 经验颗粒`
+    - 3 种原矿（`深红铁矿石 / 蔚蓝银矿石 / 圆粒金刚石矿石`）→ `2× 产物 + 概率额外产物 + 经验颗粒`
+  - **Powah 晶质铀矿粉碎（`create:crushing`）**：
+    - 贫矿 / 普通 / 富矿（含深板岩共 6 种）→ `1 / 2 / 4× 粗晶质铀 + 50% 粗晶质铀 + 75% 经验颗粒`
+  - **烹饪 / 作物磨粉（`create:milling`，石磨 + 粉碎轮双支持）**：
+    - **子弹椒**（`mynethersdelight:bullet_pepper`）→ `1× 胡椒粉 + 25% 胡椒粉`（匹配原砧板产出）
+    - **菅米**（`immortalers_delight:travarice`）→ `4× 菅米粉`
+    - **红薯**（`#c:crops/sweet_potato`）→ `1× 红薯粉`（`gan_delight_reborn:sweet_potato_flour`）
+- **8GB 实机验证**：
+  - ModMind 构建通过（**316 Mods**），KubeJS `7/6/16` 脚本 0 报错 0 警告，`[UnboundCrushing] Registered 22 Create milling/crushing compat recipes`，`Added 875 recipes ... with 0 failed recipes`，`[UnboundUnify]` 与 `[UnboundJEI]` 全绿。
+
+---
+
 ## [0.4.46] - 2027-01-01
 
 ### 🧂 为村民交易专属调料/食材与经典原版道具补齐可合成配方（共 17 条）
