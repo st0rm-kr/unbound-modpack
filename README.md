@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.4.48-blueviolet?style=for-the-badge" alt="Version 0.4.48" />
+  <img src="https://img.shields.io/badge/Version-0.4.49-blueviolet?style=for-the-badge" alt="Version 0.4.49" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.4.48`**（**星海百味版 · 316 Mods：轨道基站/巨构前置方块全量可量产 + 粉碎轮粉末补齐 + 村民专属物品可合成**）：全包 **316 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，已补齐 **船体肋骨（`unbound:hull_rib`）** 等 4 个轨道/巨构核心前置结构方块的工业合成配方（彻底打通 **反重力施工场基站** 等全系 18 种轨道基站与 **恒星熔炉核心** 的 AE2 自动量产），补齐 **22 条机械动力石磨/粉碎轮遗漏配方**（恩特罗粉、破碎奇点粉、寂静装备全系金属粉/矿石、Powah 晶质铀矿、胡椒粉/菅米粉/红薯粉），为 **烧烤乐事、赣味乐事及原版钟/鞍/地球旗帜图案** 补齐 17 条村民专属物品可合成配方，全链路打通 **Cognition 认知（`20 mB = 1 XP`）⇄ 机械动力液态经验（`1 mB = 1 XP`）** 原生管道双向 20:1 无损互通（附 CEI 灌注机崩服修复），将 **「闲手诅咒（`botanypots:idle_hands`）」** 补入 `#minecraft:in_enchanting_table`，修复鼓风机思索动画崩溃，为 ExtendedAE **ME装罐机** 内置 **空玻璃瓶 ⇄ 水瓶** 双向自动灌装与 **181 条 JEI 配方页**，修复 `炉火与丰收` 与 `Easy Brewing 1.3.1` 的药水堆叠冲突，并搭载 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁**；FTB 百科扩展至 **11 章 97 节点**（含 **Unbound 机械与工业设备全览** 独立章），近期功能模组全量 **100% 简体中文汉化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.4.49`**（**星海百味版 · 316 Mods：探险家指南针配方简化 + 轨道基站前置可量产 + 粉碎轮粉末补齐**）：全包 **316 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，已将 **探险家指南针** 配方简化为 **`4× 线 + 4× 铁锭 + 1× 指南针`** 并清除易迷惑的套娃重置配方，补齐 **船体肋骨（`unbound:hull_rib`）** 等 4 个轨道/巨构核心前置结构方块的工业合成配方（全系 18 种轨道基站与恒星熔炉核心 100% 可量产），补齐 **22 条机械动力石磨/粉碎轮遗漏配方**（恩特罗粉、破碎奇点粉、寂静装备全系金属粉/矿石、Powah 晶质铀矿、胡椒粉/菅米粉/红薯粉），为 **烧烤乐事、赣味乐事及原版钟/鞍/地球旗帜图案** 补齐 17 条村民专属物品可合成配方，全链路打通 **Cognition 认知（`20 mB = 1 XP`）⇄ 机械动力液态经验（`1 mB = 1 XP`）** 原生管道双向 20:1 无损互通（附 CEI 灌注机崩服修复），将 **「闲手诅咒（`botanypots:idle_hands`）」** 补入 `#minecraft:in_enchanting_table`，修复鼓风机思索动画崩溃，为 ExtendedAE **ME装罐机** 内置 **空玻璃瓶 ⇄ 水瓶** 双向自动灌装与 **181 条 JEI 配方页**，修复 `炉火与丰收` 与 `Easy Brewing 1.3.1` 的药水堆叠冲突，并搭载 **`DungeonsDelightRottenHeartSyncMixin` 线程安全补丁**；FTB 百科扩展至 **11 章 97 节点**（含 **Unbound 机械与工业设备全览** 独立章），近期功能模组全量 **100% 简体中文汉化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
