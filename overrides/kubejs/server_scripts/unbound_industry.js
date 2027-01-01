@@ -127,4 +127,49 @@ ServerEvents.recipes(event => {
     event.shapeless('supplementaries:flax_seeds', ['silentgear:flax_seeds'])
       .id('unbound:industry/flax_seeds_sgear_to_supp')
   }
+
+  // 补齐 Unbound 轨道/巨构核心依赖但原版仅限拆解残骸/建筑获取的结构方块配方，确保全部 18 种轨道基站（含反重力施工场基站）与恒星熔炉核心可 100% 工业量产
+  if (Item.exists('unbound:hull_rib') && Item.exists('unbound:hull_plate')) {
+    event.shaped('4x unbound:hull_rib', [
+      'PIP',
+      'I I',
+      'PIP'
+    ], {
+      P: 'unbound:hull_plate',
+      I: '#c:ingots/iron'
+    }).id('unbound:industry/hull_rib')
+  }
+
+  if (Item.exists('unbound:dark_plating') && Item.exists('unbound:hull_plate')) {
+    event.shaped('4x unbound:dark_plating', [
+      'PDP',
+      'D D',
+      'PDP'
+    ], {
+      P: 'unbound:hull_plate',
+      D: 'minecraft:deepslate_bricks'
+    }).id('unbound:industry/dark_plating')
+  }
+
+  if (Item.exists('unbound:gilded_furnace_bricks')) {
+    event.shaped('4x unbound:gilded_furnace_bricks', [
+      'BGB',
+      'G G',
+      'BGB'
+    ], {
+      B: 'minecraft:deepslate_bricks',
+      G: '#c:ingots/gold'
+    }).id('unbound:industry/gilded_furnace_bricks')
+  }
+
+  if (Item.exists('unbound:gilded_furnace_lamp') && Item.exists('unbound:gilded_furnace_bricks')) {
+    event.shaped('2x unbound:gilded_furnace_lamp', [
+      ' B ',
+      'BLB',
+      ' B '
+    ], {
+      B: 'unbound:gilded_furnace_bricks',
+      L: 'minecraft:glowstone'
+    }).id('unbound:industry/gilded_furnace_lamp')
+  }
 })

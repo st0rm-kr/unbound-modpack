@@ -4,6 +4,20 @@
 
 ---
 
+## [0.4.48] - 2027-01-01
+
+### 🚀 补齐「船体肋骨」等 4 个 Unbound 轨道/巨构前置结构方块合成配方（全量可量产）
+- **根因定位**：`unbound_mega` 的全部 **18 种轨道设施与基站**（含 **反重力施工场基站 `antigrav_pylon`**、护盾穹顶基站、跃迁信标、太空电梯、轨道补给口等）配方均依赖 **`unbound:hull_rib`（船体肋骨）**，而 `unbound:hull_rib` 与 **恒星熔炉核心（`stellar_forge_core`）** 所需的 `unbound:dark_plating`、`unbound:gilded_furnace_bricks`、`unbound:gilded_furnace_lamp` 在 `unbound_pack` 中均无合成配方，导致只能拆解废船残骸/结构、完全无法自动化量产。
+- **新增工业合成配方**（[unbound_industry.js](overrides/kubejs/server_scripts/unbound_industry.js)）：
+  - **船体肋骨（`4× unbound:hull_rib`）**：`4× 蒙皮板（unbound:hull_plate） + 4× 铁锭（#c:ingots/iron）`
+  - **深色舰板（`4× unbound:dark_plating`）**：`4× 蒙皮板（unbound:hull_plate） + 4× 深板岩砖（minecraft:deepslate_bricks）`
+  - **镀金熔炉砖（`4× unbound:gilded_furnace_bricks`）**：`4× 深板岩砖（minecraft:deepslate_bricks） + 4× 金锭（#c:ingots/gold）`
+  - **镀金熔炉灯（`2× unbound:gilded_furnace_lamp`）**：`4× 镀金熔炉砖（unbound:gilded_furnace_bricks） + 1× 荧石（minecraft:glowstone）`
+- **8GB 实机验证**：
+  - ModMind 构建通过（**316 Mods**），KubeJS `7/6/16` 脚本 0 报错 0 警告，`Added 879 recipes ... with 0 failed recipes`，`[UnboundUnify]`、`[UnboundCrushing]`、`[UnboundRecipes]` 与 `[UnboundJEI]` 全绿。
+
+---
+
 ## [0.4.47] - 2027-01-01
 
 ### ⚙️ 补齐机械动力「粉碎轮 / 石磨」遗漏粉末与矿石配方（共 22 条）
