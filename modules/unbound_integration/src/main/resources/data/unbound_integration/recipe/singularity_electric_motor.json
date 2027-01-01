@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BPB",
+    "GMG",
+    "BNB"
+  ],
+  "key": {
+    "B": { "item": "create:brass_casing" },
+    "P": { "item": "create:precision_mechanism" },
+    "G": { "item": "createaddition:gold_spool" },
+    "M": { "item": "createaddition:electric_motor" },
+    "N": { "item": "minecraft:nether_star" }
+  },
+  "result": {
+    "id": "unbound_integration:singularity_electric_motor",
+    "count": 1
+  }
+}

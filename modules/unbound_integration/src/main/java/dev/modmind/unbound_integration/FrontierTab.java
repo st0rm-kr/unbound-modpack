@@ -1,5 +1,6 @@
 package dev.modmind.unbound_integration;
 
+import dev.modmind.unbound_integration.motor.SingularityMotorRegistry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -24,6 +25,8 @@ final class FrontierTab {
         var result = new ArrayList<ResourceLocation>();
         var journal = ResourceLocation.parse(PackJournal.ITEM);
         if (ids.contains(journal)) result.add(journal);
+        var motor = ResourceLocation.parse(SingularityMotorRegistry.FULL_ID);
+        if (ids.contains(motor)) result.add(motor);
         for (String group : GROUPS) {
             ids.stream().filter(id -> group.equals(id.getNamespace()))
                     .sorted(Comparator.comparingInt((ResourceLocation id) -> {

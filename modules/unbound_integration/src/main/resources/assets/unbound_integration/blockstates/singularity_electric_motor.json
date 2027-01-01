@@ -1,0 +1,17 @@
+{
+  "multipart": [
+    { "when": { "facing": "south", "active": "false" }, "apply": { "model": "unbound_integration:block/singularity_electric_motor/block" } },
+    { "when": { "facing": "west",  "active": "false" }, "apply": { "model": "unbound_integration:block/singularity_electric_motor/block", "y": 90 } },
+    { "when": { "facing": "north", "active": "false" }, "apply": { "model": "unbound_integration:block/singularity_electric_motor/block", "y": 180 } },
+    { "when": { "facing": "east",  "active": "false" }, "apply": { "model": "unbound_integration:block/singularity_electric_motor/block", "y": 270 } },
+    { "when": { "facing": "down",  "active": "false" }, "apply": { "model": "unbound_integration:block/singularity_electric_motor/block", "x": 90 } },
+    { "when": { "facing": "up",    "active": "false" }, "apply": { "model": "unbound_integration:block/singularity_electric_motor/block", "x": 270 } },
+
+    { "when": { "facing": "south", "active": "true" },  "apply": { "model": "unbound_integration:block/singularity_electric_motor/block_active" } },
+    { "when": { "facing": "west",  "active": "true" },  "apply": { "model": "unbound_integration:block/singularity_electric_motor/block_active", "y": 90 } },
+    { "when": { "facing": "north", "active": "true" },  "apply": { "model": "unbound_integration:block/singularity_electric_motor/block_active", "y": 180 } },
+    { "when": { "facing": "east",  "active": "true" },  "apply": { "model": "unbound_integration:block/singularity_electric_motor/block_active", "y": 270 } },
+    { "when": { "facing": "down",  "active": "true" },  "apply": { "model": "unbound_integration:block/singularity_electric_motor/block_active", "x": 90 } },
+    { "when": { "facing": "up",    "active": "true" },  "apply": { "model": "unbound_integration:block/singularity_electric_motor/block_active", "x": 270 } }
+  ]
+}
