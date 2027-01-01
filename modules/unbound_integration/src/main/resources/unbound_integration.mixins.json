@@ -15,7 +15,13 @@
     "EnchantmentMenuAccessor", "PlayerEnchantSeedAccessor",
     "PrefabAsyncBuildClearMixin",
     "DungeonsDelightRottenHeartSyncMixin",
-    "ExtendedAeCanerBottleMixin"
+    "ExtendedAeCanerBottleMixin",
+    "CognitionObeliskTankCompatMixin",
+    "CeiConfigurableFluidTankCompatMixin",
+    "CeiInfuserCompatMixin",
+    "CreateBiotechBuddingExperienceCompatMixin",
+    "CreateBiotechEvokerChamberCompatMixin",
+    "CreateBiotechExperiencePumpCompatMixin"
   ],
   "client": ["JournalBox", "JournalChapterMixin", "JournalFrameMixin",
     "JournalSearchMixin", "JournalResultMixin", "JournalScreenMixin", "JournalMemoryMixin",

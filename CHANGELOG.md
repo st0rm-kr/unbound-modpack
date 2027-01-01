@@ -4,6 +4,28 @@
 
 ---
 
+## [0.4.45] - 2027-01-01
+
+### 🔁 打通 Cognition「认知」⇄ 机械动力「液态经验」原生管道双向 20:1 互通（附修复 CEI 灌注机崩服 Bug）
+- **原生管道双向精确换算引擎**（[XpFluidCompat.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/xp/XpFluidCompat.java)、[unbound_integration.mixins.json](modules/unbound_integration/src/main/resources/unbound_integration.mixins.json)）：
+  - 针对 **Cognition 认知流体**（`cognition:cognitium_source`，`20 mB = 1 XP`）与 **机械动力附魔工业 / 生物动力液态经验**（`create_enchantment_industry:experience`，`1 mB = 1 XP`）因换算比例相差 20 倍导致管道无法直连的问题，构建全链路 20:1 守恒换算引擎，内置槽位级余数累加器（`0..19 mB`），即使在机械动力 16 RPM（`8 mB/tick`）低转速泵下也能零卡滞、零损耗、零复制流畅转换：
+    - **认知 → 机械动力机器（管道直连）**：
+      - [CeiConfigurableFluidTankCompatMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/CeiConfigurableFluidTankCompatMixin.java)：CEI **烈焰人附魔室、烈焰人锻造室、经典烈焰人附魔室、经验灯笼** 直接接收管道输入的 `认知`，自动按 `20 mB → 1 mB` 存入 `液态经验`。
+      - [CeiInfuserCompatMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/CeiInfuserCompatMixin.java)：CEI **灌注机（Infuser）** 直接接收管道输入的 `认知` 并按 20:1 存入 `液态经验`。
+      - [CreateBiotechBuddingExperienceCompatMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/CreateBiotechBuddingExperienceCompatMixin.java) & [CreateBiotechEvokerChamberCompatMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/CreateBiotechEvokerChamberCompatMixin.java) & [CreateBiotechExperiencePumpCompatMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/CreateBiotechExperiencePumpCompatMixin.java)：`Create: Biotech` 的 **经验母岩、唤魔者附魔室** 直接接收 `认知` 按 20:1 转换，**经验泵** 可直接从 Cognition 经验方尖碑抽取 `认知`。
+    - **液态经验 → 经验方尖碑（管道直连）**：
+      - [CognitionObeliskTankCompatMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/CognitionObeliskTankCompatMixin.java)：Cognition **经验方尖碑（Experience Obelisk）** 直接接收管道输入的 `create_enchantment_industry:experience`（及 `create_biotech:experience`），严格按 `1 mB → 20 mB` 存入 `认知`。
+- **CEI 原生 DataMap 与工作盆换算配方补齐**：
+  - [experience.json](overrides/kubejs/data/create_enchantment_industry/data_maps/fluid/unit/experience.json)：向 CEI `create_enchantment_industry:unit/experience` DataMap 登记 `cognition:cognitium_source = 20`，让 CEI **打印机、经验舱口、注液器经验修补、开放管道** 全部原生支持 `认知`。
+  - [cognitium_to_experience.json](overrides/kubejs/data/unbound/recipe/mixing/cognitium_to_experience.json)：新增免加热机械动力搅拌配方 `200 mB 认知 → 10 mB 液态经验`，便于在通用流体储罐或 AE2 流体网络中显式转储（与 `经验块` 压榨配方零冲突）。
+- **顺带修复 CEI「灌注机」放置即崩服 Bug**（[CeiInfuserCompatMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/CeiInfuserCompatMixin.java)、[build.gradle](modules/unbound_integration/build.gradle)）：
+  - `Create: Enchantment Industry 2.4.2` 的 `InfuserBlockEntity.updateInfusionStats()` 调用了旧版 3 参 `EnchantmentTableStats.gatherStats(LevelReader, BlockPos, int)`，与包内 `ApothicEnchanting 1.6.4` 的 2 参签名不匹配导致放置灌注机立即抛出 `NoSuchMethodError` 崩服；现通过 `@Redirect` 重定向至 2 参 `gatherStats(LevelReader, BlockPos)` 彻底修复。
+- **8GB 实机 4 组管道端到端验证**：
+  - ModMind 构建通过（**316 Mods**），KubeJS `7/6/14` 脚本 0 报错 0 警告、`[UnboundUnify]` 与 `[UnboundJEI]` 全绿。
+  - 16 RPM（`8 mB/tick`）实机实测全部 4 组链路精确守恒：`经验方尖碑 → 动力泵 → 烈焰人附魔室`（20:1 流畅转换）、`流体储罐 100 mB 液态经验 → 动力泵 → 经验方尖碑`（精确转为 `2000 mB 认知`）、`经验方尖碑 → 生物动力经验泵 → 经验母岩`（20:1 精确注入）、`经验方尖碑 → 动力泵 → 灌注机`（零崩服且 20:1 精确注入）。
+
+---
+
 ## [0.4.44] - 2027-01-01
 
 ### ✨ 允许附魔台（含神化附魔台）直接附出「闲手诅咒」（`botanypots:idle_hands`）
