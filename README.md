@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.5.2-blueviolet?style=for-the-badge" alt="Version 0.5.2" />
+  <img src="https://img.shields.io/badge/Version-0.5.3-blueviolet?style=for-the-badge" alt="Version 0.5.3" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.5.2`**（**星海奇点版 · 318 Mods：自研无应力上限「奇点电动马达」 + 黄蜂领域维度 + 赣味乐事米酒修复互通**）：全包 **318 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，修复了 `gan_delight_reborn` 遗留在 1.20.1 旧目录导致失效的 **米酒、米粉、米面团、豆浆、碱水粑、油条** 6 条核心配方并打通 **饮酒作乐米酒 ⇄ 赣味乐事米酒** `#c:drinks/rice_wine` 标签全菜谱互通；在 `unbound_integration` 内自研全新高阶动力方块 **「奇点电动马达（Singularity Electric Motor）」**（以原电动马达 + 下界之星 + 精密构件升级合成，支持 `-256 ~ +256 RPM` 滚轮调速、红石暂停、**真正无应力上限自动扩容永不过载**、**空载 16 FE/t + 带载按 `1 FE/t = 16 SU` 动态耗电**，任意非轴面直连 FE 供电并自带黑曜石黄铜紫青发光线圈与 Flywheel 旋转半轴）；实装全新蜜蜂主题巨型蜂巢维度 **「黄蜂领域（The Bumblezone 7.20.5）」**（向蜂巢/蜂箱投掷末影珍珠即可进入）；并包含 **探险家指南针配方简化**、**船体肋骨** 等 4 个轨道/巨构前置方块可量产配方、**22 条机械动力石磨/粉碎轮遗漏粉末/矿石配方**、**Cognition 认知 ⇄ 机械动力液态经验** 管道原生 20:1 双向互通与 ExtendedAE **ME装罐机** 空玻璃瓶⇄水瓶自动灌装；FTB 百科扩展至 **11 章 97 节点**，近期功能模组全量 **100% 简体中文汉化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.5.3`**（**星海奇点版 · 318 Mods：高护甲彩色多层护甲条 + 奇点电动马达 + 黄蜂领域维度**）：全包 **318 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，已为 **Detail Armor Bar** 补齐 **>20 高护甲 7 阶彩色多层叠加护甲条 + 左侧精确总护甲数值**（与 Colorful Hearts 风格统一，彻底修复高护甲半空与左侧浮动图标错位）；修复 `gan_delight_reborn` 遗留在 1.20.1 旧目录导致失效的 **米酒、米粉、米面团、豆浆、碱水粑、油条** 6 条核心配方并打通 **饮酒作乐米酒 ⇄ 赣味乐事米酒** `#c:drinks/rice_wine` 全菜谱互通；在 `unbound_integration` 内自研全新高阶动力方块 **「奇点电动马达（Singularity Electric Motor）」**（以原电动马达 + 下界之星 + 精密构件升级合成，支持 `-256 ~ +256 RPM` 滚轮调速、红石暂停、**真正无应力上限自动扩容永不过载**、**空载 16 FE/t + 带载按 `1 FE/t = 16 SU` 动态耗电**）；实装全新蜜蜂主题巨型蜂巢维度 **「黄蜂领域（The Bumblezone 7.20.5）」**（向蜂巢/蜂箱投掷末影珍珠即可进入）；并包含 **探险家指南针配方简化**、**船体肋骨** 等 4 个轨道/巨构前置方块可量产配方、**22 条机械动力石磨/粉碎轮遗漏粉末/矿石配方**、**Cognition 认知 ⇄ 机械动力液态经验** 管道原生 20:1 双向互通与 ExtendedAE **ME装罐机** 空玻璃瓶⇄水瓶自动灌装；FTB 百科扩展至 **11 章 97 节点**，近期功能模组全量 **100% 简体中文汉化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

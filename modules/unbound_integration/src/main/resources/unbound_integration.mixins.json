@@ -30,6 +30,7 @@
     "HandsOnDelightBookSearchMixin", "HandsOnJeiBookmarkLayoutMixin",
     "HandsOnRecipeBookStateMixin", "FramedDoubleBlockModelMixin",
     "CarryOnRenderStabilityMixin", "ShippingBoxTooltipPolishMixin",
-    "PrefabPreviewAutoSinkMixin", "CeiApotheosisPonderFixMixin"],
+    "PrefabPreviewAutoSinkMixin", "CeiApotheosisPonderFixMixin",
+    "DetailArmorBarHighArmorMixin"],
   "injectors": {"defaultRequire": 1}
 }
