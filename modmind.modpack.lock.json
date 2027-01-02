@@ -2,7 +2,7 @@
     "version":  1,
     "minecraftVersion":  "1.21.1",
     "loader":  "neoforge",
-    "generatedAt":  "2027-01-01T15:14:41.467Z",
+    "generatedAt":  "2027-01-02T04:24:59.833Z",
     "mods":  [
                  {
                      "provider":  "modrinth",
@@ -259,6 +259,24 @@
                                           }
                                       ],
                      "publishedAt":  "2026-11-01T20:08:27.519Z",
+                     "aliases":  [
+
+                                 ]
+                 },
+                 {
+                     "provider":  "curseforge",
+                     "projectId":  "966582",
+                     "versionId":  "10661472",
+                     "versionName":  "apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0_hotfix-8.2.1.jar",
+                     "fileName":  "apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0_hotfix-8.2.1.jar",
+                     "sha256":  "320f6004ac72a4b0a93782fe4ef7827cb4c318358841afa1b441555d60aba808",
+                     "size":  2878860,
+                     "side":  "both",
+                     "sources":  [
+                                     "https://mediafilez.forgecdn.net/files/10661/472/apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0_hotfix-8.2.1.jar"
+                                 ],
+                     "installedAt":  "2027-01-01T15:14:41.455Z",
+                     "publishedAt":  "2026-12-27T00:00:00.000Z",
                      "aliases":  [
 
                                  ]
@@ -7968,18 +7986,18 @@
                  },
                  {
                      "provider":  "curseforge",
-                     "projectId":  "966582",
-                     "versionId":  "10661472",
-                     "versionName":  "apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0_hotfix-8.2.1.jar",
-                     "fileName":  "apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0_hotfix-8.2.1.jar",
-                     "sha256":  "320f6004ac72a4b0a93782fe4ef7827cb4c318358841afa1b441555d60aba808",
-                     "size":  2878860,
+                     "projectId":  "1430192",
+                     "versionId":  "10789806",
+                     "versionName":  "createcybernetics-0.5.4-neoforge-1.21.1-HOTFIX.jar",
+                     "fileName":  "createcybernetics-0.5.4-neoforge-1.21.1-HOTFIX.jar",
+                     "sha256":  "be621f3c4c21e95edd54d0701d65f065dbffca466a9c1380d0a273c37a3dc992",
+                     "size":  57522157,
                      "side":  "both",
                      "sources":  [
-                                     "https://mediafilez.forgecdn.net/files/10661/472/apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0_hotfix-8.2.1.jar"
+                                     "https://mediafilez.forgecdn.net/files/10789/806/createcybernetics-0.5.4-neoforge-1.21.1-HOTFIX.jar"
                                  ],
-                     "installedAt":  "2027-01-01T15:14:41.455Z",
-                     "publishedAt":  "2026-12-27T00:00:00.000Z",
+                     "installedAt":  "2027-01-02T04:24:59.827Z",
+                     "publishedAt":  "2027-01-01T05:49:28.353Z",
                      "aliases":  [
 
                                  ]

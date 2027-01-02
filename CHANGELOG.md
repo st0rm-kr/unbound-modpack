@@ -4,6 +4,23 @@
 
 ---
 
+## [0.5.7] - 2027-01-02
+
+### 🦾 新增「Cybernetics（赛博义体）」100+ 机械义体改造系统 + 100% 简体中文补译
+- **新增模组**（**319 → 320 Mods**）：
+  - 安装 **`Cybernetics 0.5.4-HOTFIX`**（`createcybernetics-0.5.4-neoforge-1.21.1-HOTFIX.jar`，零新增前置），原生兼容本包 **Create 6.0 / Create: Enchantment Industry / Corpse / JEI / Better Combat**。
+  - **核心玩法**：新增 **100+ 种全身器官与肢体义体**（斯安威斯坦子弹时间、螳螂刀、网络接入仓 & 快速破解、气动小腿、光学义眼、各类生物/机械内脏与表皮强化）、**全身义体转化（FBC）模型覆盖**、**工程台（Engineering Table）**、野外**义体诊所与义体医生（Ripper）**、后期**自动机械手术舱（Robosurgeon + Surgery Chamber）**、**人性值（Humanity）与赛博精神病系统**、**网络空间（Cyberspace）** 与赛博敌人/重锤 Boss（Smasher），全部 **13 种义体专属附魔**已原生纳入附魔台池。
+- **全量简体中文补译**（[zh_cn.json](modules/unbound_integration/src/main/resources/assets/createcybernetics/lang/zh_cn.json)）：
+  - 针对原 Mod 0.5.4 版本缺失的 **653 条**新版本文本（含新增物品、工具提示、微程序/宏程序、GUI、HUD、13 种附魔、属性、进度及 6 篇游戏内数据芯片教程文档）完成全量简体中文翻译与占位符一致性校验，覆盖率达 **1,769 / 1,769（100%）**。
+- **全包重复物品审计**：
+  - 全量扫描 319 个已有模组与自研模块，确认全包无其他钛矿/钛锭/钛板冲突，且义体铜线（`component_wiring`）与骨锯（`bone_saw`）均具独立配方与机制，**无重复原料需额外四层合并**；现有四层统一规则同时自动兼容改写其 3 处通用配方输入。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**320 Mods**），`modmind.modpack.lock.json` 校验通过（`313/313` 零冲突）。
+  - 8GB 实机测试会话加载零报错：KubeJS `7/6/16` 脚本 `0 errors and 0 warnings`、`Added 887 recipes ... with 0 failed recipes`、`[UnboundUnify]`（`2416` 输入 / `409` 输出）与 `[UnboundJEI]`（`184` ME 装罐机配方）正常。
+  - 实机获取并放置 `engineering_table`、`surgery_chamber`、`robosurgeon`、`titaniumingot`、`netherite_qpu`，验证玩家人性值属性 `createcybernetics:humanity = 100.0` 生效正常。
+
+---
+
 ## [0.5.6] - 2027-01-01
 
 ### 🔫 新增「神化：现代诸神黄昏（Apotheosis Modern Ragnarok: Zero）」打通 TaCZ 枪械神化养成
