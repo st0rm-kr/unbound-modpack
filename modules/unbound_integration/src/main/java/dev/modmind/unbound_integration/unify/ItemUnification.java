@@ -271,8 +271,7 @@ public final class ItemUnification {
         unify(inputTag, outputCanon, "c:tea_leaves/dried", "kaleidoscope_cookery:dried_tea_leaves",
                 List.of("bountifulfares:dried_tea_leaves"));
 
-        // Flax seeds & Rope: tag-only interop (distinct planting/block mechanics preserved)
-        tagOnly(inputTag, "c:seeds/flax", List.of("supplementaries:flax_seeds", "silentgear:flax_seeds"));
+        // Rope: tag-only interop (distinct planting/block mechanics preserved)
         tagOnly(inputTag, "c:ropes", List.of("farmersdelight:rope", "supplementaries:rope", "farm_and_charm:rope"));
 
         // ===== 3. Seafood & Meat Ingredients =====
@@ -366,8 +365,6 @@ public final class ItemUnification {
                 List.of("createbigcannons:steel_ingot"));
         unify(inputTag, outputCanon, "c:storage_blocks/steel", "superbwarfare:steel_block",
                 List.of("createbigcannons:steel_block"));
-        unify(inputTag, outputCanon, "c:ingots/bronze", "createbigcannons:bronze_ingot",
-                List.of("silentgear:bronze_ingot"));
         unify(inputTag, outputCanon, "c:dusts/iron", "unbound:iron_dust",
                 List.of("superbwarfare:iron_powder"));
         unify(inputTag, outputCanon, "c:ingots/lead", "unbound:lead_ingot",
@@ -382,9 +379,6 @@ public final class ItemUnification {
                 List.of("hybrid_aquatic:sulfur"));
 
         // Tag-only interop for materials with distinct crafting roles
-        tagOnly(inputTag, "c:rods/iron", List.of("createaddition:iron_rod", "silentgear:iron_rod"));
-        tagOnly(inputTag, "c:leather_scraps", List.of("butchercraft:leather_scrap", "silentgear:leather_scrap"));
-        tagOnly(inputTag, "c:sinews", List.of("butchercraft:sinew", "silentgear:sinew"));
         tagOnly(inputTag, "c:cuttlebones", List.of("hybrid_aquatic:cuttlebone", "unbound:cuttlebone"));
         tagOnly(inputTag, "c:ices/dry", List.of("powah:dry_ice", "unbound:dry_ice"));
         tagOnly(inputTag, "c:storage_blocks/uraninite", List.of("powah:uraninite_block", "unbound:uraninite_block"));

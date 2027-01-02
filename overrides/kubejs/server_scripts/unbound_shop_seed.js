@@ -201,8 +201,6 @@ function seedUnboundMarket(server) {
       ['createcafe:cassava_seeds', 4, 30],
       ['bakeries:taro', 4, 25],
       ['supplementaries:flax_seeds', 4, 25],
-      ['silentgear:flax_seeds', 4, 25],
-      ['silentgear:fluffy_seeds', 4, 35],
       ['immortalers_delight:alfalfa_seeds', 4, 35],
       ['immortalers_delight:gelpitaya_seeds', 4, 40],
       ['immortalers_delight:himekaido_seed', 4, 40],
@@ -251,7 +249,6 @@ function seedUnboundMarket(server) {
       ['meadow:alpine_birch_sapling', 2, 35],
       ['meadow:pine_sapling', 2, 35],
       ['meadow:yellow_pine_sapling', 2, 35],
-      ['silentgear:netherwood_sapling', 2, 75],
 
       // 全包厨具大全（农夫/森罗/烹饪乐事/懒人厨房/酿酒/烘焙/屠宰/茶饮/异域厨具）
       ['farmersdelight:stove', 1, 70],

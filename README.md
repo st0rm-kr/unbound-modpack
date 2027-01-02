@@ -11,11 +11,11 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.5.7-blueviolet?style=for-the-badge" alt="Version 0.5.7" />
+  <img src="https://img.shields.io/badge/Version-0.5.8-blueviolet?style=for-the-badge" alt="Version 0.5.8" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Mods-320-ff69b4?style=for-the-badge" alt="320 Mods" />
+  <img src="https://img.shields.io/badge/Mods-317-ff69b4?style=for-the-badge" alt="317 Mods" />
   <img src="https://img.shields.io/badge/Foods-3077%2B%20Dishes-ff8c00?style=for-the-badge" alt="3077+ Dishes" />
   <img src="https://img.shields.io/badge/Quests-227%20Nodes%20%2B%20FTB%20Wiki-00bfff?style=for-the-badge" alt="227 Quest Nodes + FTB Wiki" />
   <img src="https://img.shields.io/badge/Self--Authored%20Mods-5-ff7f50?style=for-the-badge" alt="5 Self-Authored Mods" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.5.7`**（**赛博义体版 · 320 Mods：Cybernetics 机械义体改造 + TaCZ 神化联动 AMR + 全类型创造弹药盒 + GeckoLib 死锁根治 + 高护甲彩色护甲条 + 奇点电动马达 + 黄蜂领域**）：全包 **320 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,335 件商行商品**，已实装 **`Cybernetics 0.5.4-HOTFIX`**（100+ 赛博义体植入物、斯安威斯坦、螳螂刀、网络破解、FBC 全身义体转化、义体诊所/自动手术舱、人性值与网络空间，并补齐 653 条缺失词条至 **100% 简体中文**）；实装 **`Apotheosis Modern Ragnarok: Zero 8.2.1`**，正式打通 **TaCZ 现代枪械 × 神化（Apotheosis）** 养成体系（枪械重铸、神话词条、马格南宝石与 8 种枪械附魔）；新增 TaCZ **「全类型创造弹药盒」** 后期合成配方；根治 **GeckoLib 4.9.6 × Physics Mod** 发光生物死亡渲染线程自死锁；为 **Detail Armor Bar** 补齐 **>20 高护甲 7 阶彩色多层叠加护甲条 + 左侧总护甲数值**；自研无应力上限 **「奇点电动马达」** 并实装蜜蜂维度 **「黄蜂领域（The Bumblezone 7.20.5）」**；FTB 百科扩展至 **11 章 97 节点**，全量 **100% 简体中文汉化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.5.8`**（**赛博神兵版 · 317 Mods：精简移除寂静装备 + FTB「武器、装备与赛博义体」10 节点全攻略 + Cybernetics 赛博义体 + TaCZ 神化联动 AMR**）：全包 **317 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,332 件商行商品**，已精简移除繁琐的 `Silent Gear / Silent Lib / Silent Gear Catalog` 并彻底清理全部脚本/矿石模型/日志引用（实测既有存档无缝兼容）；FTB 百科扩展至 **12 章 107 节点**，新增 **「武器、装备与赛博义体」** 深度章节手把手详解 Simply Swords、末世劫神兵、神化附魔/重铸、**Cybernetics 100+ 赛博义体改造**（100% 简体中文）、**TaCZ × AMR 枪械神化与全类型创造弹药盒**、机素动力甲（>20 护甲 7 阶彩色护甲条）与 46 格饰品墙；同步包含 GeckoLib 死亡渲染死锁根治、无应力上限自研 **「奇点电动马达」** 与蜜蜂维度 **「黄蜂领域（The Bumblezone 7.20.5）」**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
@@ -79,9 +79,9 @@
 2. **六座独一无二的硬科幻多层巨构** — 告别千篇一律的方块盒子！每座巨构（近地双环星港、戴森聚能塔、虫洞裂隙锚塔、恒星奇点熔炉、地幔穿刺钻井、轨道采集港）均拥有专属垂直分区（指挥区、生活区、观景区、能源/钻探核心、开放式星舰停机坪），支持全服联机协同共建。
 3. **宜居环世界维度 & 星舰自由起降** — 原创无刷怪干扰的超级宜居环世界维度，完整接入 Unbound 航天体系：驾驶星舰冲出天穹即可直入太阳系，在深空中回望环绕恒星的宏伟巨环，随时自由泊回。
 4. **自研量子磁悬浮电梯** — 专为多层空间站与垂直基地打造：垂直对齐自动组网（±128 格），站立按空格/潜行丝滑升降，右键弹出极简数字楼层盘一键直达，附带平滑升降动画与专属光效 HUD。
-5. **双体系任务与百科引导（「无垠日志」22 章节 227 节点 + 「FTB 模组百科」9 章节 76 词条）** — **FTB 任务书**提供完全零前置、零门槛的大模组分类玩法指南（随时可查神化/寂静/汤姆存储/机械动力生物科技/永恒之门/TaCZ/太空巨构怎么玩，不发奖励）；**无垠日志**则收编全包主线成长树、全部任务奖励与全服巨构进度追踪，内置 JEI 配方直达与拼音首字母搜索。
+5. **双体系任务与百科引导（「无垠日志」22 章节 227 节点 + 「FTB 模组百科」12 章节 107 词条）** — **FTB 任务书**提供完全零前置、零门槛的大模组分类玩法指南（随时可查机械动力/AE2/神化/Simply Swords/赛博义体/TaCZ 枪械神化/Unbound 机器/太空巨构怎么玩，不发奖励）；**无垠日志**则收编全包主线成长树、全部任务奖励与全服巨构进度追踪，内置 JEI 配方直达与拼音首字母搜索。
 6. **极致画质管线（Voxy 超远视距 + 四大深空适配光影 + DLSS）** — 独家打通 **Iris 光影 + Voxy 超远 LOD 视距 + Unbound 深空宇宙天空 + NVIDIA DLSS / 帧生成** 协同渲染，在太空站也能开光影欣赏璀璨银河与戴森球，无残影无穿模。
-7. **完整科技 × 战斗 × 生活闭环** — 机械动力 6.0 全家桶（含生物科技、蒸汽铁轨、工厂物流、附魔工业、Applied Create 应力并网）、AE2 + ExtendedAE + AdvancedAE + MEGA Cells + AE2 MEGA Things + AEInfinityBooster + Polymorphic Energistics + Powah + Flux Networks、神化 + 寂静装备 + 46 格超大饰品墙、TaCZ + 三大科幻/蒸汽/赛博枪包、永恒之门波次挑战、末世劫/莫兹/毁灭巨兽全套 Boss 与十余款美食乐事拓展。
+7. **完整科技 × 战斗 × 生活闭环** — 机械动力 6.0 全家桶（含生物科技、蒸汽铁轨、工厂物流、附魔工业、Applied Create 应力并网）、AE2 + ExtendedAE + AdvancedAE + MEGA Cells + AE2 MEGA Things + AEInfinityBooster + Polymorphic Energistics + Powah + Flux Networks、神化 + Cybernetics 赛博义体 + Simply Swords/Cataclysm + 46 格超大饰品墙、TaCZ × AMR 枪械神化 + 三大科幻/蒸汽/赛博枪包、永恒之门波次挑战、末世劫/莫兹/毁灭巨兽全套 Boss 与十余款美食乐事拓展。
 
 ---
 
@@ -195,7 +195,7 @@
 ## 🧭 双轨引导：无垠日志 × FTB 模组百科
 
 整合包提供清晰分工的双轨引导体验，新手老手各取所需：
-- **📖 FTB 任务书（零前置模组百科 · 4 大分组 · 9 章节 · 76 篇玩法指南）**：打开背包点击左上角 FTB 书本图标即可随时查阅，**完全零前置解锁**，逐章介绍机械动力与生物科技、汤姆简易存储、AE2、神化、寂静装备、TaCZ 军工、永恒之门与自研太空巨构的上手与进阶玩法（**不发放奖励**，纯粹作为百科手册使用）；
+- **📖 FTB 任务书（零前置模组百科 · 4 大分组 · 12 章节 · 107 篇玩法指南）**：打开背包点击左上角 FTB 书本图标即可随时查阅，**完全零前置解锁**，逐章介绍机械动力与生物科技、汤姆简易存储、AE2、神化、武器/装备与赛博义体、TaCZ 枪械神化、Unbound 全系机器、永恒之门与自研太空巨构的上手与进阶玩法（**不发放奖励**，纯粹作为百科手册使用）；
 - **🌌 无垠日志（22 大章节 · 227 任务节点 + 全部任务奖励）**：进服即赠 **「无垠日志」** 与 **「星辰日志」**，收编整合包完整主线成长路线与**全部里程碑奖励**，并内置全服「巨构」进度页实时查看六大巨构期数、缺料清单、进入方式与贡献榜；
 - **🔍 全包中文体验**：内置 **JECharacters 拼音首字母搜索**、完整中文本地化及自研汉化补丁，按需点击任意节点即可一键跳转 JEI 配方或固定在屏幕左上角追踪。
 
@@ -218,7 +218,7 @@
 - **数字物流与能源**：`Applied Energistics 2`、`ExtendedAE`、`AdvancedAE`（量子电脑、高级样板供应器与量子护甲）、`Applied Create`（AE2 × Create 6.0 应力存储、ME 变速箱与动力合成器样板供应器）、`MEGA Cells`（1M~256M 超大容量元件、散装元件与巨型合成 CPU）、`AE2 Things` + `AE2 MEGA Things`（1k~256M 无类型上限 DISK 驱动盘）、`AEInfinityBooster`（全图与跨维度无线增幅卡）、`Polymorphic Energistics`（ME 终端多态配方切换）、`AE2WTLib`（无线通用终端）、`Tom's Simple Storage`（汤姆的简易存储 · 休闲零门槛过渡仓储）、`Powah`、`Flux Networks`、`Functional Storage`、`Sophisticated Backpacks / Storage`、`Pipez`、`Cobblegen Galore`、`Hostile Neural Networks`、`SecurityCraft`
 
 ### ⚔️ 装备锻造、现代枪械与 Boss 悬赏
-- **装备与养成**：`Apotheosis`（神化）、`Apothic Enchanting / Spawners / Flux`（通量神化）、`Cybernetics`（100+ 赛博机械义体改造、FBC 全身义体、快速破解与网络空间）、`Silent Gear`（寂静装备）、`Simply Swords` + `Simply Cataclysm`、`Protection Pixel`（机素防护动力甲）、`Relics` + `Artifacts` + `RAR-Compat` + `More Curios Slots`（46 格超大饰品墙）、`Modular Golems`、`Better Combat`、`ParCool!`
+- **装备与养成**：`Apotheosis`（神化）、`Apothic Enchanting / Spawners / Flux`（通量神化）、`Cybernetics`（100+ 赛博机械义体改造、FBC 全身义体、快速破解与网络空间）、`Simply Swords` + `Simply Cataclysm`、`Protection Pixel`（机素防护动力甲）、`Relics` + `Artifacts` + `RAR-Compat` + `More Curios Slots`（46 格超大饰品墙）、`Modular Golems`、`Better Combat`、`ParCool!`
 - **现代军工与载具**：`TaCZ (Timeless & Classics Guns: Zero)` + `Apotheosis Modern Ragnarok: Zero`（TaCZ 枪械神化重铸、词条、宝石与附魔联动）+ **三大精选枪包**（`Applied Armorer` AE2 科幻军械 / `Cyber Armorer` 赛博朋克军械 / `Create Armorer` 蒸汽军械）+ `Curios for Ammo Box`、`LesRaisins Tactical`、`Bullet Armor Enchant`、`Superb Warfare`（卓越战备）
 - **Boss 悬赏与波次试炼**：`L_Ender's Cataclysm`（末世劫）、`Mowzie's Mobs`（莫兹生物）、`Bosses of Mass Destruction`（毁灭巨兽）、`Block Factory's Bosses`、`Gateways to Eternity`（永恒之门 · ATM 同款波次传送门挑战）
 

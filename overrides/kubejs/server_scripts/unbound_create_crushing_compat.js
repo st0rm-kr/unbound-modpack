@@ -46,58 +46,7 @@ ServerEvents.recipes(event => {
   ], 200)
 
   // =========================================================================
-  // 2. 寂静装备（Silent Gear）全系金属锭 / 粗矿 / 原矿粉碎（粉碎轮专属，替代手工锤子敲粉）
-  // =========================================================================
-  const sgIngotDusts = [
-    ['crimson_iron', 'silentgear:crimson_iron_ingot', 'silentgear:crimson_iron_dust'],
-    ['crimson_steel', 'silentgear:crimson_steel_ingot', 'silentgear:crimson_steel_dust'],
-    ['blaze_gold', 'silentgear:blaze_gold_ingot', 'silentgear:blaze_gold_dust'],
-    ['azure_silver', 'silentgear:azure_silver_ingot', 'silentgear:azure_silver_dust'],
-    ['azure_electrum', 'silentgear:azure_electrum_ingot', 'silentgear:azure_electrum_dust'],
-    ['tyrian_steel', 'silentgear:tyrian_steel_ingot', 'silentgear:tyrian_steel_dust']
-  ]
-  sgIngotDusts.forEach(entry => {
-    addCrushing('sg_' + entry[0] + '_dust_from_ingot', { tag: 'c:ingots/' + entry[0] }, [
-      { id: entry[2], count: 1 }
-    ], 150, [entry[1]])
-  })
-
-  // 寂静装备粗矿 → 金属粉（1.5x 期望产出 + 经验颗粒）
-  addCrushing('sg_raw_crimson_iron', { tag: 'c:raw_materials/crimson_iron' }, [
-    { id: 'silentgear:crimson_iron_dust', count: 1 },
-    { id: 'silentgear:crimson_iron_dust', count: 1, chance: 0.5 },
-    { id: 'create:experience_nugget', count: 1, chance: 0.75 }
-  ], 350, ['silentgear:raw_crimson_iron'])
-
-  addCrushing('sg_raw_azure_silver', { tag: 'c:raw_materials/azure_silver' }, [
-    { id: 'silentgear:azure_silver_dust', count: 1 },
-    { id: 'silentgear:azure_silver_dust', count: 1, chance: 0.5 },
-    { id: 'create:experience_nugget', count: 1, chance: 0.75 }
-  ], 350, ['silentgear:raw_azure_silver'])
-
-  // 寂静装备原矿 → 金属粉 / 圆粒金刚石
-  addCrushing('sg_crimson_iron_ore', { tag: 'c:ores/crimson_iron' }, [
-    { id: 'silentgear:crimson_iron_dust', count: 2 },
-    { id: 'silentgear:crimson_iron_dust', count: 1, chance: 0.25 },
-    { id: 'create:experience_nugget', count: 1, chance: 0.75 },
-    { id: 'minecraft:netherrack', count: 1, chance: 0.125 }
-  ], 350, ['silentgear:crimson_iron_ore'])
-
-  addCrushing('sg_azure_silver_ore', { tag: 'c:ores/azure_silver' }, [
-    { id: 'silentgear:azure_silver_dust', count: 2 },
-    { id: 'silentgear:azure_silver_dust', count: 1, chance: 0.25 },
-    { id: 'create:experience_nugget', count: 1, chance: 0.75 },
-    { id: 'minecraft:end_stone', count: 1, chance: 0.125 }
-  ], 350, ['silentgear:azure_silver_ore'])
-
-  addCrushing('sg_bort_ore', { tag: 'c:ores/bort' }, [
-    { id: 'silentgear:bort', count: 2 },
-    { id: 'silentgear:bort', count: 1, chance: 0.5 },
-    { id: 'create:experience_nugget', count: 1, chance: 0.75 }
-  ], 350, ['silentgear:bort_ore'])
-
-  // =========================================================================
-  // 3. Powah 晶质铀矿粉碎（贫矿 / 普通 / 富矿，含深板岩变体）
+  // 2. Powah 晶质铀矿粉碎（贫矿 / 普通 / 富矿，含深板岩变体）
   // =========================================================================
   const powahOres = [
     ['uraninite_ore_poor', 'powah:uraninite_ore_poor', 1, 'minecraft:cobblestone'],

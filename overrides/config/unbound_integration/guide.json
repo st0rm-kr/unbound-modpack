@@ -155,7 +155,7 @@
                      },
                      {
                          "id":  "arsenal",
-                         "title":  "神装锻造 · 神化与寂静",
+                         "title":  "神装锻造 · 神化与义体",
                          "icon":  "apotheosis:reforging_table",
                          "color":  "#F38BFF",
                          "x":  92,
@@ -183,7 +183,7 @@
                       "id":  "prologue.welcome",
                       "chapter":  "prologue",
                       "title":  "双书在手，开局不迷路",
-                      "description":  "欢迎来到无垠整合包！进服送的两本书各有分工：这本「无垠日志」带你串起全包 240+ 个模组的主线、机械动力与铁路物流、神化与寂静锻造、TaCZ 枪械军工、陆空载具、Boss 悬赏与太空巨构（含环世界与量子电梯）；另一本「星辰日志」专注 Unbound 原生的观星与航天进程。JEI 已内置拼音首字母搜索，Voxy 提供超远视距渲染。看中哪个节点直接点「追踪」，关掉界面也能在屏幕左上角盯进度。",
+                      "description":  "欢迎来到无垠整合包！进服送的两本书各有分工：这本「无垠日志」带你串起全包 240+ 个模组的主线、机械动力与铁路物流、神化锻造与赛博义体、TaCZ 枪械军工、陆空载具、Boss 悬赏与太空巨构（含环世界与量子电梯）；另一本「星辰日志」专注 Unbound 原生的观星与航天进程。JEI 已内置拼音首字母搜索，Voxy 提供超远视距渲染。看中哪个节点直接点「追踪」，关掉界面也能在屏幕左上角盯进度。",
                       "icon":  "unbound_integration:unbound_journal",
                       "x":  0,
                       "y":  0,
@@ -6776,11 +6776,11 @@
                                 ]
                   },
                   {
-                      "id":  "arsenal.silent_gear",
+                      "id":  "arsenal.cybernetics_start",
                       "chapter":  "arsenal",
-                      "title":  "寂静装备：零炉子自由拼装",
-                      "description":  "「寂静装备（Silent Gear）」是更轻快的模块化锻造体系：无需烧炼炉，直接制作蓝图纸和部件蓝图就能在工作台自由拼装武士刀、双刃剑、工具与护甲，支持几乎所有模组金属并在合金炉中配制高阶合金，后期部件还能随时替换升级。",
-                      "icon":  "silentgear:alloy_forge",
+                      "title":  "赛博义体：工程台与义体诊所",
+                      "description":  "「赛博义体（Cybernetics）」提供 100+ 种全身器官与机械肢体改造：先开采医用钛矿并合成工程台拆装义体蓝图，再寻找野外义体诊所向义体医生（Ripper）交易刷高信任度并安装你的第一批植入体！",
+                      "icon":  "createcybernetics:engineering_table",
                       "x":  0,
                       "y":  92,
                       "scope":  "personal",
@@ -6794,44 +6794,39 @@
                       "goals":  [
                                     {
                                         "type":  "item",
-                                        "id":  "silentgear:blueprint_paper",
-                                        "count":  4
+                                        "id":  "createcybernetics:engineering_table",
+                                        "count":  1
                                     },
                                     {
                                         "type":  "item",
-                                        "id":  "silentgear:alloy_forge",
-                                        "count":  1
+                                        "id":  "createcybernetics:titaniumingot",
+                                        "count":  4
                                     }
                                 ],
                       "rewards":  [
                                       {
                                           "type":  "item",
-                                          "id":  "silentgear:guide_book",
-                                          "amount":  1
-                                      },
-                                      {
-                                          "type":  "item",
-                                          "id":  "silentgear:crimson_iron_ingot",
-                                          "amount":  4
+                                          "id":  "createcybernetics:titaniumingot",
+                                          "amount":  8
                                       }
                                   ],
                       "links":  [
                                     {
                                         "type":  "jei",
-                                        "id":  "silentgear:blueprint_paper"
+                                        "id":  "createcybernetics:engineering_table"
                                     },
                                     {
                                         "type":  "jei",
-                                        "id":  "silentgear:alloy_forge"
+                                        "id":  "createcybernetics:titaniumingot"
                                     }
                                 ]
                   },
                   {
-                      "id":  "arsenal.silent_starlight",
+                      "id":  "arsenal.cybernetics_surgery",
                       "chapter":  "arsenal",
-                      "title":  "材料评级与星光赋能",
-                      "description":  "想把寂静装备的面板榨到极致？先用材料评级机配合催化剂把金属刷到 S/MAX 评级，再放入星光充能器灌注星辉能量，做出的武器和防具再丢进神化重铸台打满 4 孔宝石，伤害与护甲直接爆表。",
-                      "icon":  "silentgear:starlight_charger",
+                      "title":  "自动手术舱与全身改造（FBC）",
+                      "description":  "在下界要塞、猪灵堡垒或试炼密室取得下界合金量子处理器后，即可合成自动手术机（Robosurgeon）并放置在手术舱顶部，实现全自主随时换装斯安威斯坦、螳螂刀、网络接入仓与 FBC 全身义体——注意控制人性值防止赛博精神病！",
+                      "icon":  "createcybernetics:robosurgeon",
                       "x":  124,
                       "y":  92,
                       "scope":  "personal",
@@ -6839,36 +6834,36 @@
                       "milestone":  false,
                       "hidden":  false,
                       "requires":  [
-                                       "arsenal.silent_gear"
+                                       "arsenal.cybernetics_start"
                                    ],
                       "mode":  "any",
                       "goals":  [
                                     {
                                         "type":  "item",
-                                        "id":  "silentgear:material_grader",
+                                        "id":  "createcybernetics:robosurgeon",
                                         "count":  1
                                     },
                                     {
                                         "type":  "item",
-                                        "id":  "silentgear:starlight_charger",
+                                        "id":  "createcybernetics:surgery_chamber",
                                         "count":  1
                                     }
                                 ],
                       "rewards":  [
                                       {
                                           "type":  "item",
-                                          "id":  "minecraft:glowstone_dust",
-                                          "amount":  16
+                                          "id":  "createcybernetics:neuropozyne_autoinjector",
+                                          "amount":  2
                                       }
                                   ],
                       "links":  [
                                     {
                                         "type":  "jei",
-                                        "id":  "silentgear:material_grader"
+                                        "id":  "createcybernetics:robosurgeon"
                                     },
                                     {
                                         "type":  "jei",
-                                        "id":  "silentgear:starlight_charger"
+                                        "id":  "createcybernetics:surgery_chamber"
                                     }
                                 ]
                   },

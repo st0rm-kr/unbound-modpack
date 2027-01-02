@@ -91,43 +91,6 @@ ServerEvents.recipes(event => {
   // [IP] 工业平台：仅通过无垠星际商行「② 机械与物流」售卖，不开放合成配方
   event.remove({ mod: 'industrial_platform' })
 
-  // 亚麻纤维（silentgear:flax_fiber）与双亚麻种子互通：
-  // 解决野外常见的补充模组亚麻（supplementaries:flax）无法加工为寂静装备亚麻纤维的问题
-  if (Item.exists('supplementaries:flax') && Item.exists('silentgear:flax_fiber')) {
-    // 1) 工作台 2x 亚麻 -> 2x 亚麻纤维（避开 1x 亚麻 -> 线 与 3x3 -> 亚麻块 的既有配方）
-    event.shapeless('2x silentgear:flax_fiber', [
-      'supplementaries:flax',
-      'supplementaries:flax'
-    ]).id('unbound:industry/flax_fiber_from_supplementaries_flax')
-
-    // 2) 农夫乐事砧板刀切：1x 亚麻 -> 2x 亚麻纤维
-    event.custom({
-      type: 'farmersdelight:cutting',
-      ingredients: [{ item: 'supplementaries:flax' }],
-      tool: { tag: 'c:tools/knife' },
-      result: [{ item: { id: 'silentgear:flax_fiber', count: 2 } }]
-    }).id('unbound:industry/cutting_flax_to_flax_fiber')
-
-    // 3) 机械动力石磨：1x 亚麻 -> 2x 亚麻纤维（额外 50% 概率 +1）
-    event.custom({
-      type: 'create:milling',
-      ingredients: [{ item: 'supplementaries:flax' }],
-      processing_time: 50,
-      results: [
-        { id: 'silentgear:flax_fiber', count: 2 },
-        { id: 'silentgear:flax_fiber', count: 1, chance: 0.5 }
-      ]
-    }).id('unbound:industry/milling_flax_to_flax_fiber')
-  }
-
-  // 两种亚麻种子工作台 1:1 双向互转（保留各自独立种植机制，方便玩家按需切换）
-  if (Item.exists('supplementaries:flax_seeds') && Item.exists('silentgear:flax_seeds')) {
-    event.shapeless('silentgear:flax_seeds', ['supplementaries:flax_seeds'])
-      .id('unbound:industry/flax_seeds_supp_to_sgear')
-    event.shapeless('supplementaries:flax_seeds', ['silentgear:flax_seeds'])
-      .id('unbound:industry/flax_seeds_sgear_to_supp')
-  }
-
   // 补齐 Unbound 轨道/巨构核心依赖但原版仅限拆解残骸/建筑获取的结构方块配方，确保全部 18 种轨道基站（含反重力施工场基站）与恒星熔炉核心可 100% 工业量产
   if (Item.exists('unbound:hull_rib') && Item.exists('unbound:hull_plate')) {
     event.shaped('4x unbound:hull_rib', [

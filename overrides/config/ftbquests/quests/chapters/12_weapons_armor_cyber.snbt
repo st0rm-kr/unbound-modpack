@@ -1,0 +1,136 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "12_weapons_armor_cyber"
+	group: "1030000000000000"
+	icon: {
+		id: "simplycataclysm:ignitium_katana"
+	}
+	id: "2120000000000000"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "simplyswords:diamond_katana"
+			}
+			id: "3120010000000000"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4120010100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "simplyswords:runic_katana"
+			}
+			id: "3120020000000000"
+			tasks: [{
+				id: "4120020100000000"
+				type: "checkmark"
+			}]
+			x: -4d
+			y: -0.5d
+		}
+		{
+			icon: {
+				id: "simplycataclysm:ignitium_katana"
+			}
+			id: "3120030000000000"
+			tasks: [{
+				id: "4120030100000000"
+				type: "checkmark"
+			}]
+			x: -2d
+			y: -0.5d
+		}
+		{
+			icon: {
+				id: "apothic_enchanting:apothic_enchanting_table"
+			}
+			id: "3120040000000000"
+			tasks: [{
+				id: "4120040100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: -0.5d
+		}
+		{
+			icon: {
+				id: "apotheosis:reforging_table"
+			}
+			id: "3120050000000000"
+			tasks: [{
+				id: "4120050100000000"
+				type: "checkmark"
+			}]
+			x: 2d
+			y: -0.5d
+		}
+		{
+			icon: {
+				id: "createcybernetics:engineering_table"
+			}
+			id: "3120060000000000"
+			tasks: [{
+				id: "4120060100000000"
+				type: "checkmark"
+			}]
+			x: -4d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "createcybernetics:robosurgeon"
+			}
+			id: "3120070000000000"
+			tasks: [{
+				id: "4120070100000000"
+				type: "checkmark"
+			}]
+			x: -2d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "tacz:modern_kinetic_gun"
+			}
+			id: "3120080000000000"
+			tasks: [{
+				id: "4120080100000000"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "protection_pixel:pioneer_chestplate"
+			}
+			id: "3120090000000000"
+			tasks: [{
+				id: "4120090100000000"
+				type: "checkmark"
+			}]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "relics:bastion_ring"
+			}
+			id: "3120100000000000"
+			tasks: [{
+				id: "4120100100000000"
+				type: "checkmark"
+			}]
+			x: 4d
+			y: 1.5d
+		}
+	]
+}
