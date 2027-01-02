@@ -23,7 +23,7 @@
   "trivia": "hostilenetworks.trivia.titanium_ore",
   "fabricator_drops": [
     {
-      "id": "createcybernetics:rawtitanium",
+      "id": "unbound:raw_ilmenite",
       "count": 12
     }
   ],

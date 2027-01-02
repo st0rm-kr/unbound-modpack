@@ -4,6 +4,27 @@
 
 ---
 
+## [0.5.12] - 2027-01-02
+
+### 🔗 赛博义体（Cybernetics）× 无垠（Unbound）钛系材料四层全量统一互通
+- **四层去重与全量互通**（[ItemUnification.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/unify/ItemUnification.java)、[unify_items.js](overrides/kubejs/server_scripts/unify_items.js)、[unify_jei_hide.js](overrides/kubejs/client_scripts/unify_jei_hide.js)）：
+  - **4 组等价钛系材料全四层统一**（沿用核心模组 `unbound` 作为唯一标准产物，所有输入重写为 `#c:...` 共享标签、输出与掉落全部重定向至标准项、JEI 隐藏重复旧项）：
+    - **钛锭（`#c:ingots/titanium`）**：`unbound:titanium_ingot` ← 统一 `createcybernetics:titaniumingot`
+    - **钛块（`#c:storage_blocks/titanium`）**：`unbound:titanium_block` ← 统一 `createcybernetics:titanium_block`
+    - **粗钛矿 / 粗钛铁矿（`#c:raw_materials/titanium`）**：`unbound:raw_ilmenite` ← 统一 `createcybernetics:rawtitanium`
+    - **粗钛块 / 粗钛铁矿块（`#c:storage_blocks/raw_titanium`）**：`unbound:raw_ilmenite_block` ← 统一 `createcybernetics:raw_titanium_block`
+  - **矿石本体与专属形态标签互通（`tagOnly`）**：
+    - 主世界赛博钛矿（`createcybernetics:titaniumore_block`、`deepslate_titaniumore_block`）与月球钛铁矿（`unbound:ilmenite_ore`）保留各自世界生成与精准采集形态，同步加入物品与方块级 `#c:ores/titanium` / `#forge:ores/titanium` 标签；不精准开采统一掉落可堆叠的 `unbound:raw_ilmenite`，可直接送入无垠电解槽、破碎机、矿石分离机或机械动力粉碎轮/石磨/高炉，亦可 100% 互通用于赛博义体冲压钛板（`createcybernetics:titaniumsheet`）、拆解/合成钛粒（`createcybernetics:titaniumnugget`，补齐 `#c:nuggets/titanium`）、工程台、手术舱与装饰方块切割。
+  - **兼容修复**：在 `ItemUnification.java` 输入预重写器中新增旧版单物品 `neoforge:compound`（`{"type":"neoforge:compound","ingredients":[{"item":...}]}`）自动解包逻辑，避免 NeoForge 1.21.1 将赛博义体粉碎轮配方误判为流体输入导致解析报错。
+- **敌对神经网络 & 指引手册同步**：
+  - 更新 [titanium_ore.json](overrides/kubejs/data/hostilenetworks/data_models/blocks/titanium_ore.json)，使主世界医用钛矿 HNN 战利品制造机直接产出标准项 **`12× unbound:raw_ilmenite`**，与月球钛铁矿模型产出无缝堆叠。
+  - 同步更新 [journal.json](modules/unbound_integration/src/main/resources/unbound_integration/journal.json)、[guide.json](overrides/config/unbound_integration/guide.json) 与 [U37-guide.json](modules/unbound_integration/docs/U37-guide.json) 赛博义体节点中的钛锭目标、奖励与 JEI 链接为 `unbound:titanium_ingot`（三份文件保持 SHA256 逐字节一致）。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**319 Mods**），`[UnboundUnify]` 统一 **`2,493` 条配方输入 / `472` 条配方输出（覆盖 `1,862` 条配方）**，纯标签绑定 **`223` 组 / `2,688` 条**；全部钛系与粉碎轮配方 **`0` 解析报错**；KubeJS `7/6/16` 脚本 `0 errors and 0 warnings`、`Added 871 recipes ... with 0 failed recipes`；HNN 正常注册 **`70 data_models`**。
+  - 实机 `/loot give` 验证开采 `createcybernetics:titaniumore_block`、`deepslate_titaniumore_block`、`titanium_block`、`raw_titanium_block` 均自动掉落并堆叠为标准项 `unbound:raw_ilmenite` / `unbound:titanium_block` / `unbound:raw_ilmenite_block`，全部 8 项标签断言均通过。
+
+---
+
 ## [0.5.11] - 2027-01-02
 
 ### 🦾 赛博义体资源量产补全：医用钛矿接入 HNN 方块模型 + 曼陀罗种子荚上架商行①号种子页

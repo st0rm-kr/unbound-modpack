@@ -6799,14 +6799,14 @@
                                     },
                                     {
                                         "type":  "item",
-                                        "id":  "createcybernetics:titaniumingot",
+                                        "id":  "unbound:titanium_ingot",
                                         "count":  4
                                     }
                                 ],
                       "rewards":  [
                                       {
                                           "type":  "item",
-                                          "id":  "createcybernetics:titaniumingot",
+                                          "id":  "unbound:titanium_ingot",
                                           "amount":  8
                                       }
                                   ],
@@ -6817,7 +6817,7 @@
                                     },
                                     {
                                         "type":  "jei",
-                                        "id":  "createcybernetics:titaniumingot"
+                                        "id":  "unbound:titanium_ingot"
                                     }
                                 ]
                   },
