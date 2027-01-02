@@ -31,6 +31,7 @@
     "HandsOnRecipeBookStateMixin", "FramedDoubleBlockModelMixin",
     "CarryOnRenderStabilityMixin", "ShippingBoxTooltipPolishMixin",
     "PrefabPreviewAutoSinkMixin", "CeiApotheosisPonderFixMixin",
-    "DetailArmorBarHighArmorMixin", "GeckoLibAutoGlowingDeadlockMixin"],
+    "DetailArmorBarHighArmorMixin", "GeckoLibAutoGlowingDeadlockMixin",
+    "ModularGolemsUpgradeScreenCrashMixin", "CyberneticsArmCannonWheelGuardMixin"],
   "injectors": {"defaultRequire": 1}
 }

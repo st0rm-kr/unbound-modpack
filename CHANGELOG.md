@@ -4,6 +4,21 @@
 
 ---
 
+## [0.5.9] - 2027-01-02
+
+### 🛠️ 修复「模块化傀儡升级界面」客户端闪退 & 「赛博义体臂炮空轮盘」误弹窗
+- **根治 Modular Golems 3.2.2 傀儡升级台客户端崩溃**（[ModularGolemsUpgradeScreenCrashMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/ModularGolemsUpgradeScreenCrashMixin.java)）：
+  - 原版 `GolemUpgradeScreen#renderUpgradeInfo`（第 168 行）在渲染傀儡升级预览信息时仅判断了 `golem` 槽位非空，缺少 `instanceof GolemHolder` 类型检查，导致当普通物品因背包整理/快捷键/分页切换短暂进入该槽位时直接抛出 `ClassCastException: Item cannot be cast to GolemHolder` 闪退。
+  - 在 `renderUpgradeInfo` 头部注入防护检查（缓存反射，零帧率开销）：凡槽位为空或物品非 `GolemHolder` 一律安全跳过渲染，彻底杜绝闪退。
+- **修复 Cybernetics 0.5.4 未装臂炮时按 `V` 键误弹蓝色空轮盘**（[CyberneticsArmCannonWheelGuardMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/CyberneticsArmCannonWheelGuardMixin.java)）：
+  - 原版 `KeybindClientHandler` 未校验玩家是否安装了「臂炮（Arm Cannon）」义体便直接调用 `ArmCannonWheelScreen.open(4)` 与 `setScreen(...)`，导致按 `V` 键（与其他模组热键共享时）频繁弹出无用空圆盘。
+  - 在 `ArmCannonWheelScreen#open` 与 `#init` 头部补齐 `findInstalledArmCannonStack` 安装校验：未装臂炮时按 `V` 完全静默无弹窗；实际安装臂炮后恢复完整弹药轮盘功能。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**317 Mods**），两个新客户端 Mixin 零告警、零报错加载；KubeJS `7/6/16` 脚本 `0 errors and 0 warnings`、`Added 871 recipes ... with 0 failed recipes`、FTB `12 chapters, 107 quests`、`[UnboundUnify]` 与 `[UnboundJEI]` 全部正常。
+  - 实机在未装臂炮状态下按 `V` 键并截图验证，画面彻底无空蓝圆盘弹出。
+
+---
+
 ## [0.5.8] - 2027-01-02
 
 ### 🧹 移除寂静装备三件套（保证既有存档安全兼容） + FTB 百科新增「武器、装备与赛博义体」深度指南章节
