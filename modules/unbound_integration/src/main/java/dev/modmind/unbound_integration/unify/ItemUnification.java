@@ -375,6 +375,14 @@ public final class ItemUnification {
                 List.of("superbwarfare:galena"));
         unify(inputTag, outputCanon, "c:storage_blocks/raw_lead", "unbound:raw_galena_block",
                 List.of("superbwarfare:raw_galena_block"));
+        unify(inputTag, outputCanon, "c:ingots/titanium", "unbound:titanium_ingot",
+                List.of("createcybernetics:titaniumingot"));
+        unify(inputTag, outputCanon, "c:storage_blocks/titanium", "unbound:titanium_block",
+                List.of("createcybernetics:titanium_block"));
+        unify(inputTag, outputCanon, "c:raw_materials/titanium", "unbound:raw_ilmenite",
+                List.of("createcybernetics:rawtitanium"));
+        unify(inputTag, outputCanon, "c:storage_blocks/raw_titanium", "unbound:raw_ilmenite_block",
+                List.of("createcybernetics:raw_titanium_block"));
         unify(inputTag, outputCanon, "c:dusts/sulfur", "unbound:sulfur",
                 List.of("hybrid_aquatic:sulfur"));
 
@@ -590,6 +598,30 @@ public final class ItemUnification {
             return;
         }
         JsonObject obj = node.getAsJsonObject();
+
+        // Legacy 1.20.1 compound item wrapper: {"type": "neoforge:compound", "ingredients": [{"item": "ns:id"}]}
+        // Must run BEFORE the sequenced_assembly step check (which also checks has("type") && has("ingredients")).
+        // Rewriting the inner item to {"tag": ...} inside "ingredients" triggers NeoForge 1.21.1's
+        // CompoundFluidIngredient codec in Create processing recipes; unwrap single-item wrappers directly.
+        if (obj.has("type") && obj.get("type").isJsonPrimitive()
+                && "neoforge:compound".equals(obj.get("type").getAsString())
+                && obj.has("ingredients") && obj.get("ingredients").isJsonArray()) {
+            JsonArray inner = obj.getAsJsonArray("ingredients");
+            if (inner.size() == 1 && inner.get(0).isJsonObject()) {
+                JsonObject only = inner.get(0).getAsJsonObject();
+                if (only.has("item") && only.get("item").isJsonPrimitive()
+                        && !only.has("tag") && !only.has("components") && !only.has("nbt") && !only.has("fluid")) {
+                    String tag = INPUT_TO_TAG.get(only.get("item").getAsString());
+                    if (tag != null) {
+                        obj.remove("type");
+                        obj.remove("ingredients");
+                        obj.addProperty("tag", tag);
+                        stats[0]++;
+                        return;
+                    }
+                }
+            }
+        }
 
         // Handle sequenced_assembly step objects cleanly (they contain their own ingredients & results)
         if (obj.has("type") && (obj.has("ingredients") || obj.has("results"))) {

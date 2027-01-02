@@ -163,6 +163,10 @@ const UNIFY_GROUPS = [
   { tags: ['c:storage_blocks/lead', 'c:storage_blocks'], canonical: 'unbound:lead_block', duplicates: ['superbwarfare:lead_block'] },
   { tags: ['c:raw_materials/lead', 'c:raw_materials'], canonical: 'unbound:raw_galena', duplicates: ['superbwarfare:galena'] },
   { tags: ['c:storage_blocks/raw_lead', 'c:storage_blocks/raw_galena', 'c:storage_blocks'], canonical: 'unbound:raw_galena_block', duplicates: ['superbwarfare:raw_galena_block'] },
+  { tags: ['c:ingots/titanium', 'c:ingots', 'forge:ingots/titanium'], canonical: 'unbound:titanium_ingot', duplicates: ['createcybernetics:titaniumingot'] },
+  { tags: ['c:storage_blocks/titanium', 'c:storage_blocks', 'forge:storage_blocks/titanium'], canonical: 'unbound:titanium_block', duplicates: ['createcybernetics:titanium_block'] },
+  { tags: ['c:raw_materials/titanium', 'c:raw_materials', 'forge:raw_materials/titanium'], canonical: 'unbound:raw_ilmenite', duplicates: ['createcybernetics:rawtitanium'] },
+  { tags: ['c:storage_blocks/raw_titanium', 'c:storage_blocks/raw_ilmenite', 'c:storage_blocks'], canonical: 'unbound:raw_ilmenite_block', duplicates: ['createcybernetics:raw_titanium_block'] },
   { tags: ['c:dusts/sulfur', 'c:gems/sulfur', 'c:sulfur', 'c:dusts'], canonical: 'unbound:sulfur', duplicates: ['hybrid_aquatic:sulfur'] },
 
   // ===== 5. 重复存储箱、袋装与草捆（解决 35 组 3x3 合成表冲突） =====
@@ -230,6 +234,8 @@ const UNIFY_GROUPS = [
   { tags: ['c:tools/knife', 'c:tools/knives', 'farmersdelight:tools/knives', 'bakery:knives'], tagOnly: ['bakeries:bread_knife', 'bakery:bread_knife'] },
   { tags: ['c:ores/salt'], tagOnly: ['bakeries:salt_ore', 'bakeries:deepslate_salt_ore', 'expandeddelight:salt_ore', 'expandeddelight:deepslate_salt_ore', 'meadow:alpine_salt_ore'] },
   { tags: ['c:ores/lead'], tagOnly: ['superbwarfare:galena_ore', 'superbwarfare:deepslate_galena_ore', 'unbound:galena_ore'] },
+  { tags: ['c:ores/titanium', 'c:ores', 'forge:ores/titanium'], tagOnly: ['unbound:ilmenite_ore', 'createcybernetics:titaniumore_block', 'createcybernetics:deepslate_titaniumore_block'] },
+  { tags: ['c:nuggets/titanium', 'c:nuggets', 'forge:nuggets/titanium'], tagOnly: ['createcybernetics:titaniumnugget'] },
   { tags: ['c:buckets/honey', 'the_bumblezone:buckets/honey'], tagOnly: ['create:honey_bucket', 'the_bumblezone:honey_bucket'] },
   { tags: ['c:drinks/rice_wine', 'c:foods/rice_wine'], tagOnly: ['brewinandchewin:rice_wine', 'gan_delight_reborn:sweet_wine'] },
 ]
@@ -304,4 +310,17 @@ ServerEvents.tags('item', event => {
   }
 
   console.info('[UnboundUnify] Pure tag unification applied across ' + UNIFY_GROUPS.length + ' groups (' + added + ' item-tag bindings, 0 crafting-table convert recipes)')
+})
+
+ServerEvents.tags('block', event => {
+  var addBlocks = (tags, ids) => {
+    ids.forEach(id => {
+      if (Item.exists(id)) {
+        tags.forEach(tag => event.add(tag, id))
+      }
+    })
+  }
+  addBlocks(['c:ores/titanium', 'c:ores', 'forge:ores/titanium'], ['unbound:ilmenite_ore', 'createcybernetics:titaniumore_block', 'createcybernetics:deepslate_titaniumore_block'])
+  addBlocks(['c:storage_blocks/titanium', 'c:storage_blocks', 'forge:storage_blocks/titanium'], ['unbound:titanium_block', 'createcybernetics:titanium_block'])
+  addBlocks(['c:storage_blocks/raw_titanium', 'c:storage_blocks/raw_ilmenite', 'c:storage_blocks'], ['unbound:raw_ilmenite_block', 'createcybernetics:raw_titanium_block'])
 })

@@ -246,6 +246,10 @@ const HIDDEN_DUPLICATES = [
   'superbwarfare:lead_block',
   'superbwarfare:galena',
   'superbwarfare:raw_galena_block',
+  'createcybernetics:titaniumingot',
+  'createcybernetics:titanium_block',
+  'createcybernetics:rawtitanium',
+  'createcybernetics:raw_titanium_block',
   'hybrid_aquatic:sulfur',
 
   // ===== 5. 重复存储箱、袋装与草捆 =====
