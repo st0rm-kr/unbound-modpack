@@ -4,6 +4,21 @@
 
 ---
 
+## [0.5.13] - 2027-01-02
+
+### ☀️ 修复戴森立方计划（Dyson Cube Project）天空渲染 Iris 光影兼容与天体倾角对准
+- **新增 Iris / Sodium / 原版全兼容戴森天空渲染器**（[DysonSkyRenderMixin.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/mixin/DysonSkyRenderMixin.java) + [DysonSkyRenderHelper.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/client/DysonSkyRenderHelper.java)）：
+  - 根治原版 `SkyRender` 的三处渲染兼容缺陷：
+    1. 替换掉会被 Iris 光影管线覆写/忽略的自定义核心着色器 `HOLO_HEX`，并修正原版写入 `holoHex()` 却错误刷出 `dysonSun()` 缓冲区的上游 Bug；
+    2. 切换至无雾裁切、真 Alpha 混合且保留地形深度遮挡的 `RenderType.debugStructureQuads()`（于 `Stage.AFTER_WEATHER` 绘制，Iris 下路由至 `gbuffers_basic`），避免 `gbuffers_beaconbeam` 在天空远距触发 `DoFog` 丢弃，同时真正能遮蔽纯白/HDR 太阳；
+    3. 动态反射读取当前活跃 Iris 光影的 `sunPathRotation`（如 ComplementaryUnbound 的 `-40°`、原版 `0°`），使戴森立方六边形蜂巢护盾与光影太阳中心像素级精准重合，并支持光影体积云与地形自然遮挡。
+  - **严格保留原版星际数值与线性进度**：`MAX_SOLAR_PANELS = 50,000,000` 及线性视觉进度曲线不做任何人为压低，施工中在前沿显示金色等离子施工线，达成 100% 时以完整青蓝六边形戴森护盾包裹太阳。
+- **8GB 实机双环境截图验证**：
+  - ModMind 构建通过（**319 Mods**），KubeJS `7/6/16` 脚本 `0 errors and 0 warnings`、`Added 871 recipes ... with 0 failed recipes`、`[UnboundUnify]` 与 HNN `70 data_models` 全部正常。
+  - 8GB 实机分别在 **原版/Sodium（`sunPathRotation=0.0°`）** 与 **Iris + ComplementaryUnbound 光影（`sunPathRotation=-40.0°`）** 下测试 `50%` 与 `100%` 进度并仰望太阳截图确认：六边形蜂巢护盾、金色施工前沿、光影太阳对准与云层遮挡均完美呈现。
+
+---
+
 ## [0.5.12] - 2027-01-02
 
 ### 🔗 赛博义体（Cybernetics）× 无垠（Unbound）钛系材料四层全量统一互通

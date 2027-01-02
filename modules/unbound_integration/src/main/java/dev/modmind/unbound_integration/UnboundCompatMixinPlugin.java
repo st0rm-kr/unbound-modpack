@@ -40,7 +40,8 @@ public final class UnboundCompatMixinPlugin implements IMixinConfigPlugin {
                     && mods.getModFileById("muffins_ovenapi") != null;
         }
         if (mixinClassName.endsWith(".DysonRailEjectorSyncMixin")
-                || mixinClassName.endsWith(".DysonRailEjectorRenderMixin")) {
+                || mixinClassName.endsWith(".DysonRailEjectorRenderMixin")
+                || mixinClassName.endsWith(".DysonSkyRenderMixin")) {
             var mods = FMLLoader.getLoadingModList();
             return mods != null && mods.getModFileById("dysoncubeproject") != null;
         }

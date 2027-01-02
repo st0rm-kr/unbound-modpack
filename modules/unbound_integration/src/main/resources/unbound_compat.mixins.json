@@ -18,7 +18,8 @@
     "DysonRailEjectorSyncMixin"
   ],
   "client": [
-    "DysonRailEjectorRenderMixin"
+    "DysonRailEjectorRenderMixin",
+    "DysonSkyRenderMixin"
   ],
   "injectors": {"defaultRequire": 1}
 }
