@@ -77,6 +77,7 @@ dependencies {
     compileOnly files('../../mods/jei-1.21.1-neoforge-19.76.1.484.jar')
     compileOnly files('../../mods/ApothicEnchanting-1.21.1-1.6.4.jar')
     compileOnly files('../../mods/DetailArmorBarReconstructed-5.0.2+1.21.1-neoforge.jar')
+    compileOnly files('../../mods/createcybernetics-0.5.4-neoforge-1.21.1-HOTFIX.jar')
     compileOnly files('../unbound_mega_api/build/libs/unbound_mega_api-0.1.0.jar')
 // MODMIND DEPENDENCIES START
     implementation files('libs/modmind/unbound-neoforge-1.21.1-0.18.2.jar')
