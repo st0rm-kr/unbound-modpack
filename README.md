@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.5.10-blueviolet?style=for-the-badge" alt="Version 0.5.10" />
+  <img src="https://img.shields.io/badge/Version-0.5.11-blueviolet?style=for-the-badge" alt="Version 0.5.11" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.5.10`**（**赛博神兵稳定版 · 319 Mods：Tweakerge 灵魂出窍 + 傀儡升级闪退根治 + 赛博臂炮空轮盘防护 + FTB「武器、装备与赛博义体」10 节点全攻略 + Cybernetics 赛博义体 + TaCZ 神化联动 AMR**）：全包 **319 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,332 件商行商品**，已实装 **Tweakerge（Tweakeroo 1.21.1 NeoForge 移植版）+ MaFgLib**（按 `X + C` 打开配置，支持灵魂出窍 `freeCamera` 与百项建筑/客户端便利微调）；新增 `ModularGolemsUpgradeScreenCrashMixin` 根治模块化傀儡升级台非傀儡物品导致的 `ClassCastException` 客户端闪退，并新增 `CyberneticsArmCannonWheelGuardMixin` 拦截未装臂炮时按 `V` 键误弹蓝色空轮盘；精简移除 `Silent Gear` 三件套（实测既有存档无缝兼容）；FTB 百科扩展至 **12 章 107 节点**，新增 **「武器、装备与赛博义体」** 深度章节手把手详解 Simply Swords、末世劫神兵、神化附魔/重铸、**Cybernetics 100+ 赛博义体改造**（100% 简体中文）、**TaCZ × AMR 枪械神化与全类型创造弹药盒**、机素动力甲（>20 护甲 7 阶彩色护甲条）与 46 格饰品墙！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.5.11`**（**赛博神兵稳定版 · 319 Mods：医用钛矿 HNN 量产 + 曼陀罗种子上架商行 + Tweakerge 灵魂出窍 + 傀儡升级闪退根治 + FTB「武器、装备与赛博义体」10 节点全攻略**）：全包 **319 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,333 件商行商品**，已将赛博义体 **医用钛矿（含深层钛矿变体）** 接入敌对神经网络方块数据模型（总计 70 组模型，战利品制造机每次产出 `12× 粗钛矿`），并将 **曼陀罗种子荚** 上架至商行①号种子页（`4× / 40 币`，旧档自动刷新）；实装 **Tweakerge（Tweakeroo 1.21.1 NeoForge 移植版）+ MaFgLib**（按 `X + C` 开启灵魂出窍 `freeCamera`）；新增 `ModularGolemsUpgradeScreenCrashMixin` 根治模块化傀儡升级台闪退与 `CyberneticsArmCannonWheelGuardMixin` 拦截未装臂炮时按 `V` 误弹空轮盘；FTB 百科扩展至 **12 章 107 节点**，全面覆盖 Simply Swords、末世劫神兵、神化附魔/重铸、**Cybernetics 100+ 赛博义体改造**（100% 简体中文）与 **TaCZ × AMR 枪械神化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 
