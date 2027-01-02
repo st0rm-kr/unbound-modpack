@@ -1175,6 +1175,12 @@
       "addedAt": "2026-12-22T17:23:08.734Z"
     },
     {
+      "fileName": "mafglib-0.4.3+mc1.21.1.jar",
+      "sha256": "d40789ad40e5643ae232a07b4535135fe56585c12538bc30158076f956aab081",
+      "size": 1314767,
+      "addedAt": "2027-01-02T11:38:26.359Z"
+    },
+    {
       "fileName": "make_bubbles_pop-0.4.0-beta.2-neoforge-mc1.21-1.21.1.jar",
       "sha256": "0e57b0b6de7dade0c89783df892b7257b503c2b13292a58ef0c2bd5f1f6b9046",
       "size": 44208,
@@ -1755,6 +1761,12 @@
       "sha256": "61fdb5de0fc3d36db0e5dd82c2e03341e449bbc47ce13eeab834b05596b7bb5b",
       "size": 77535,
       "addedAt": "2026-12-16T16:58:50.768Z"
+    },
+    {
+      "fileName": "tweakerge-0.4.3+mc1.21.1.jar",
+      "sha256": "c19f6e2200dd21b32b90119098a0608692605c4ced91146e67ea61e0e9855277",
+      "size": 674125,
+      "addedAt": "2027-01-02T11:38:26.358Z"
     },
     {
       "fileName": "txnilib-2.1.0+1.21.1-neoforge.jar",
