@@ -4,6 +4,18 @@
 
 ---
 
+## [0.5.11] - 2027-01-02
+
+### 🦾 赛博义体资源量产补全：医用钛矿接入 HNN 方块模型 + 曼陀罗种子荚上架商行①号种子页
+- **新增「医用钛矿」敌对神经网络（HNN）方块数据模型**（[titanium_ore.json](overrides/kubejs/data/hostilenetworks/data_models/blocks/titanium_ore.json) + [zh_cn.json](overrides/kubejs/assets/hostilenetworks/lang/zh_cn.json)）：
+  - 主方块：`createcybernetics:titaniumore_block`（兼容变体 `createcybernetics:deepslate_titaniumore_block`），模拟耗电 `256 FE/t`，战利品制造机每次预测产出 **`12× 粗钛矿（createcybernetics:rawtitanium）`**，开采医用钛矿即可训练并无限量产。
+- **商行①号「种子、树苗与厨具」分页上架曼陀罗种子荚**（[unbound_shop_seed.js](overrides/kubejs/server_scripts/unbound_shop_seed.js)）：
+  - 新增 **`4× 曼陀罗种子荚（createcybernetics:datura_seed_pod） / 40 币`**，无需再满世界翻古迹废墟碰运气；同步将商行版本号递增至 `v10_cybernetics_datura_seed_20270102`（商行总商品数 **1,332 → 1,333**），进旧档自动无损刷新商店货架并保留玩家余额。
+- **8GB 实机验证**：
+  - ModMind 构建通过（**319 Mods**），HNN 正常注册 **`70 data_models`**（+1，实机 `/give` 医用钛矿数据模型解析为合法 `[Titanium Ore Data Model]`）；`[UnboundMarket]` 正常生成 `v10_cybernetics_datura_seed_20270102 (6 categories, 1333 items)`；KubeJS `7/6/16` 脚本 `0 errors and 0 warnings`、`Added 871 recipes ... with 0 failed recipes`、`[UnboundUnify]` 与 `[UnboundJEI]` 全部正常。
+
+---
+
 ## [0.5.10] - 2027-01-02
 
 ### 👻 新增「Tweakerge（Tweakeroo 1.21.1 NeoForge 移植版）」支持灵魂出窍与百项客户端便利微调

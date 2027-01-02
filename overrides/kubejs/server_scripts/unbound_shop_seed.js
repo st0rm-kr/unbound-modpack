@@ -1,4 +1,4 @@
-// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v9 AE2 DISK Drives 1k-16k)
+// Auto-generates & keeps ldlib2/assets/viscript_shop/shop/unbound_market.shop in sync (v10 Cybernetics Datura Seed)
 // Uses UnboundShopSyncHelper (pure Java) + ViScriptShop + LDLib2 + BuiltInRegistries
 var $UnboundShopIO = Java.loadClass('dev.modmind.unbound_integration.compat.UnboundShopSyncHelper')
 var $VsLDLib2 = Java.loadClass('com.lowdragmc.lowdraglib2.LDLib2')
@@ -15,7 +15,7 @@ var $VsViscriptShop = Java.loadClass('com.viscriptshop.ViscriptShop')
 var $VsArrayList = Java.loadClass('java.util.ArrayList')
 var $VsBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
-var UNBOUND_MARKET_VERSION = 'v9_ae2_disk_drives_1k_16k_20261227'
+var UNBOUND_MARKET_VERSION = 'v10_cybernetics_datura_seed_20270102'
 var UNBOUND_MARKET_SEEDED = false
 var UNBOUND_MARKET_SAVED_SYNCED = false
 var UNBOUND_MARKET_BUILT_INFO = null
@@ -209,6 +209,7 @@ function seedUnboundMarket(server) {
       ['immortalers_delight:sextlotus_seeds', 4, 45],
       ['immortalers_delight:warped_laurel_seeds', 4, 45],
       ['ribbits_delight:toadstool_spores', 4, 35],
+      ['createcybernetics:datura_seed_pod', 4, 40],
 
       // 原版与全包树木、果树树苗
       ['minecraft:oak_sapling', 4, 20],
