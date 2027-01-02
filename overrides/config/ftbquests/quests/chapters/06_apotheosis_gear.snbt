@@ -74,7 +74,7 @@
 		}
 		{
 			icon: {
-				id: "silentgear:alloy_forge"
+				id: "createcybernetics:robosurgeon"
 			}
 			id: "3060060000000000"
 			tasks: [{

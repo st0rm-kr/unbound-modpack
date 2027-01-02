@@ -158,7 +158,6 @@ const UNIFY_GROUPS = [
   { tags: ['c:plates/copper', 'c:plates', 'createbigcannons:inexpensive_big_cartridge_sheet'], canonical: 'create:copper_sheet', duplicates: ['superbwarfare:copper_plate', 'unbound:copper_sheet'] },
   { tags: ['c:ingots/steel', 'c:ingots'], canonical: 'superbwarfare:steel_ingot', duplicates: ['createbigcannons:steel_ingot'] },
   { tags: ['c:storage_blocks/steel', 'c:storage_blocks'], canonical: 'superbwarfare:steel_block', duplicates: ['createbigcannons:steel_block'] },
-  { tags: ['c:ingots/bronze', 'c:ingots'], canonical: 'createbigcannons:bronze_ingot', duplicates: ['silentgear:bronze_ingot'] },
   { tags: ['c:dusts/iron', 'c:dusts'], canonical: 'unbound:iron_dust', duplicates: ['superbwarfare:iron_powder'] },
   { tags: ['c:ingots/lead', 'c:ingots'], canonical: 'unbound:lead_ingot', duplicates: ['superbwarfare:lead_ingot'] },
   { tags: ['c:storage_blocks/lead', 'c:storage_blocks'], canonical: 'unbound:lead_block', duplicates: ['superbwarfare:lead_block'] },
@@ -205,7 +204,6 @@ const UNIFY_GROUPS = [
 
   // ===== 6. 仅共享标签互通组（tagOnly：保留各自独立外观/机制/SoL菜肴种类，不隐藏 JEI） =====
   { tags: ['c:foods/tortilla', 'c:tortillas', 'c:foods/bread', 'farm_and_charm:bread', 'naturalistfeast:recipe_bread'], tagOnly: ['culturaldelights:tortilla', 'hearthandharvest:tortilla', 'corn_delight:tortilla'] },
-  { tags: ['c:seeds/flax'], tagOnly: ['supplementaries:flax_seeds', 'silentgear:flax_seeds'] },
   { tags: ['c:ropes', 'supplementaries:ropes'], tagOnly: ['farmersdelight:rope', 'supplementaries:rope', 'farm_and_charm:rope'] },
   { tags: ['c:foods/clam'], tagOnly: ['crabbersdelight:clam', 'crittersandcompanions:clam', 'hybrid_aquatic:clam'] },
   { tags: ['c:foods/raw_squid', 'c:foods/raw_calamari', 'c:foods/raw_fish', 'c:foods/squid', 'farm_and_charm:raw_fishes', 'minecraft:fishes', 'rusticdelight:calamari_roll_ingredients'], tagOnly: ['culturaldelights:squid', 'minersdelight:squid'] },
@@ -223,9 +221,6 @@ const UNIFY_GROUPS = [
   { tags: ['c:foods/salted_cod'], tagOnly: ['hybrid_delights:salted_cod', 'vintagedelight:salted_cod'] },
   { tags: ['c:foods/salted_salmon'], tagOnly: ['hybrid_delights:salted_salmon', 'vintagedelight:salted_salmon'] },
   { tags: ['c:foods/tortilla_chips'], tagOnly: ['culturaldelights:tortilla_chips', 'corn_delight:tortilla_chip'] },
-  { tags: ['c:rods/iron', 'c:rods'], tagOnly: ['createaddition:iron_rod', 'silentgear:iron_rod'] },
-  { tags: ['c:leather_scraps'], tagOnly: ['butchercraft:leather_scrap', 'silentgear:leather_scrap'] },
-  { tags: ['c:sinews', 'c:strings'], tagOnly: ['butchercraft:sinew', 'silentgear:sinew'] },
   { tags: ['c:cuttlebones'], tagOnly: ['hybrid_aquatic:cuttlebone', 'unbound:cuttlebone'] },
   { tags: ['c:ices/dry'], tagOnly: ['powah:dry_ice', 'unbound:dry_ice'] },
   { tags: ['c:storage_blocks/uraninite'], tagOnly: ['powah:uraninite_block', 'unbound:uraninite_block'] },

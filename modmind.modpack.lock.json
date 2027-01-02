@@ -2,7 +2,7 @@
     "version":  1,
     "minecraftVersion":  "1.21.1",
     "loader":  "neoforge",
-    "generatedAt":  "2027-01-02T04:24:59.833Z",
+    "generatedAt":  "2027-01-02T04:39:24.437Z",
     "mods":  [
                  {
                      "provider":  "modrinth",
@@ -6415,67 +6415,6 @@
                                           }
                                       ],
                      "publishedAt":  "2026-10-01T02:58:00.237Z",
-                     "aliases":  [
-
-                                 ]
-                 },
-                 {
-                     "provider":  "modrinth",
-                     "projectId":  "73mSSnCf",
-                     "versionId":  "B99TbkEG",
-                     "versionName":  "4.2.6",
-                     "fileName":  "silent-gear-1.21.1-neoforge-4.2.6.jar",
-                     "sha256":  "958c02465efd4d6d9d395951c23d797d139bc0c774433a6c9df768160400e067",
-                     "size":  3234922,
-                     "side":  "both",
-                     "sources":  [
-                                     "https://cdn.modrinth.com/data/73mSSnCf/versions/B99TbkEG/silent-gear-1.21.1-neoforge-4.2.6.jar"
-                                 ],
-                     "installedAt":  "2026-12-18T18:02:04.806Z",
-                     "dependencies":  [
-                                          {
-                                              "provider":  "modrinth",
-                                              "projectId":  "BQhuHQo4",
-                                              "kind":  "required"
-                                          }
-                                      ],
-                     "publishedAt":  "2026-12-06T20:33:19.143Z",
-                     "aliases":  [
-
-                                 ]
-                 },
-                 {
-                     "provider":  "curseforge",
-                     "projectId":  "1686839",
-                     "versionId":  "10104604",
-                     "versionName":  "silentgearcatalog-1.2.4.jar",
-                     "fileName":  "silentgearcatalog-1.2.4.jar",
-                     "sha256":  "8dfbd3438bd4f5ce9ba97a6ccef4e86a5cda6ca36ad24f2e6dcb6f0862e27138",
-                     "size":  120685,
-                     "side":  "both",
-                     "sources":  [
-                                     "https://edge.forgecdn.net/files/10104/604/silentgearcatalog-1.2.4.jar"
-                                 ],
-                     "installedAt":  "2026-12-27T07:45:00.000Z",
-                     "publishedAt":  "2026-12-07T02:22:29.203Z",
-                     "aliases":  [
-
-                                 ]
-                 },
-                 {
-                     "provider":  "modrinth",
-                     "projectId":  "BQhuHQo4",
-                     "versionId":  "xavD8Lt3",
-                     "versionName":  "10.6.0",
-                     "fileName":  "silent-lib-1.21.1-neoforge-10.6.0.jar",
-                     "sha256":  "e5676f940802af3b7f2c393dc6c74d6c68d657efca4135478c5b54ced06950d1",
-                     "size":  268791,
-                     "side":  "both",
-                     "sources":  [
-                                     "https://cdn.modrinth.com/data/BQhuHQo4/versions/xavD8Lt3/silent-lib-1.21.1-neoforge-10.6.0.jar"
-                                 ],
-                     "installedAt":  "2026-12-18T18:02:04.292Z",
-                     "publishedAt":  "2026-04-16T15:39:31.382Z",
                      "aliases":  [
 
                                  ]

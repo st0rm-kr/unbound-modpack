@@ -241,7 +241,6 @@ const HIDDEN_DUPLICATES = [
   'unbound:copper_sheet',
   'createbigcannons:steel_ingot',
   'createbigcannons:steel_block',
-  'silentgear:bronze_ingot',
   'superbwarfare:iron_powder',
   'superbwarfare:lead_ingot',
   'superbwarfare:lead_block',

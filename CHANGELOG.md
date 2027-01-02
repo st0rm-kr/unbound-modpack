@@ -4,6 +4,31 @@
 
 ---
 
+## [0.5.8] - 2027-01-02
+
+### 🧹 移除寂静装备三件套（保证既有存档安全兼容） + FTB 百科新增「武器、装备与赛博义体」深度指南章节
+- **安全移除寂静装备生态**（**320 → 317 Mods**）：
+  - 移除 `silent-gear-1.21.1-neoforge-4.2.6.jar`、`silent-lib-1.21.1-neoforge-10.6.0.jar` 与 `silentgearcatalog-1.2.4.jar`（经全包 320 个 JAR 依赖核查，无其他任何模组依赖 `silentgear` 或 `silentlib`，且该模组不新增维度/生物群系，既有生存存档可直接安全加载）。
+  - 彻底清理全包残余引用：删除 2 个已无对应方块的 HNN 矿石数据模型（`crimson_iron_ore.json`、`azure_silver_ore.json`）及对应词条；清理 [ItemUnification.java](modules/unbound_integration/src/main/java/dev/modmind/unbound_integration/unify/ItemUnification.java)、[unify_items.js](overrides/kubejs/server_scripts/unify_items.js)、[unify_jei_hide.js](overrides/kubejs/client_scripts/unify_jei_hide.js)、[unbound_create_crushing_compat.js](overrides/kubejs/server_scripts/unbound_create_crushing_compat.js)、[unbound_industry.js](overrides/kubejs/server_scripts/unbound_industry.js)、[unbound_shop_seed.js](overrides/kubejs/server_scripts/unbound_shop_seed.js) 与 `unbound_zh_patch` 中 237 条闲置汉化键。
+  - 同步更新无垠日志（[journal.json](modules/unbound_integration/src/main/resources/unbound_integration/journal.json) / [guide.json](overrides/config/unbound_integration/guide.json) / [U37-guide.json](modules/unbound_integration/docs/U37-guide.json)）：将原 2 个寂静装备侧支节点平滑替换为 **赛博义体（工程台/医用钛锭 → 自动手术机/手术舱）**。
+- **FTB 模组百科新增深度章节「武器、装备与赛博义体」**（**11 章 97 节点 → 12 章 107 节点**）：
+  - 新增 [12_weapons_armor_cyber.snbt](overrides/config/ftbquests/quests/chapters/12_weapons_armor_cyber.snbt)（并同步更新 [06_apotheosis_gear.snbt](overrides/config/ftbquests/quests/chapters/06_apotheosis_gear.snbt) 与双语 `zh_cn.snbt` / `en_us.snbt`），10 大节点手把手详解全包主力武装合成与玩法：
+    1. **武器与装备养成总路线图**（前期 → 中期 → 后期 → 毕业搭配）；
+    2. **Simply Swords（百兵谱）**：常规武器合成、符文石板 + 锻造台合符文武器、唯一传说神兵获取；
+    3. **Simply Cataclysm & 末世劫神兵**：黑钢/远古金属/凋灵合金直合与炎魔/咒翼升级模板锻造；
+    4. **神化附魔实操**：四维属性配比、免费一键刷新按钮与亚历山大图书馆；
+    5. **神化重铸、打孔与宝石镶嵌**：世界阶层（`Ctrl+T`）→ 拆解台 → 重铸台 → 宝石切割台与打孔/抽离印记；
+    6. **赛博义体（上）**：医用钛矿、工程台拆装与义体诊所（刷信任度防被黑义体）；
+    7. **赛博义体（下）**：下界合金量子处理器 → 自动手术机 + 手术舱、斯安威斯坦/螳螂刀/快速破解/FBC 流派与人性值防赛博精神病；
+    8. **TaCZ 枪械神化（AMR）与全类型创造弹药盒**：枪械重铸神话词条、马格南宝石、8 种枪械附魔与无限弹药盒合成；
+    9. **机素防护动力甲与高护甲彩色护甲条体系**：装甲装载平台插装防弹衬板、末世劫/星海毕业甲与 7 阶分层护甲条；
+    10. **46 格超大饰品墙（Relics & Artifacts）与模块化傀儡护卫**。
+- **8GB 实机既有存档兼容验证**：
+  - ModMind 构建通过（**317 Mods**），`modmind.modpack.lock.json` 校验通过（`310/310` 零冲突）。
+  - 8GB 实机加载既有测试世界 `ModMindTestWorld` 零报错进入游戏：FTB Quests 正常载入 **`12 chapters, 107 quests`**、HNN 正常载入 `69 data_models`、无垠日志正常载入 `227 节点`、KubeJS `7/6/16` 脚本 `0 errors and 0 warnings`、`Added 871 recipes ... with 0 failed recipes`、`[UnboundUnify]`（`2395` 输入 / `409` 输出）与 `[UnboundJEI]` 全部正常。
+
+---
+
 ## [0.5.7] - 2027-01-02
 
 ### 🦾 新增「Cybernetics（赛博义体）」100+ 机械义体改造系统 + 100% 简体中文补译
