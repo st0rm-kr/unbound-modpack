@@ -11,7 +11,7 @@
 
 <!-- PROJECT SHIELDS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.5.13-blueviolet?style=for-the-badge" alt="Version 0.5.13" />
+  <img src="https://img.shields.io/badge/Version-0.5.14-blueviolet?style=for-the-badge" alt="Version 0.5.14" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-5cb85c?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.268-f0ad4e?style=for-the-badge" alt="NeoForge 21.1.268" />
   <img src="https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -38,7 +38,7 @@
 </div>
 
 > [!IMPORTANT]
-> 当前版本为 **`0.5.13`**（**戴森光影兼容稳定版 · 319 Mods：戴森立方天空渲染 Iris 全光影兼容 + Cybernetics × Unbound 钛系四层统一 + 医用钛矿 HNN 量产 + 曼陀罗种子上架商行 + Tweakerge 灵魂出窍**）：全包 **319 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,333 件商行商品**，新增 `DysonSkyRenderMixin` 彻底修复 **戴森立方计划（Dyson Cube Project）** 天空全息护盾在 Iris 光影（Complementary / Photon / Solas / Bliss）下不可见与太阳倾角偏移问题，动态对齐光影 `sunPathRotation` 并保留原版硬核线性星际进度；已完成 **Cybernetics（赛博义体）与 Unbound（无垠）钛系材料四层全量统一**（钛锭、钛块、粗钛铁矿、粗钛铁矿块统一收敛至 `unbound` 标准项，HNN 医用钛矿模型同步直出 `12× unbound:raw_ilmenite`）；商行①号种子页上架 **曼陀罗种子荚**；实装 **Tweakerge + MaFgLib**（按 `X + C` 开启灵魂出窍 `freeCamera`）；FTB 百科涵盖 **12 章 107 节点**，全面覆盖 Simply Swords、末世劫神兵、神化附魔/重铸、**Cybernetics 100+ 赛博义体改造**（100% 简体中文）与 **TaCZ × AMR 枪械神化**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
+> 当前版本为 **`0.5.14`**（**丝滑开荒稳定版 · 319 Mods：汤姆的简易存储全系纯木配方 + 戴森天空 Iris 全光影兼容 + Cybernetics × Unbound 钛系四层统一 + 医用钛矿 HNN 量产 + 曼陀罗种子上架商行**）：全包 **319 个 Mod · 3,077+ 种可食用食物 · 550+ 道炒锅菜肴 · 1,333 件商行商品**，已将 **汤姆的简易存储（Tom's Simple Storage）** 全部 14 条非纯木配方（含连接器、终端、合成终端、无线/高级无线终端、漏斗、筛选器与资料柜）简化为 **100% 纯木材料制造**，开局砍树即可秒建统一仓储；新增 `DysonSkyRenderMixin` 彻底修复 **戴森立方计划（Dyson Cube Project）** 天空全息护盾在 Iris 光影（Complementary / Photon / Solas / Bliss）下不可见与太阳倾角偏移问题，动态对齐光影 `sunPathRotation` 并保留原版硬核线性星际进度；已完成 **Cybernetics（赛博义体）与 Unbound（无垠）钛系材料四层全量统一**（钛锭、钛块、粗钛铁矿、粗钛铁矿块统一收敛至 `unbound` 标准项，HNN 医用钛矿模型同步直出 `12× unbound:raw_ilmenite`）；实装 **Tweakerge + MaFgLib**（按 `X + C` 开启灵魂出窍 `freeCamera`）；FTB 百科涵盖 **12 章 107 节点**！如在单人或联机游玩过程中遇到 Bug、性能问题或配方建议，欢迎提交 Issue 反馈！
 
 ---
 

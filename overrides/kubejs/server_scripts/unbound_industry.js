@@ -176,4 +176,184 @@ ServerEvents.recipes(event => {
       }
     }).id('unbound:industry/tacz_all_type_creative_ammo_box')
   }
+
+  // 汤姆的简易存储（Tom's Simple Storage）全系配方纯木简化：去除末影珍珠、钻石、红石比较器、荧石粉、下界合金、铁漏斗与命名牌门槛，全套仅需木头衍生品即可制造
+  const replaceTomsShaped = (recipeId, output, pattern, key) => {
+    const outId = output.includes(' ') ? output.split(' ')[1] : output
+    if (!Item.exists(outId)) return
+    event.remove({ id: recipeId })
+    event.shaped(output, pattern, key).id(recipeId)
+  }
+  const replaceTomsShapeless = (recipeId, output, inputs) => {
+    const outId = output.includes(' ') ? output.split(' ')[1] : output
+    if (!Item.exists(outId)) return
+    event.remove({ id: recipeId })
+    event.shapeless(output, inputs).id(recipeId)
+  }
+
+  // 1. 存储连接器：原木 + 木板 + 木箱 + 工作台
+  replaceTomsShaped('toms_storage:inventory_connector', 'toms_storage:inventory_connector', [
+    'LPL',
+    'CWC',
+    'LPL'
+  ], {
+    L: '#minecraft:logs',
+    P: '#minecraft:planks',
+    C: '#c:chests/wooden',
+    W: 'minecraft:crafting_table'
+  })
+
+  // 2. 存储终端：木板 + 木按钮 + 木箱 + 木活板门
+  replaceTomsShaped('toms_storage:storage_terminal', 'toms_storage:storage_terminal', [
+    'PBP',
+    'CTC',
+    'PBP'
+  ], {
+    P: '#minecraft:planks',
+    B: '#minecraft:wooden_buttons',
+    C: '#c:chests/wooden',
+    T: '#minecraft:wooden_trapdoors'
+  })
+
+  // 3. 合成终端：存储终端 + 工作台
+  if (Item.exists('toms_storage:storage_terminal')) {
+    replaceTomsShapeless('toms_storage:crafting_terminal', 'toms_storage:crafting_terminal', [
+      'toms_storage:storage_terminal',
+      'minecraft:crafting_table'
+    ])
+  }
+
+  // 4. 存储线缆连接器：存储线缆 + 木箱 + 木棍 + 木板 + 原木
+  if (Item.exists('toms_storage:inventory_cable')) {
+    replaceTomsShaped('toms_storage:inventory_cable_connector', 'toms_storage:inventory_cable_connector', [
+      ' SP',
+      'KCL',
+      ' SP'
+    ], {
+      K: 'toms_storage:inventory_cable',
+      C: '#c:chests/wooden',
+      P: '#minecraft:planks',
+      S: '#c:rods/wooden',
+      L: '#minecraft:logs'
+    })
+  }
+
+  // 5. 存储接口：木板 + 木活板门 + 木箱 + 木按钮
+  replaceTomsShaped('toms_storage:inventory_interface', 'toms_storage:inventory_interface', [
+    'PTP',
+    'TCT',
+    'PBP'
+  ], {
+    P: '#minecraft:planks',
+    T: '#minecraft:wooden_trapdoors',
+    C: '#c:chests/wooden',
+    B: '#minecraft:wooden_buttons'
+  })
+
+  // 6. 无线终端：存储终端 + 木棍 + 木按钮 + 木板
+  if (Item.exists('toms_storage:storage_terminal')) {
+    replaceTomsShaped('toms_storage:wireless_terminal', 'toms_storage:wireless_terminal', [
+      'SBS',
+      'PTP',
+      'SPS'
+    ], {
+      T: 'toms_storage:storage_terminal',
+      P: '#minecraft:planks',
+      S: '#c:rods/wooden',
+      B: '#minecraft:wooden_buttons'
+    })
+  }
+
+  // 7. 高级无线终端：移除下界合金锻造模板升级，改为无线终端 + 原木 + 木箱 + 木棍直接合成
+  if (Item.exists('toms_storage:wireless_terminal')) {
+    replaceTomsShaped('toms_storage:adv_wireless_terminal', 'toms_storage:adv_wireless_terminal', [
+      'LSL',
+      'CWC',
+      'LSL'
+    ], {
+      W: 'toms_storage:wireless_terminal',
+      L: '#minecraft:logs',
+      C: '#c:chests/wooden',
+      S: '#c:rods/wooden'
+    })
+  }
+
+  // 8. 基础存储漏斗：木板 + 存储线缆 + 木碗
+  if (Item.exists('toms_storage:inventory_cable')) {
+    replaceTomsShaped('toms_storage:basic_inventory_hopper', 'toms_storage:basic_inventory_hopper', [
+      'PKP',
+      ' B '
+    ], {
+      P: '#minecraft:planks',
+      K: 'toms_storage:inventory_cable',
+      B: 'minecraft:bowl'
+    })
+  }
+
+  // 9. 存储状态发信器：木按钮 + 木板 + 存储线缆 + 木质压力板
+  if (Item.exists('toms_storage:inventory_cable')) {
+    replaceTomsShaped('toms_storage:level_emitter', 'toms_storage:level_emitter', [
+      ' B ',
+      'PKP',
+      ' Q '
+    ], {
+      P: '#minecraft:planks',
+      K: 'toms_storage:inventory_cable',
+      B: '#minecraft:wooden_buttons',
+      Q: '#minecraft:wooden_pressure_plates'
+    })
+  }
+
+  // 10. 物品资料柜：原木 + 木板 + 3× 木箱
+  replaceTomsShaped('toms_storage:filing_cabinet', 'toms_storage:filing_cabinet', [
+    'LCL',
+    'PCP',
+    'LCL'
+  ], {
+    L: '#minecraft:logs',
+    P: '#minecraft:planks',
+    C: '#c:chests/wooden'
+  })
+
+  // 11. 物品筛选器：木棍 + 木活板门 + 木板
+  replaceTomsShaped('toms_storage:item_filter', 'toms_storage:item_filter', [
+    'STS',
+    'TPT',
+    'STS'
+  ], {
+    S: '#c:rods/wooden',
+    T: '#minecraft:wooden_trapdoors',
+    P: '#minecraft:planks'
+  })
+
+  // 12. 多态物品筛选器：物品筛选器 + 木按钮 + 木箱
+  if (Item.exists('toms_storage:item_filter')) {
+    replaceTomsShapeless('toms_storage:poly_item_filter', 'toms_storage:polymorphic_item_filter', [
+      'toms_storage:item_filter',
+      '#minecraft:wooden_buttons',
+      '#c:chests/wooden'
+    ])
+  }
+
+  // 13. 标签物品筛选器：物品筛选器 + 木质告示牌
+  if (Item.exists('toms_storage:item_filter')) {
+    replaceTomsShapeless('toms_storage:tag_item_filter', 'toms_storage:tag_item_filter', [
+      'toms_storage:item_filter',
+      '#minecraft:signs'
+    ])
+  }
+
+  // 14. 喷漆套件：存储桥连器 + 木棍 + 木碗 + 木板
+  if (Item.exists('toms_storage:trim')) {
+    replaceTomsShaped('toms_storage:paint_kit', 'toms_storage:paint_kit', [
+      ' T ',
+      'SBS',
+      ' P '
+    ], {
+      T: '#toms_storage:trims',
+      S: '#c:rods/wooden',
+      B: 'minecraft:bowl',
+      P: '#minecraft:planks'
+    })
+  }
 })
